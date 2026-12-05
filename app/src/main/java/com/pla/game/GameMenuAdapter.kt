@@ -10,7 +10,8 @@ import android.widget.TextView
 /** Adapter daftar menu gaya WhatsApp: satu baris satu permainan, dibaca TalkBack sebagai satu pengumuman utuh. */
 class GameMenuAdapter(
     private val context: Context,
-    private val items: List<GameMenuItem>
+    private val items: List<GameMenuItem>,
+    private val onItemOpen: (GameMenuItem) -> Unit
 ) : BaseAdapter() {
     override fun getCount(): Int = items.size
     override fun getItem(position: Int): GameMenuItem = items[position]
@@ -28,6 +29,14 @@ class GameMenuAdapter(
         txtTitle.importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
         txtDesc.importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
         view.isFocusable = true
+        // WAJIB agar baris bisa diaktifkan TalkBack: ketuk-dua-kali TalkBack
+        // mengirim ACTION_CLICK ke view baris ini sendiri (performClick),
+        // BUKAN sentuhan fisik ke ListView — jadi baris harus clickable dan
+        // punya OnClickListener sendiri yang langsung membuka permainan.
+        // (Tanpa ini, OnItemClickListener ListView tidak pernah terpicu dan
+        // menu hanya seperti daftar yang tidak bisa dipencet.)
+        view.isClickable = true
+        view.setOnClickListener { onItemOpen(item) }
         return view
     }
 }

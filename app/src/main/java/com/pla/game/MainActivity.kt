@@ -41,7 +41,12 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
         val listView = findViewById<ListView>(R.id.listGames)
-        listView.adapter = GameMenuAdapter(this, games)
+        // Setiap baris punya OnClickListener sendiri di adapter (jalur
+        // TalkBack / ACTION_CLICK); listener ListView ini cadangan untuk
+        // sentuhan fisik.
+        listView.adapter = GameMenuAdapter(this, games) { item ->
+            startActivity(Intent(this, item.target))
+        }
         listView.setOnItemClickListener { _, _, position, _ ->
             startActivity(Intent(this, games[position].target))
         }
