@@ -1,38 +1,41 @@
-# Pla Game
+# PLA Game
 
-Platform game dengan lebih dari 5 game pilihan, pengguna bebas memilih game.
+Aplikasi Android **PLA Game** — platform permainan dengan 12 game pilihan. Satu menu untuk satu permainan: menu utama berupa daftar gaya WhatsApp (satu baris satu game), dan setiap game membuka layarnya sendiri.
 
-Buka `index.html` di browser HP atau komputer, tanpa internet, tanpa instalasi.
+## Cara mengunduh APK
 
-## Cara main
+Buka repo ini → **Actions** → run **Build APK** paling atas → **Artifacts** → **PLA-Game**.
 
-1. Buka `index.html`.
-2. Di menu utama, pilih satu game. Satu menu, satu halaman: begitu satu game dipilih, hanya halaman game itu yang tampil.
-3. Untuk kembali, tekan tombol **⬅ Kembali ke Menu** di setiap game.
-4. Setiap game punya skor dan tombol **🔄 Main Lagi**.
+## 12 Permainan
 
-## 6 Game
+1. **Ular Tangga** — dimasukkan lengkap dari repo `pla-ular-tangga` (engine, AI, papan, pilih karakter, suara dan ucapan).
+2. **Catur** — dimasukkan lengkap dari repo `pla-catur` (engine, AI, papan, toko, pengaturan, audio spasial).
+3. **Teka-Teki** — 24 teka-teki Bahasa Indonesia, 4 pilihan jawaban, skor dan penjelasan.
+4. **Tic-Tac-Toe** — X dan O melawan komputer.
+5. **Tebak Angka** — tebak angka 1–100 dengan petunjuk lebih besar/kecil.
+6. **Memori Pasangan** — temukan 6 pasang kartu.
+7. **Kuis Pengetahuan** — 15 soal pilihan ganda dengan skor akhir.
+8. **Batu Gunting Kertas** — melawan komputer dengan skor.
+9. **Tebak Kata** — tebak kata huruf demi huruf dengan 6 nyawa.
+10. **Sudoku Mini** — Sudoku 4x4 dengan tombol Periksa.
+11. **Reaksi Cepat** — ketuk secepatnya saat sinyal muncul, waktu reaksi dicatat.
+12. **Puzzle Geser** — susun ubin angka 1–8.
 
-1. **Teka-teki Pintar** — Pilih usia dulu (12–60 tahun, lewat daftar pilih). Tema menyesuaikan usia secara otomatis: 12–17 Ringan / Sekolah / Sehari-hari, 18–30 Umum / Remaja-Dewasa, 31–45 Dewasa / Kerja / Logika, 46–60 Bijak / Pengalaman / Umum Dewasa. Lalu pilih level Mudah (10 poin), Sedang (20 poin), atau Sulit (30 poin). Ada 48 teka-teki berbeda, diacak, dan tidak diulang dalam satu sesi sampai semua soal di level itu habis.
-2. **Tebak Gambar** — Tebak gambar dari emoji dan deskripsi visual, tanpa file gambar eksternal. Level Mudah (10 poin), Sedang (20 poin), Sulit (30 poin); makin sulit, petunjuk makin sedikit dan jawaban makin spesifik. Ada 24 gambar, diacak, tidak diulang dalam satu sesi.
-3. **Tic Tac Toe** — Kamu X melawan komputer (O).
-4. **Memory** — Cocokkan 6 pasang kartu yang sama.
-5. **Tebak Angka** — Tebak angka 1–100, ikuti petunjuk terlalu besar atau terlalu kecil.
-6. **Snake** — Makan kotak merah, jangan menabrak dinding atau badan sendiri. Bisa pakai tombol panah keyboard atau tombol arah di layar.
+## Struktur file (satu file = satu tanggung jawab)
 
-## Ramah tunanetra
+Setiap game punya folder/subpackage sendiri. Di dalamnya file terpisah per tanggung jawab:
 
-Aplikasi ini ramah tunanetra dan tetap enak dimainkan yang tidak tunanetra:
+- `...Activity.kt` — hanya mengatur tampilan layar game itu.
+- `...Engine.kt` — hanya logika permainan.
+- `...Data.kt` — hanya data (soal/kata/pasangan/sudoku), bisa ditambah tanpa menyentuh logika/tampilan.
+- `...Navigation.kt` — hanya tombol Kembali dan Bantuan.
+- `...Help.kt` + `...HelpActivity.kt` + layout `..._help_activity.xml` — teks dan layar bantuan sendiri.
+- Satu layar = satu file layout XML sendiri di `app/src/main/res/layout/`.
 
-- Semua tombol besar, jelas, dan bisa dibaca screen reader (label `aria` yang jelas, teks alternatif untuk gambar).
-- Setiap gambar punya deskripsi teks yang menjelaskan isinya, dan ada tombol suara untuk mendengarkan deskripsi.
-- Umpan balik suara lewat Web Speech API (bahasa Indonesia) dan bunyi benar/salah, bisa dimatikan lewat tombol **🔊 Suara**.
-- Tombol **A+ Teks: Besar** memperbesar teks. Kontras warna tinggi, navigasi sederhana dengan keyboard dan sentuhan, dan petunjuk tidak hanya mengandalkan warna saja (selalu ada teks dan simbol ✓/❌).
-- Semua game bisa dimainkan hanya dengan mendengar deskripsi dan menekan tombol, tanpa harus melihat gambar.
+Menambah game baru cukup: tambah folder+file game baru, satu entri di daftar menu `MainActivity`, dan satu baris activity di `AndroidManifest.xml` — tanpa mengedit file game lain.
 
-## Main online (GitHub Pages)
+Ular Tangga dan Catur mempertahankan pemisahan file asli mereka (satu file per kelas: engine, AI, view papan, data, suara, ucapan).
 
-Repo: https://github.com/anwarlutfi58-cmd/pla-game
+## Ramah TalkBack
 
-Jika GitHub Pages diaktifkan untuk repo ini, aplikasi bisa dibuka di:
-https://anwarlutfi58-cmd.github.io/pla-game/
+Semua tombol dan item menu berlabel jelas Bahasa Indonesia; item daftar menu dibaca sebagai satu pengumuman utuh; setiap game punya teks status yang dibacakan TalkBack.

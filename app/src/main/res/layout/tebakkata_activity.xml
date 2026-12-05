@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/game_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tebak Kata" android:textColor="@color/game_accent" android:textSize="26sp" android:textStyle="bold" android:contentDescription="Permainan Tebak Kata" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/tebakkataKembali" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:minHeight="52dp" android:text="Kembali" />
+            <Button android:id="@+id/tebakkataBantuan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:minHeight="52dp" android:text="Bantuan" />
+        </LinearLayout>
+        <TextView android:id="@+id/tebakkataStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <TextView android:id="@+id/tebakkataTampilan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="@color/game_text" android:textSize="30sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tebakkataPetunjuk" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="@color/game_text_soft" android:textSize="16sp" />
+        <EditText android:id="@+id/tebakkataInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Ketik satu huruf" android:inputType="text" android:maxLength="1" android:textColor="@color/game_text" android:textSize="20sp" android:contentDescription="Kolom ketik satu huruf tebakan" />
+        <Button android:id="@+id/tebakkataTombol" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="56dp" android:text="Tebak Huruf" android:contentDescription="Kirim tebakan huruf" />
+        <Button android:id="@+id/tebakkataMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
+    </LinearLayout>
+</ScrollView>

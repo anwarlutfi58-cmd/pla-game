@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ular_pad">16dp</dimen>
+    <dimen name="ular_pad_sm">8dp</dimen>
+    <dimen name="ular_radius">16dp</dimen>
+    <dimen name="ular_radius_sm">10dp</dimen>
+</resources>

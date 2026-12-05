@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/game_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Batu Gunting Kertas" android:textColor="@color/game_accent" android:textSize="26sp" android:textStyle="bold" android:contentDescription="Permainan Batu Gunting Kertas" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/batuguntingkertasKembali" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:minHeight="52dp" android:text="Kembali" />
+            <Button android:id="@+id/batuguntingkertasBantuan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:minHeight="52dp" android:text="Bantuan" />
+        </LinearLayout>
+        <TextView android:id="@+id/batuguntingkertasStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <Button android:id="@+id/batuguntingkertasBatu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Batu" android:contentDescription="Pilih Batu" />
+        <Button android:id="@+id/batuguntingkertasGunting" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Gunting" android:contentDescription="Pilih Gunting" />
+        <Button android:id="@+id/batuguntingkertasKertas" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Kertas" android:contentDescription="Pilih Kertas" />
+        <Button android:id="@+id/batuguntingkertasMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
+    </LinearLayout>
+</ScrollView>

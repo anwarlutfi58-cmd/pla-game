@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.UlarTangga" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/ular_bg_darker</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/ular_bg_darker</item>
+        <item name="android:windowBackground">@color/ular_bg_dark</item>
+        <item name="colorPrimary">@color/ular_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+</resources>

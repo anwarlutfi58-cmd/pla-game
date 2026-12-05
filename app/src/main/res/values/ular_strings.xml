@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ular_app_name">PLA Ular Tangga</string>
+    <string name="ular_title">🐍 PLA Ular Tangga 🪜</string>
+    <string name="ular_tagline">Ular Tangga Klasik Nusantara</string>
+    <string name="ular_play_ai">🤖 Lawan AI</string>
+    <string name="ular_play_local">👥 2 Pemain Lokal</string>
+    <string name="ular_help">❓ Cara Bermain</string>
+    <string name="ular_select_character">Pilih Karakter</string>
+    <string name="ular_select_difficulty">Pilih Tingkat AI</string>
+    <string name="ular_easy">😊 Mudah</string>
+    <string name="ular_medium">😐 Sedang</string>
+    <string name="ular_hard">😤 Sulit</string>
+    <string name="ular_back">← Kembali</string>
+    <string name="ular_home">🏠 Beranda</string>
+    <string name="ular_roll_dice">🎲 Kocok Dadu</string>
+    <string name="ular_step_1">➡️ Langkah 1</string>
+    <string name="ular_step_n">➡️ Langkah %1$d</string>
+    <string name="ular_turn_you">Giliran: Kamu</string>
+    <string name="ular_turn_ai">Giliran: AI</string>
+    <string name="ular_turn_p1">Giliran: Pemain 1</string>
+    <string name="ular_turn_p2">Giliran: Pemain 2</string>
+    <string name="ular_ai_thinking">🤔 AI berpikir...</string>
+    <string name="ular_level">Level: %1$d</string>
+    <string name="ular_coins">💰 Rp %1$d</string>
+    <string name="ular_wins">🏆 Menang: %1$d</string>
+    <string name="ular_win_title">🎉 Kamu Menang!</string>
+    <string name="ular_win_text">Selamat! Kamu mencapai kotak 100 lebih dulu.\nHadiah: Rp 100</string>
+    <string name="ular_lose_title">😢 Kamu Kalah</string>
+    <string name="ular_lose_text">AI mencapai kotak 100 lebih dulu.\nCoba lagi!</string>
+    <string name="ular_p1_win_title">🏆 Pemain 1 Menang!</string>
+    <string name="ular_p2_win_title">🏆 Pemain 2 Menang!</string>
+    <string name="ular_p_win_text">Pemain %1$d mencapai kotak 100.\nHadiah hiburan: Rp 50</string>
+    <string name="ular_main_menu">Menu Utama</string>
+    <string name="ular_retry">🔄 Ulangi</string>
+    <string name="ular_help_text">1. Kocok dadu dengan tombol besar.\n2. Setelah dadu keluar, bidakmu berkedip hijau.\n3. Tekan / geser / usap bidakmu untuk melangkah 1 kotak.\n4. Ulangi sampai langkah habis.\n5. Jika mendarat di kaki tangga → naik.\n6. Jika mendarat di kepala ular → turun.\n7. Siapa pun yang pertama mencapai kotak 100 menang!\n\n🤖 Mode AI: AI bermain cerdas, tapi tidak curang (dadu tetap acak).\n👥 Mode 2 Pemain: bergantian di HP yang sama.</string>
+    <string name="ular_understand">Mengerti</string>
+    <string name="ular_tap_hint">👆 Tekan atau geser bidakmu untuk melangkah</string>
+    <string name="ular_ai_turn_wait">Giliran AI — tunggu ya...</string>
+</resources>

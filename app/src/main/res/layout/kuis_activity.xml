@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/game_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kuis Pengetahuan" android:textColor="@color/game_accent" android:textSize="26sp" android:textStyle="bold" android:contentDescription="Permainan Kuis Pengetahuan" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/kuisKembali" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:minHeight="52dp" android:text="Kembali" />
+            <Button android:id="@+id/kuisBantuan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:minHeight="52dp" android:text="Bantuan" />
+        </LinearLayout>
+        <TextView android:id="@+id/kuisStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <TextView android:id="@+id/kuisSoal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="@color/game_text" android:textSize="19sp" />
+        <Button android:id="@+id/kuisPilihan1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" />
+        <Button android:id="@+id/kuisPilihan2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" />
+        <Button android:id="@+id/kuisPilihan3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" />
+        <Button android:id="@+id/kuisPilihan4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" />
+        <Button android:id="@+id/kuisBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Soal Berikutnya" android:contentDescription="Lanjut ke soal berikutnya" android:visibility="gone" />
+        <Button android:id="@+id/kuisMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
+    </LinearLayout>
+</ScrollView>

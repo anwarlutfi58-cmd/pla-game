@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/game_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Reaksi Cepat" android:textColor="@color/game_accent" android:textSize="26sp" android:textStyle="bold" android:contentDescription="Permainan Reaksi Cepat" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/reaksicepatKembali" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:minHeight="52dp" android:text="Kembali" />
+            <Button android:id="@+id/reaksicepatBantuan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:minHeight="52dp" android:text="Bantuan" />
+        </LinearLayout>
+        <TextView android:id="@+id/reaksicepatStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <Button android:id="@+id/reaksicepatTombol" android:layout_width="match_parent" android:layout_height="180dp" android:layout_marginTop="20dp" android:text="Mulai" android:textSize="22sp" android:contentDescription="Tombol mulai dan ketuk reaksi" />
+        <Button android:id="@+id/reaksicepatMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
+    </LinearLayout>
+</ScrollView>

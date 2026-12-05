@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="catur_bg_dark">#12100E</color>
+    <color name="catur_bg_darker">#0A0907</color>
+    <color name="catur_panel">#1E1A16</color>
+    <color name="catur_primary">#B87333</color>
+    <color name="catur_primary_light">#D4A373</color>
+    <color name="catur_accent">#FFD700</color>
+    <color name="catur_gold">#F5C542</color>
+    <color name="catur_success">#4CAF50</color>
+    <color name="catur_danger">#E57373</color>
+    <color name="catur_text">#F5F0E6</color>
+    <color name="catur_text_soft">#A89F91</color>
+
+    <color name="catur_board_light">#F0D9B5</color>
+    <color name="catur_board_dark">#B58863</color>
+    <color name="catur_board_border">#3E2723</color>
+    <color name="catur_piece_white">#FFFFFF</color>
+    <color name="catur_piece_black">#1A1A1A</color>
+    <color name="catur_highlight">#FFD700</color>
+    <color name="catur_highlight_move">#80FFD700</color>
+    <color name="catur_danger_zone">#80E57373</color>
+</resources>

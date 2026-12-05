@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/game_bg">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:text="@string/menu_title"
+        android:textColor="@color/game_accent"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:contentDescription="PLA Game" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp"
+        android:paddingBottom="12dp"
+        android:text="@string/menu_subtitle"
+        android:textColor="@color/game_text_soft"
+        android:textSize="15sp"
+        android:contentDescription="Pilih permainan. Satu menu untuk satu permainan." />
+
+    <ListView
+        android:id="@+id/listGames"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/game_panel"
+        android:dividerHeight="1dp"
+        android:contentDescription="Daftar permainan" />
+</LinearLayout>

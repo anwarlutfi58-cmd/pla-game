@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/game_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sudoku Mini" android:textColor="@color/game_accent" android:textSize="26sp" android:textStyle="bold" android:contentDescription="Permainan Sudoku Mini" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/sudokuminiKembali" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:minHeight="52dp" android:text="Kembali" />
+            <Button android:id="@+id/sudokuminiBantuan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:minHeight="52dp" android:text="Bantuan" />
+        </LinearLayout>
+        <TextView android:id="@+id/sudokuminiStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/sudokuminiSel0" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel1" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel2" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel3" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/sudokuminiSel4" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel5" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel6" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel7" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/sudokuminiSel8" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel9" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel10" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel11" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/sudokuminiSel12" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel13" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel14" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+            <Button android:id="@+id/sudokuminiSel15" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
+        </LinearLayout>
+        <Button android:id="@+id/sudokuminiPeriksa" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="56dp" android:text="Periksa" android:contentDescription="Periksa jawaban Sudoku" />
+        <Button android:id="@+id/sudokuminiMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catur_app_name">PLA Catur</string>
+    <string name="catur_title">♟️ PLA Catur ♜</string>
+    <string name="catur_tagline">Edisi Klasik Nusantara</string>
+    <string name="catur_play_ai">🤖 Lawan AI</string>
+    <string name="catur_play_local">👥 1 Lawan 1</string>
+    <string name="catur_shop">🛒 Toko</string>
+    <string name="catur_settings">⚙️ Pengaturan</string>
+    <string name="catur_help">❓ Cara Bermain</string>
+    <string name="catur_back">← Kembali</string>
+    <string name="catur_home">🏠 Beranda</string>
+    <string name="catur_level">Level: %1$d</string>
+    <string name="catur_coins">💰 Rp %1$d</string>
+    <string name="catur_wins">🏆 Menang: %1$d</string>
+    <string name="catur_white_turn">Giliran: Putih (Prabu)</string>
+    <string name="catur_black_turn">Giliran: Hitam (Prabu)</string>
+    <string name="catur_check">⚠️ SKAK!</string>
+    <string name="catur_checkmate_win">🎉 SKAK MAT! Kamu Menang!</string>
+    <string name="catur_checkmate_lose">😢 SKAK MAT! Kamu Kalah</string>
+    <string name="catur_stalemate">🤝 Seri (Stalemate)</string>
+    <string name="catur_retry">🔄 Ulangi</string>
+    <string name="catur_main_menu">Menu Utama</string>
+    <string name="catur_difficulty">Pilih Tingkat AI</string>
+    <string name="catur_easy">😊 Mudah</string>
+    <string name="catur_medium">😐 Sedang</string>
+    <string name="catur_hard">😤 Sulit</string>
+    <string name="catur_volume">Volume Audio Spasial</string>
+    <string name="catur_board_size">Ukuran Papan</string>
+    <string name="catur_help_text">1. Ketuk bidak untuk memilih.\n2. Ketuk kotak tujuan untuk melangkah.\n3. Bidak putih jalan duluan.\n4. Aturan standar catur berlaku.\n5. Skak = Raja terancam. Skak Mat = kalah.\n\n🎧 Audio Spasial: Suara langkah terdengar dari kiri/kanan sesuai posisi papan (pakai earphone untuk efek maksimal).\n\n♟️ Nama Bidak Nusantara:\n• Prabu = Raja\n• Patih = Menteri\n• Kubu = Benteng\n• Banteng = Kuda\n• Resi = Gajah\n• Prajurit = Pion</string>
+    <string name="catur_understand">Mengerti</string>
+    <string name="catur_save">Simpan</string>
+    <string name="catur_saved">✅ Tersimpan!</string>
+    <string name="catur_shop_title">🛒 Toko Desain</string>
+    <string name="catur_buy">Beli</string>
+    <string name="catur_owned">Terpakai</string>
+    <string name="catur_equip">Pakai</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PLA Game</string>
+    <string name="menu_title">PLA Game</string>
+    <string name="menu_subtitle">Pilih permainan. Satu menu untuk satu permainan.</string>
+</resources>
