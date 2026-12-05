@@ -1,0 +1,48 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema {label}: file ini hanya berisi nama dan ciri khas tiap butir tema ini. */
+object TekaTekiDataBendaRumah {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Kursi", "tempat duduk berkaki empat"),
+        TekaTekiItem("Meja", "perabot berpermukaan datar untuk menaruh barang dan menulis"),
+        TekaTekiItem("Lemari", "tempat menyimpan pakaian dan barang"),
+        TekaTekiItem("Kasur", "alas tidur yang empuk"),
+        TekaTekiItem("Bantal", "alas kepala saat tidur"),
+        TekaTekiItem("Guling", "bantal panjang untuk dipeluk saat tidur"),
+        TekaTekiItem("Selimut", "kain tebal untuk menghangatkan badan saat tidur"),
+        TekaTekiItem("Pintu", "daun penutup ruangan yang bisa dibuka dan ditutup"),
+        TekaTekiItem("Jendela", "bagian dinding tempat cahaya dan udara masuk"),
+        TekaTekiItem("Kunci", "benda logam kecil untuk membuka gembok"),
+        TekaTekiItem("Gembok", "pengaman pintu yang terbuat dari logam"),
+        TekaTekiItem("Sapu", "alat bergagang untuk membersihkan lantai dari debu"),
+        TekaTekiItem("Pel Lantai", "alat bergagang untuk mengepel lantai yang basah"),
+        TekaTekiItem("Ember", "wadah untuk menampung air"),
+        TekaTekiItem("Gayung", "alat untuk mengambil air dari bak"),
+        TekaTekiItem("Panci", "wadah logam untuk memasak air dan sup"),
+        TekaTekiItem("Wajan", "alat masak untuk menggoreng lauk"),
+        TekaTekiItem("Kompor", "sumber api untuk memasak di dapur"),
+        TekaTekiItem("Piring", "wadah datar tempat menyajikan makanan"),
+        TekaTekiItem("Gelas", "wadah untuk minum air"),
+        TekaTekiItem("Sendok", "alat untuk menyuap makanan berkuah"),
+        TekaTekiItem("Garpu", "alat bercabang untuk menusuk makanan"),
+        TekaTekiItem("Pisau", "alat tajam untuk memotong bahan makanan"),
+        TekaTekiItem("Talenan", "alas untuk memotong bahan masakan"),
+        TekaTekiItem("Televisi", "layar untuk menonton acara dan berita"),
+        TekaTekiItem("Radio", "alat untuk mendengarkan suara dan lagu tanpa gambar"),
+        TekaTekiItem("Kipas Angin", "alat yang berputar dan menghasilkan angin sejuk"),
+        TekaTekiItem("Pendingin Ruangan", "alat elektronik yang membuat ruangan menjadi dingin"),
+        TekaTekiItem("Lampu", "alat penerang ruangan di malam hari"),
+        TekaTekiItem("Jam Dinding", "penunjuk waktu yang digantung di dinding"),
+        TekaTekiItem("Kalender", "penanda tanggal, bulan, dan tahun"),
+        TekaTekiItem("Cermin", "benda bening untuk melihat wajah sendiri"),
+        TekaTekiItem("Sikat Gigi", "alat kecil berbulu untuk membersihkan gigi"),
+        TekaTekiItem("Sabun", "bahan licin berbusa untuk membersihkan badan"),
+        TekaTekiItem("Handuk", "kain untuk mengeringkan badan setelah mandi"),
+        TekaTekiItem("Payung", "alat pelindung dari hujan dan panas yang bisa dilipat"),
+        TekaTekiItem("Tangga", "alat beranak tangga untuk naik ke tempat tinggi"),
+        TekaTekiItem("Palu", "alat untuk memukul paku"),
+        TekaTekiItem("Obeng", "alat untuk memutar sekrup"),
+        TekaTekiItem("Gunting", "alat bercabang dua untuk memotong kertas dan kain"),
+        TekaTekiItem("Jarum", "benda runcing kecil untuk menjahit kain")
+    )
+}

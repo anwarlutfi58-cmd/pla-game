@@ -33,34 +33,44 @@
         <activity android:name="com.pla.catur.SettingsActivity" android:exported="false" android:screenOrientation="portrait" />
 
         <!-- Teka-Teki -->
-        <activity android:name="com.pla.game.tekateki.TekaTekiActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.tekateki.TekaTekiStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.tekateki.TekaTekiActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.tekateki.TekaTekiHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Tic-Tac-Toe -->
-        <activity android:name="com.pla.game.tictactoe.TicTacToeActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.tictactoe.TicTacToeStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.tictactoe.TicTacToeActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.tictactoe.TicTacToeHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Tebak Angka -->
-        <activity android:name="com.pla.game.tebakangka.TebakAngkaActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.tebakangka.TebakAngkaStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.tebakangka.TebakAngkaActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.tebakangka.TebakAngkaHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Memori Pasangan -->
-        <activity android:name="com.pla.game.memori.MemoriActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.memori.MemoriStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.memori.MemoriActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.memori.MemoriHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Kuis Pengetahuan -->
-        <activity android:name="com.pla.game.kuis.KuisActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.kuis.KuisStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.kuis.KuisActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.kuis.KuisHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Batu Gunting Kertas -->
-        <activity android:name="com.pla.game.batuguntingkertas.BatuGuntingKertasActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.batuguntingkertas.BatuGuntingKertasStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.batuguntingkertas.BatuGuntingKertasActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.batuguntingkertas.BatuGuntingKertasHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Tebak Kata -->
-        <activity android:name="com.pla.game.tebakkata.TebakKataActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.tebakkata.TebakKataStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.tebakkata.TebakKataActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.tebakkata.TebakKataHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Sudoku Mini -->
-        <activity android:name="com.pla.game.sudokumini.SudokuMiniActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.sudokumini.SudokuMiniStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.sudokumini.SudokuMiniActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.sudokumini.SudokuMiniHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Reaksi Cepat -->
-        <activity android:name="com.pla.game.reaksicepat.ReaksiCepatActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.reaksicepat.ReaksiCepatStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.reaksicepat.ReaksiCepatActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.reaksicepat.ReaksiCepatHelpActivity" android:exported="false" android:screenOrientation="portrait" />
         <!-- Puzzle Geser -->
-        <activity android:name="com.pla.game.puzzlegeser.PuzzleGeserActivity" android:exported="false" android:screenOrientation="portrait" />
+                <activity android:name="com.pla.game.puzzlegeser.PuzzleGeserStartActivity" android:exported="false" android:screenOrientation="portrait" />
+<activity android:name="com.pla.game.puzzlegeser.PuzzleGeserActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.puzzlegeser.PuzzleGeserHelpActivity" android:exported="false" android:screenOrientation="portrait" />
     </application>
 </manifest>

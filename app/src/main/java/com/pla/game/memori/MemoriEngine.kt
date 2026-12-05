@@ -1,7 +1,8 @@
 package com.pla.game.memori
 
-/** Logika Memori Pasangan saja: susunan kartu, kartu terbuka, pasangan ditemukan. Tanpa tampilan. */
+/** Logika Memori Pasangan saja: susunan kartu level ini, kartu terbuka, pasangan ditemukan. Tanpa tampilan. */
 class MemoriEngine {
+    var level = 1; private set
     var kartu: List<String> = emptyList()
         private set
     val terbuka = mutableSetOf<Int>()
@@ -9,8 +10,9 @@ class MemoriEngine {
     var pertama: Int = -1
         private set
 
-    fun mulai() {
-        kartu = (MemoriData.pasangan + MemoriData.pasangan).shuffled()
+    fun mulai(levelBaru: Int) {
+        level = levelBaru
+        kartu = MemoriLevel.susunanUntuk(level)
         terbuka.clear()
         ketemu.clear()
         pertama = -1
@@ -43,5 +45,6 @@ class MemoriEngine {
         }
     }
 
+    fun jumlahPasangan(): Int = kartu.size / 2
     fun jumlahPasanganKetemu(): Int = ketemu.size / 2
 }

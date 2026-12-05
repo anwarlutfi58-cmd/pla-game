@@ -1,13 +1,24 @@
 package com.pla.game.tictactoe
 
-/** Logika Tic-Tac-Toe saja: papan, giliran komputer, penentuan pemenang. Tanpa tampilan. */
+import kotlin.random.Random
+
+/**
+ * Logika Tic-Tac-Toe saja: papan (dimulai dari papan awal level), giliran
+ * komputer (dengan tingkat kesalahan per level), penentuan pemenang.
+ */
 class TicTacToeEngine {
     val papan = CharArray(9) { ' ' }
+    var level = 1; private set
     var selesai = false
         private set
+    private var rng: Random = Random(1)
 
-    fun reset() {
-        for (i in papan.indices) papan[i] = ' '
+    /** Siapkan papan awal untuk satu level. */
+    fun reset(levelBaru: Int) {
+        level = levelBaru
+        val awal = TicTacToeLevel.papanAwal(level)
+        for (i in 0..8) papan[i] = awal[i]
+        rng = Random(level * 97_409L + 7L)
         selesai = false
     }
 
@@ -21,11 +32,16 @@ class TicTacToeEngine {
     /** Komputer menaruh O. Mengembalikan posisi yang dipilih, atau -1 bila tidak bisa. */
     fun langkahKomputer(): Int {
         if (selesai) return -1
-        val pos = cariMenang('O') ?: cariMenang('X') ?: (if (papan[4] == ' ') 4 else -1).takeIf { it >= 0 } ?: papan.indices.filter { papan[it] == ' ' }.randomOrNull() ?: -1
-        if (pos >= 0) {
-            papan[pos] = 'O'
-            if (pemenang() != ' ' || penuh()) selesai = true
+        val kosong = papan.indices.filter { papan[it] == ' ' }
+        if (kosong.isEmpty()) return -1
+        val salahLangkah = rng.nextInt(1000) < TicTacToeLevel.blunderPermille(level)
+        val pos = if (salahLangkah) {
+            kosong.random(rng)
+        } else {
+            cariMenang('O') ?: cariMenang('X') ?: (if (papan[4] == ' ') 4 else -1).takeIf { it >= 0 } ?: kosong.random(rng)
         }
+        papan[pos] = 'O'
+        if (pemenang() != ' ' || penuh()) selesai = true
         return pos
     }
 

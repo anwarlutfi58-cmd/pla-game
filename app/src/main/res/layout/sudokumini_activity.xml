@@ -32,6 +32,7 @@
             <Button android:id="@+id/sudokuminiSel15" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
         </LinearLayout>
         <Button android:id="@+id/sudokuminiPeriksa" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="56dp" android:text="Periksa" android:contentDescription="Periksa jawaban Sudoku" />
+        <Button android:id="@+id/sudokuminiBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
         <Button android:id="@+id/sudokuminiMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
     </LinearLayout>
 </ScrollView>

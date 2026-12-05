@@ -1,41 +1,68 @@
 package com.pla.game.tebakkata
 
+import android.content.Intent
 import android.os.Bundle
+import android.view.View
 import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
+import com.pla.game.common.level.LevelProgress
 
-/** Layar Tebak Kata: hanya tampilan. Logika di TebakKataEngine, data di TebakKataData, navigasi di TebakKataNavigation. */
+/** Layar Tebak Kata: hanya tampilan. Logika di TebakKataEngine, bank kata di file TebakKataData per kategori, progres di TebakKataProgress. */
 class TebakKataActivity : AppCompatActivity() {
     private val engine = TebakKataEngine()
+    private lateinit var progress: LevelProgress
+    private var level = 1
+    private var levelSelesai = false
     private lateinit var txtStatus: TextView
     private lateinit var txtTampilan: TextView
     private lateinit var txtPetunjuk: TextView
     private lateinit var input: EditText
+    private lateinit var btnBerikutnya: Button
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.tebakkata_activity)
+        progress = TebakKataProgress.create(this)
+        level = intent.getIntExtra(LevelProgress.EXTRA_LEVEL, -1)
+            .takeIf { it in 1..LevelProgress.MAX_LEVEL } ?: progress.currentLevel
         txtStatus = findViewById(R.id.tebakkataStatus)
         txtTampilan = findViewById(R.id.tebakkataTampilan)
         txtPetunjuk = findViewById(R.id.tebakkataPetunjuk)
         input = findViewById(R.id.tebakkataInput)
+        btnBerikutnya = findViewById(R.id.tebakkataBerikutnya)
         findViewById<Button>(R.id.tebakkataTombol).setOnClickListener { kirim() }
-        findViewById<Button>(R.id.tebakkataMainLagi).setOnClickListener { mulai() }
+        btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
+        findViewById<Button>(R.id.tebakkataMainLagi).apply {
+            text = "Ulangi Level Ini"
+            contentDescription = "Ulangi level ini dari awal"
+            setOnClickListener { mulaiLevel(level) }
+        }
         TebakKataNavigation.setup(this, findViewById(R.id.tebakkataKembali), findViewById(R.id.tebakkataBantuan))
-        mulai()
+        mulaiLevel(level)
     }
 
-    private fun mulai() {
-        engine.mulai()
+    private fun mulaiLevel(nomor: Int) {
+        level = nomor.coerceAtMost(LevelProgress.MAX_LEVEL)
+        levelSelesai = false
+        engine.mulai(level)
+        progress.setCurrent(level)
         input.text.clear()
+        btnBerikutnya.visibility = View.GONE
         segarkan()
-        setStatus("Kata baru sudah dipilih. Petunjuk: ${engine.target.petunjuk}. Nyawa kamu 6.")
+        setStatus("Level $level. Kata baru sudah dipilih. ${engine.target.petunjuk} Nyawa kamu ${engine.nyawa}.")
+    }
+
+    private fun bukaLevel(nomor: Int) {
+        if (nomor > LevelProgress.MAX_LEVEL) { finish(); return }
+        startActivity(Intent(this, TebakKataActivity::class.java).putExtra(LevelProgress.EXTRA_LEVEL, nomor))
+        finish()
     }
 
     private fun kirim() {
+        if (engine.selesai) { setStatus("Level ini sudah selesai. Tekan Level Berikutnya atau Ulangi Level Ini."); return }
         val teks = input.text.toString().trim().uppercase()
         if (teks.length != 1 || !teks[0].isLetter()) {
             setStatus("Ketik tepat satu huruf dulu, lalu tekan Tebak Huruf.")
@@ -44,7 +71,16 @@ class TebakKataActivity : AppCompatActivity() {
         val pesan = engine.tebak(teks[0])
         input.text.clear()
         segarkan()
-        setStatus(pesan)
+        if (engine.selesai && engine.menang) {
+            levelSelesai = true
+            progress.completeLevel(level, 10)
+            btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
+            btnBerikutnya.contentDescription = if (level >= LevelProgress.MAX_LEVEL) "Semua level selesai, kembali" else "Lanjut ke level ${level + 1}"
+            btnBerikutnya.visibility = View.VISIBLE
+            setStatus("$pesan Level $level selesai! Level ${level + 1} sudah terbuka.")
+        } else {
+            setStatus(pesan)
+        }
     }
 
     private fun segarkan() {
@@ -52,6 +88,11 @@ class TebakKataActivity : AppCompatActivity() {
         txtTampilan.contentDescription = "Kata saat ini: ${engine.tampilan()}"
         txtPetunjuk.text = "Petunjuk: ${engine.target.petunjuk}"
         txtPetunjuk.contentDescription = "Petunjuk: ${engine.target.petunjuk}"
+    }
+
+    override fun onPause() {
+        super.onPause()
+        if (!levelSelesai) progress.setCurrent(level)
     }
 
     private fun setStatus(teks: String) { txtStatus.text = teks; txtStatus.contentDescription = teks }

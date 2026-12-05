@@ -1,8 +1,9 @@
 package com.pla.game.kuis
 
-/** Logika Kuis saja: urutan soal, skor, penilaian. Tanpa tampilan. */
+/** Logika Kuis saja: soal satu level, skor, penilaian. Tanpa tampilan. */
 class KuisEngine {
     private var daftar: List<KuisSoal> = emptyList()
+    var level = 1; private set
     var indeks = 0; private set
     var skor = 0; private set
     var sudahJawab = false; private set
@@ -10,7 +11,11 @@ class KuisEngine {
     val soalSekarang: KuisSoal get() = daftar[indeks]
     val isTerakhir: Boolean get() = indeks >= daftar.size - 1
 
-    fun mulai() { daftar = KuisData.soal.shuffled(); indeks = 0; skor = 0; sudahJawab = false }
+    fun mulai(levelBaru: Int) {
+        level = levelBaru
+        daftar = KuisLevelGenerator.soalUntukLevel(level)
+        indeks = 0; skor = 0; sudahJawab = false
+    }
 
     fun jawab(pilihan: Int): String? {
         if (sudahJawab) return null

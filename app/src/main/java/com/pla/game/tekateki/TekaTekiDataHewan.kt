@@ -1,0 +1,48 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema {label}: file ini hanya berisi nama dan ciri khas tiap butir tema ini. */
+object TekaTekiDataHewan {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Kucing", "berkumis, berbulu lembut, dan suka mengeong"),
+        TekaTekiItem("Anjing", "setia pada majikannya dan suka menggonggong"),
+        TekaTekiItem("Gajah", "bertubuh sangat besar dan punya belalai panjang"),
+        TekaTekiItem("Singa", "yang jantan berambut tebal di leher dan dijuluki raja hutan"),
+        TekaTekiItem("Harimau", "berbulu oranye dengan belang hitam"),
+        TekaTekiItem("Kuda", "berkaki empat, berlari kencang, dan sering ditunggangi"),
+        TekaTekiItem("Sapi", "hewan ternak penghasil susu dan daging"),
+        TekaTekiItem("Kambing", "punya jenggot kecil dan suka mengembik"),
+        TekaTekiItem("Ayam", "berkokok di pagi hari dan bertelur"),
+        TekaTekiItem("Bebek", "berparuh lebar dan pandai berenang"),
+        TekaTekiItem("Merpati", "burung yang dulu dipakai mengantar surat"),
+        TekaTekiItem("Elang", "burung pemangsa bermata tajam dan bercakar kuat"),
+        TekaTekiItem("Burung Hantu", "burung malam yang kepalanya bisa berputar jauh"),
+        TekaTekiItem("Ular", "berbadan panjang, tidak berkaki, dan berganti kulit"),
+        TekaTekiItem("Katak", "bisa hidup di air dan di darat serta melompat jauh"),
+        TekaTekiItem("Lele", "ikan berkumis yang hidup di air tawar"),
+        TekaTekiItem("Ikan Koi", "ikan hias warna-warni yang berasal dari Jepang"),
+        TekaTekiItem("Semut", "serangga kecil yang hidup bergotong royong"),
+        TekaTekiItem("Lebah", "serangga penghasil madu yang bisa menyengat"),
+        TekaTekiItem("Kupu-Kupu", "serangga bersayap indah yang berasal dari ulat"),
+        TekaTekiItem("Nyamuk", "serangga kecil pengisap darah yang berdengung"),
+        TekaTekiItem("Laba-Laba", "berkaki delapan dan membuat jaring untuk menangkap mangsa"),
+        TekaTekiItem("Kanguru", "hewan Australia yang melompat dan punya kantong di perut"),
+        TekaTekiItem("Panda", "beruang hitam putih dari Cina yang makan bambu"),
+        TekaTekiItem("Koala", "hewan Australia yang suka tidur di pohon eukaliptus"),
+        TekaTekiItem("Jerapah", "berleher sangat panjang dan bertotol cokelat"),
+        TekaTekiItem("Zebra", "mirip kuda dengan belang hitam putih di sekujur tubuh"),
+        TekaTekiItem("Badak", "bertubuh besar dan punya cula di hidungnya"),
+        TekaTekiItem("Kuda Nil", "hewan besar yang suka berendam di sungai"),
+        TekaTekiItem("Buaya", "reptil sungai bergigi tajam dan berkulit kasar"),
+        TekaTekiItem("Penyu", "reptil bercangkang keras yang berumur panjang"),
+        TekaTekiItem("Lumba-Lumba", "mamalia laut yang cerdas dan suka melompat"),
+        TekaTekiItem("Paus", "mamalia terbesar di dunia yang hidup di laut"),
+        TekaTekiItem("Hiu", "ikan laut bergigi tajam yang ditakuti banyak orang"),
+        TekaTekiItem("Gurita", "hewan laut berlengan delapan yang bisa menyemprotkan tinta"),
+        TekaTekiItem("Cumi-Cumi", "hewan laut bertubuh lunak yang punya sepuluh lengan"),
+        TekaTekiItem("Kepiting", "berjalan menyamping dan punya capit besar"),
+        TekaTekiItem("Udang", "hewan air kecil yang badannya melengkung"),
+        TekaTekiItem("Kelinci", "bertelinga panjang dan suka makan wortel"),
+        TekaTekiItem("Monyet", "pandai memanjat pohon dan suka pisang"),
+        TekaTekiItem("Beruang", "hewan besar berbulu tebal yang suka madu")
+    )
+}

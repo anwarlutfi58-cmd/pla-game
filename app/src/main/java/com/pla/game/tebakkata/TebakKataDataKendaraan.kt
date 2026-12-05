@@ -1,0 +1,22 @@
+package com.pla.game.tebakkata
+
+/** Bank kata Tebak Kata kategori {label}: file ini hanya berisi kata-kata kategori ini. */
+object TebakKataDataKendaraan {
+    const val KATEGORI: String = "Kendaraan"
+    val kata: List<String> = listOf(
+        "SEPEDA", "SEPEDA MOTOR", "MOBIL", "BUS", "TRUK", "KERETA API",
+        "PESAWAT TERBANG", "HELIKOPTER", "KAPAL LAUT", "PERAHU", "KAPAL SELAM", "BECAK",
+        "ANDONG", "ANGKUTAN KOTA", "TAKSI", "AMBULANS", "MOBIL PEMADAM", "MOBIL POLISI",
+        "SEPEDA LISTRIK", "SKUTER", "KERETA CEPAT", "TREM", "MONOREL", "KERETA LISTRIK",
+        "KAPAL FERI", "PERAHU KARET", "KANO", "JET SKI", "BALON UDARA", "ROKET",
+        "DRONE", "TRAKTOR", "EKSKAVATOR", "BULDOSER", "MOBIL DEREK", "FORKLIF",
+        "SEPEDA RODA TIGA", "KURSI RODA", "LIFT", "ESKALATOR", "DELMAN", "DOKAR",
+        "SADO", "BAJAJ", "BEMO", "OPLET", "MIKROLET", "METROMINI",
+        "TRANSJAKARTA", "BUSWAY", "KERETA BAWAH TANAH", "MRT", "LRT", "KERETA GANTUNG",
+        "GONDOLA", "FUNICULAR", "KAPAL PESIAR", "KAPAL TANKER", "KAPAL KARGO", "KAPAL IKAN",
+        "KAPAL PERANG", "KAPAL INDUK", "KAPAL LAYAR", "PERAHU LAYAR", "SAMPAN", "JUKUNG",
+        "KETEK", "GETEK", "RAKIT", "PERAHU DAYUNG", "PERAHU MOTOR", "SPEEDBOAT",
+        "KAPAL PENUMPANG", "PESAWAT JET", "PESAWAT PROPELER", "PESAWAT KARGO", "PESAWAT TEMPUR", "PESAWAT LATIH",
+        "HELIKOPTER POLISI", "PESAWAT UAP"
+    )
+}

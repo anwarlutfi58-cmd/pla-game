@@ -1,21 +1,21 @@
 package com.pla.game.puzzlegeser
 
-/** Logika Puzzle Geser saja: susunan ubin, penggeseran, keadaan selesai. Tanpa tampilan. */
+
+/**
+ * Logika Puzzle Geser saja: susunan ubin per level dari PuzzleGeserLevel
+ * (pasti bisa diselesaikan dan berbeda untuk level 1..1000),
+ * penggeseran, dan keadaan selesai. Tanpa tampilan.
+ */
 class PuzzleGeserEngine {
     val ubin = IntArray(9)
+    var level = 1; private set
     var langkah = 0; private set
 
-    fun mulai() {
-        for (i in 0..8) ubin[i] = if (i == 8) 0 else i + 1
+    fun mulai(levelBaru: Int) {
+        level = levelBaru
+        val awal = PuzzleGeserLevel.susunanUntuk(level)
+        for (i in 0..8) ubin[i] = awal[i]
         langkah = 0
-        // Acak dengan langkah acak yang sah dari keadaan selesai, jadi pasti bisa diselesaikan.
-        var kosong = 8
-        repeat(80) {
-            val tetangga = tetangga(kosong)
-            val pilih = tetangga.random()
-            ubin[kosong] = ubin[pilih]; ubin[pilih] = 0; kosong = pilih
-        }
-        if (selesai()) mulai()
     }
 
     fun tetangga(posisi: Int): List<Int> {
@@ -42,5 +42,10 @@ class PuzzleGeserEngine {
     fun selesai(): Boolean {
         for (i in 0..7) if (ubin[i] != i + 1) return false
         return ubin[8] == 0
+    }
+
+    companion object {
+        /** Deskriptor unik konten satu level: susunan ubin awal level itu. */
+        fun deskriptor(level: Int): String = PuzzleGeserLevel.deskriptor(level)
     }
 }

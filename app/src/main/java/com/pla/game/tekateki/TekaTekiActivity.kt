@@ -1,16 +1,27 @@
 package com.pla.game.tekateki
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
+import com.pla.game.common.level.LevelProgress
 
-/** Layar Teka-Teki: hanya mengatur tampilan. Logika di TekaTekiEngine, data di TekaTekiData, navigasi di TekaTekiNavigation. */
+/**
+ * Layar Teka-Teki: hanya mengatur tampilan.
+ * Logika di TekaTekiEngine, soal per level di TekaTekiLevelGenerator,
+ * bank per tema di file TekaTekiData<Tema>, progres di TekaTekiProgress.
+ */
 class TekaTekiActivity : AppCompatActivity() {
 
     private val engine = TekaTekiEngine()
+    private lateinit var progress: LevelProgress
+    private var temaId: String = TekaTekiTema.daftar.first().id
+    private var level: Int = 1
+    private var levelSelesai = false
+
     private lateinit var txtStatus: TextView
     private lateinit var txtSoal: TextView
     private lateinit var btnBerikutnya: Button
@@ -19,6 +30,10 @@ class TekaTekiActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.tekateki_activity)
+        temaId = intent.getStringExtra(LevelProgress.EXTRA_THEME) ?: TekaTekiProgress.temaTerakhir(this)
+        progress = TekaTekiProgress.create(this, temaId)
+        level = intent.getIntExtra(LevelProgress.EXTRA_LEVEL, -1)
+            .takeIf { it in 1..LevelProgress.MAX_LEVEL } ?: progress.currentLevel
         txtStatus = findViewById(R.id.tekatekiStatus)
         txtSoal = findViewById(R.id.tekatekiSoal)
         btnBerikutnya = findViewById(R.id.tekatekiBerikutnya)
@@ -28,20 +43,42 @@ class TekaTekiActivity : AppCompatActivity() {
         btnPilihan.add(findViewById(R.id.tekatekiPilihan4))
         btnPilihan.forEachIndexed { i, btn -> btn.setOnClickListener { jawab(i) } }
         btnBerikutnya.setOnClickListener {
-            if (engine.isTerakhir) engineMulai() else { engine.berikutnya(); tampilkanSoal() }
+            when {
+                levelSelesai -> bukaLevel(level + 1)
+                engine.isTerakhir -> tampilkanSoal()
+                else -> { engine.berikutnya(); tampilkanSoal() }
+            }
         }
-        findViewById<Button>(R.id.tekatekiMainLagi).setOnClickListener { engineMulai() }
+        findViewById<Button>(R.id.tekatekiMainLagi).apply {
+            text = "Ulangi Level Ini"
+            contentDescription = "Ulangi level ini dari awal"
+            setOnClickListener { mulaiLevel(level) }
+        }
         TekaTekiNavigation.setup(this, findViewById(R.id.tekatekiKembali), findViewById(R.id.tekatekiBantuan))
-        engineMulai()
+        mulaiLevel(level)
     }
 
-    private fun engineMulai() {
-        engine.mulai()
+    private fun mulaiLevel(nomor: Int) {
+        level = nomor.coerceAtMost(LevelProgress.MAX_LEVEL)
+        levelSelesai = false
+        engine.mulai(temaId, level)
+        progress.setCurrent(level)
         tampilkanSoal()
+    }
+
+    private fun bukaLevel(nomor: Int) {
+        if (nomor > LevelProgress.MAX_LEVEL) { finish(); return }
+        startActivity(
+            Intent(this, TekaTekiActivity::class.java)
+                .putExtra(LevelProgress.EXTRA_LEVEL, nomor)
+                .putExtra(LevelProgress.EXTRA_THEME, temaId)
+        )
+        finish()
     }
 
     private fun tampilkanSoal() {
         val soal = engine.soalSekarang
+        val tema = TekaTekiTema.byId(temaId)
         txtSoal.text = soal.pertanyaan
         txtSoal.contentDescription = "Soal nomor ${engine.indeks + 1}. ${soal.pertanyaan}"
         soal.pilihan.forEachIndexed { i, teks ->
@@ -50,22 +87,29 @@ class TekaTekiActivity : AppCompatActivity() {
             btnPilihan[i].isEnabled = true
         }
         btnBerikutnya.visibility = View.GONE
-        setStatus("Soal ${engine.indeks + 1} dari ${engine.total}. Skor sementara ${engine.skor}.")
+        setStatus("Level $level, tema ${tema.nama}. Soal ${engine.indeks + 1} dari ${engine.total}. Skor sementara ${engine.skor}.")
     }
 
     private fun jawab(pilihan: Int) {
         val pesan = engine.jawab(pilihan) ?: return
         btnPilihan.forEach { it.isEnabled = false }
         if (engine.isTerakhir) {
-            btnBerikutnya.text = "Selesai, Main Lagi"
-            btnBerikutnya.contentDescription = "Selesai, main lagi dari awal"
-            setStatus("$pesan Permainan selesai. Skor akhir kamu ${engine.skor} dari ${engine.total * 10}.")
+            levelSelesai = true
+            progress.completeLevel(level, engine.skor)
+            btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
+            btnBerikutnya.contentDescription = if (level >= LevelProgress.MAX_LEVEL) "Semua level selesai, kembali" else "Lanjut ke level ${level + 1}"
+            setStatus("$pesan Level $level selesai! Skor level ini ${engine.skor} dari ${engine.total * 10}. Level ${level + 1} sudah terbuka.")
         } else {
             btnBerikutnya.text = "Soal Berikutnya"
             btnBerikutnya.contentDescription = "Lanjut ke soal berikutnya"
             setStatus(pesan)
         }
         btnBerikutnya.visibility = View.VISIBLE
+    }
+
+    override fun onPause() {
+        super.onPause()
+        if (!levelSelesai) progress.setCurrent(level)
     }
 
     private fun setStatus(teks: String) {

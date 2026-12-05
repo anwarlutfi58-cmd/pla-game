@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema {label}: file ini hanya berisi nama dan ciri khas tiap butir tema ini. */
+object TekaTekiDataMakanan {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Nasi", "makanan pokok dari beras yang dimasak"),
+        TekaTekiItem("Nasi Goreng", "nasi yang digoreng dengan bumbu dan kecap"),
+        TekaTekiItem("Mi Goreng", "mi yang digoreng dengan sayur dan telur"),
+        TekaTekiItem("Soto", "sup berkuah kuning dengan daging dan sayur"),
+        TekaTekiItem("Bakso", "bola daging yang disajikan dengan kuah panas"),
+        TekaTekiItem("Sate", "daging tusuk yang dibakar dan disiram bumbu kacang"),
+        TekaTekiItem("Rendang", "masakan daging sapi berbumbu kaya dari Sumatra Barat"),
+        TekaTekiItem("Gado-Gado", "sayur rebus dengan bumbu kacang dan kerupuk"),
+        TekaTekiItem("Sambal", "saus pedas pendamping makanan"),
+        TekaTekiItem("Tempe", "makanan dari kedelai fermentasi yang digoreng"),
+        TekaTekiItem("Tahu", "makanan putih lembut dari kedelai"),
+        TekaTekiItem("Telur Dadar", "telur kocok yang digoreng melebar"),
+        TekaTekiItem("Ayam Goreng", "ayam yang digoreng garing dan berbumbu"),
+        TekaTekiItem("Ikan Bakar", "ikan yang dibakar di atas bara api"),
+        TekaTekiItem("Sayur Asem", "sup sayur berkuah asam yang segar"),
+        TekaTekiItem("Roti", "makanan dari tepung yang dipanggang"),
+        TekaTekiItem("Kue", "makanan manis kecil untuk camilan"),
+        TekaTekiItem("Biskuit", "camilan kering dan renyah dalam kemasan"),
+        TekaTekiItem("Permen", "camilan manis kecil yang diisap"),
+        TekaTekiItem("Cokelat", "makanan manis dari biji kakao"),
+        TekaTekiItem("Es Krim", "makanan beku manis yang lembut dan dingin"),
+        TekaTekiItem("Puding", "makanan lembut dan manis seperti agar-agar"),
+        TekaTekiItem("Kerupuk", "camilan kering renyah pendamping makan"),
+        TekaTekiItem("Pisang Goreng", "pisang yang digoreng dengan balutan tepung"),
+        TekaTekiItem("Bakwan", "gorengan sayur dari adonan tepung"),
+        TekaTekiItem("Teh", "minuman daun beraroma yang enak diminum hangat"),
+        TekaTekiItem("Kopi", "minuman dari biji sangrai yang membuat mata melek"),
+        TekaTekiItem("Susu", "minuman putih bergizi dari sapi"),
+        TekaTekiItem("Jus Jeruk", "minuman dari perasan buah jeruk"),
+        TekaTekiItem("Es Teh", "teh dingin dengan es batu yang menyegarkan"),
+        TekaTekiItem("Sirup", "minuman manis kental yang dicampur air"),
+        TekaTekiItem("Air Putih", "minuman paling sehat yang tanpa rasa dan warna"),
+        TekaTekiItem("Minuman Bersoda", "minuman bergelembung yang mendesis saat dibuka"),
+        TekaTekiItem("Bubur", "makanan lembek dari beras yang dimasak lama"),
+        TekaTekiItem("Lontong", "nasi padat dibungkus daun pisang berbentuk lonjong"),
+        TekaTekiItem("Ketupat", "nasi padat berbentuk anyaman daun kelapa"),
+        TekaTekiItem("Pempek", "makanan ikan dari Palembang dengan kuah cuko"),
+        TekaTekiItem("Martabak", "makanan tebal manis atau berisi telur yang digoreng di wajan besar"),
+        TekaTekiItem("Donat", "kue bulat berlubang di tengah dengan taburan gula"),
+        TekaTekiItem("Pizza", "makanan Italia berbentuk bundar dengan keju leleh")
+    )
+}

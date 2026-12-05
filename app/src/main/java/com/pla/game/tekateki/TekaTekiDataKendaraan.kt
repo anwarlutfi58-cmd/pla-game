@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema {label}: file ini hanya berisi nama dan ciri khas tiap butir tema ini. */
+object TekaTekiDataKendaraan {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Sepeda", "kendaraan roda dua yang dikayuh dengan kaki"),
+        TekaTekiItem("Sepeda Motor", "kendaraan roda dua bermesin yang memakai bahan bakar"),
+        TekaTekiItem("Mobil", "kendaraan roda empat yang bisa memuat satu keluarga"),
+        TekaTekiItem("Bus", "kendaraan besar pengangkut banyak penumpang"),
+        TekaTekiItem("Truk", "kendaraan besar pengangkut barang"),
+        TekaTekiItem("Kereta Api", "kendaraan panjang yang berjalan di atas rel"),
+        TekaTekiItem("Pesawat Terbang", "kendaraan udara yang terbang tinggi di langit"),
+        TekaTekiItem("Helikopter", "kendaraan udara dengan baling-baling di atasnya"),
+        TekaTekiItem("Kapal Laut", "kendaraan air besar yang berlayar di laut"),
+        TekaTekiItem("Perahu", "kendaraan air kecil yang terbuat dari kayu"),
+        TekaTekiItem("Kapal Selam", "kendaraan yang bisa menyelam di bawah laut"),
+        TekaTekiItem("Becak", "kendaraan roda tiga yang dikayuh"),
+        TekaTekiItem("Andong", "kendaraan tradisional yang ditarik kuda"),
+        TekaTekiItem("Angkutan Kota", "mobil kecil pengangkut penumpang di dalam kota"),
+        TekaTekiItem("Taksi", "mobil sewaan dengan argo untuk penumpang"),
+        TekaTekiItem("Ambulans", "mobil khusus pengangkut orang sakit yang bersirene"),
+        TekaTekiItem("Mobil Pemadam", "mobil merah pembawa air untuk memadamkan api"),
+        TekaTekiItem("Mobil Polisi", "mobil petugas keamanan yang bersirene"),
+        TekaTekiItem("Sepeda Listrik", "sepeda dengan motor listrik dan baterai"),
+        TekaTekiItem("Skuter", "kendaraan roda dua kecil yang ringan"),
+        TekaTekiItem("Kereta Cepat", "kereta modern yang melaju sangat kencang"),
+        TekaTekiItem("Trem", "kereta ringan yang berjalan di jalan kota"),
+        TekaTekiItem("Monorel", "kereta yang berjalan di rel tunggal di atas jalan"),
+        TekaTekiItem("Kereta Listrik", "kereta penumpang bertenaga listrik di kota besar"),
+        TekaTekiItem("Kapal Feri", "kapal penyeberangan pengangkut orang dan kendaraan"),
+        TekaTekiItem("Perahu Karet", "perahu yang bisa dipompa berisi udara"),
+        TekaTekiItem("Kano", "perahu kecil panjang yang digerakkan dengan dayung"),
+        TekaTekiItem("Jet Ski", "kendaraan air kecil yang melaju di permukaan laut"),
+        TekaTekiItem("Balon Udara", "kendaraan udara dengan balon besar dan keranjang"),
+        TekaTekiItem("Roket", "kendaraan yang meluncur ke luar angkasa"),
+        TekaTekiItem("Drone", "kendaraan udara tanpa awak yang dikendalikan dari jauh"),
+        TekaTekiItem("Traktor", "kendaraan pertanian untuk membajak sawah"),
+        TekaTekiItem("Ekskavator", "alat berat berlengan besar untuk menggali tanah"),
+        TekaTekiItem("Buldoser", "alat berat beroda rantai untuk meratakan tanah"),
+        TekaTekiItem("Mobil Derek", "kendaraan penarik mobil yang mogok"),
+        TekaTekiItem("Forklif", "alat berat kecil untuk mengangkat barang di gudang"),
+        TekaTekiItem("Sepeda Roda Tiga", "sepeda dengan tiga roda untuk anak-anak"),
+        TekaTekiItem("Kursi Roda", "alat bantu beroda untuk orang yang sulit berjalan"),
+        TekaTekiItem("Lift", "kotak naik turun di dalam gedung bertingkat"),
+        TekaTekiItem("Eskalator", "tangga berjalan yang ada di mal dan bandara")
+    )
+}

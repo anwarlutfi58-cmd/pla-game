@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema {label}: file ini hanya berisi nama dan ciri khas tiap butir tema ini. */
+object TekaTekiDataAlam {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Gunung", "tanah yang menjulang tinggi ke langit"),
+        TekaTekiItem("Sungai", "aliran air panjang yang mengalir menuju laut"),
+        TekaTekiItem("Laut", "hamparan air asin yang sangat luas"),
+        TekaTekiItem("Pantai", "tepi laut berpasir tempat ombak datang"),
+        TekaTekiItem("Danau", "genangan air luas yang dikelilingi daratan"),
+        TekaTekiItem("Air Terjun", "air sungai yang jatuh dari ketinggian"),
+        TekaTekiItem("Hutan", "kawasan luas yang penuh pepohonan lebat"),
+        TekaTekiItem("Pohon", "tumbuhan besar berbatang kayu dan berdaun rindang"),
+        TekaTekiItem("Bunga", "bagian tumbuhan yang indah dan berwarna-warni"),
+        TekaTekiItem("Rumput", "tumbuhan hijau pendek yang menutupi tanah"),
+        TekaTekiItem("Batu", "benda keras padat yang berasal dari alam"),
+        TekaTekiItem("Pasir", "butiran halus yang banyak di pantai dan gurun"),
+        TekaTekiItem("Tanah", "tempat kita berpijak dan menanam tumbuhan"),
+        TekaTekiItem("Matahari", "bintang terdekat yang memberi cahaya dan panas"),
+        TekaTekiItem("Bulan", "satelit bumi yang tampak bersinar di malam hari"),
+        TekaTekiItem("Bintang", "benda langit yang berkelip di malam hari"),
+        TekaTekiItem("Awan", "kumpulan uap air putih yang melayang di langit"),
+        TekaTekiItem("Hujan", "air yang turun dari langit"),
+        TekaTekiItem("Petir", "kilatan cahaya di langit saat badai"),
+        TekaTekiItem("Guntur", "suara gemuruh yang terdengar setelah kilatan petir"),
+        TekaTekiItem("Pelangi", "lengkungan warna-warni di langit setelah hujan"),
+        TekaTekiItem("Angin", "udara yang bergerak dan terasa sejuk"),
+        TekaTekiItem("Salju", "butiran es putih yang turun di negeri dingin"),
+        TekaTekiItem("Es", "air yang membeku menjadi keras"),
+        TekaTekiItem("Api", "sumber panas dan cahaya dari pembakaran"),
+        TekaTekiItem("Gunung Berapi", "gunung yang bisa meletus mengeluarkan lava"),
+        TekaTekiItem("Lava", "batuan cair panas yang keluar dari gunung berapi"),
+        TekaTekiItem("Gempa", "getaran bumi yang bisa mengguncang bangunan"),
+        TekaTekiItem("Ombak", "gelombang air laut yang bergulung menuju pantai"),
+        TekaTekiItem("Pulau", "daratan yang dikelilingi air"),
+        TekaTekiItem("Lembah", "daerah rendah di antara dua gunung"),
+        TekaTekiItem("Bukit", "tanah tinggi yang lebih kecil daripada gunung"),
+        TekaTekiItem("Gurun", "daerah kering yang luas, penuh pasir, dan sangat panas"),
+        TekaTekiItem("Rawa", "tanah basah yang selalu tergenang air"),
+        TekaTekiItem("Sawah", "lahan berair tempat menanam padi"),
+        TekaTekiItem("Kebun", "lahan tempat menanam sayur, buah, dan bunga"),
+        TekaTekiItem("Taman", "tempat hijau berbunga untuk bersantai"),
+        TekaTekiItem("Gua", "lubang besar alami di dalam gunung atau bukit"),
+        TekaTekiItem("Karang", "batu laut tempat hidup ikan-ikan kecil"),
+        TekaTekiItem("Mata Air", "sumber air jernih yang keluar dari dalam tanah")
+    )
+}

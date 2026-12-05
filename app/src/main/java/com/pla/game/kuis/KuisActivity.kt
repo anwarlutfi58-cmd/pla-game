@@ -1,15 +1,20 @@
 package com.pla.game.kuis
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
+import com.pla.game.common.level.LevelProgress
 
-/** Layar Kuis: hanya tampilan. Logika di KuisEngine, data di KuisData, navigasi di KuisNavigation. */
+/** Layar Kuis: hanya tampilan. Logika di KuisEngine, soal per level di KuisLevelGenerator, progres di KuisProgress. */
 class KuisActivity : AppCompatActivity() {
     private val engine = KuisEngine()
+    private lateinit var progress: LevelProgress
+    private var level = 1
+    private var levelSelesai = false
     private lateinit var txtStatus: TextView
     private lateinit var txtSoal: TextView
     private lateinit var btnBerikutnya: Button
@@ -18,6 +23,9 @@ class KuisActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.kuis_activity)
+        progress = KuisProgress.create(this)
+        level = intent.getIntExtra(LevelProgress.EXTRA_LEVEL, -1)
+            .takeIf { it in 1..LevelProgress.MAX_LEVEL } ?: progress.currentLevel
         txtStatus = findViewById(R.id.kuisStatus)
         txtSoal = findViewById(R.id.kuisSoal)
         btnBerikutnya = findViewById(R.id.kuisBerikutnya)
@@ -27,14 +35,33 @@ class KuisActivity : AppCompatActivity() {
         btnPilihan.add(findViewById(R.id.kuisPilihan4))
         btnPilihan.forEachIndexed { i, btn -> btn.setOnClickListener { jawab(i) } }
         btnBerikutnya.setOnClickListener {
-            if (engine.isTerakhir) mulai() else { engine.berikutnya(); tampilkan() }
+            when {
+                levelSelesai -> bukaLevel(level + 1)
+                else -> { engine.berikutnya(); tampilkan() }
+            }
         }
-        findViewById<Button>(R.id.kuisMainLagi).setOnClickListener { mulai() }
+        findViewById<Button>(R.id.kuisMainLagi).apply {
+            text = "Ulangi Level Ini"
+            contentDescription = "Ulangi level ini dari awal"
+            setOnClickListener { mulaiLevel(level) }
+        }
         KuisNavigation.setup(this, findViewById(R.id.kuisKembali), findViewById(R.id.kuisBantuan))
-        mulai()
+        mulaiLevel(level)
     }
 
-    private fun mulai() { engine.mulai(); tampilkan() }
+    private fun mulaiLevel(nomor: Int) {
+        level = nomor.coerceAtMost(LevelProgress.MAX_LEVEL)
+        levelSelesai = false
+        engine.mulai(level)
+        progress.setCurrent(level)
+        tampilkan()
+    }
+
+    private fun bukaLevel(nomor: Int) {
+        if (nomor > LevelProgress.MAX_LEVEL) { finish(); return }
+        startActivity(Intent(this, KuisActivity::class.java).putExtra(LevelProgress.EXTRA_LEVEL, nomor))
+        finish()
+    }
 
     private fun tampilkan() {
         val soal = engine.soalSekarang
@@ -46,22 +73,29 @@ class KuisActivity : AppCompatActivity() {
             btnPilihan[i].isEnabled = true
         }
         btnBerikutnya.visibility = View.GONE
-        setStatus("Soal ${engine.indeks + 1} dari ${engine.total}. Skor sementara ${engine.skor}.")
+        setStatus("Level $level. Soal ${engine.indeks + 1} dari ${engine.total}. Skor sementara ${engine.skor}.")
     }
 
     private fun jawab(pilihan: Int) {
         val pesan = engine.jawab(pilihan) ?: return
         btnPilihan.forEach { it.isEnabled = false }
         if (engine.isTerakhir) {
-            btnBerikutnya.text = "Selesai, Main Lagi"
-            btnBerikutnya.contentDescription = "Selesai, main lagi dari awal"
-            setStatus("$pesan Kuis selesai. Skor akhir kamu ${engine.skor} dari ${engine.total * 10}.")
+            levelSelesai = true
+            progress.completeLevel(level, engine.skor)
+            btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
+            btnBerikutnya.contentDescription = if (level >= LevelProgress.MAX_LEVEL) "Semua level selesai, kembali" else "Lanjut ke level ${level + 1}"
+            setStatus("$pesan Level $level selesai! Skor level ini ${engine.skor} dari ${engine.total * 10}. Level ${level + 1} sudah terbuka.")
         } else {
             btnBerikutnya.text = "Soal Berikutnya"
             btnBerikutnya.contentDescription = "Lanjut ke soal berikutnya"
             setStatus(pesan)
         }
         btnBerikutnya.visibility = View.VISIBLE
+    }
+
+    override fun onPause() {
+        super.onPause()
+        if (!levelSelesai) progress.setCurrent(level)
     }
 
     private fun setStatus(teks: String) { txtStatus.text = teks; txtStatus.contentDescription = teks }

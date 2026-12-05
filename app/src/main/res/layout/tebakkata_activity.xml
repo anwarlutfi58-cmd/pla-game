@@ -11,6 +11,7 @@
         <TextView android:id="@+id/tebakkataPetunjuk" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="@color/game_text_soft" android:textSize="16sp" />
         <EditText android:id="@+id/tebakkataInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Ketik satu huruf" android:inputType="text" android:maxLength="1" android:textColor="@color/game_text" android:textSize="20sp" android:contentDescription="Kolom ketik satu huruf tebakan" />
         <Button android:id="@+id/tebakkataTombol" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="56dp" android:text="Tebak Huruf" android:contentDescription="Kirim tebakan huruf" />
+        <Button android:id="@+id/tebakkataBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
         <Button android:id="@+id/tebakkataMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
     </LinearLayout>
 </ScrollView>

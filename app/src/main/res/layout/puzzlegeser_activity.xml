@@ -23,6 +23,7 @@
             <Button android:id="@+id/puzzlegeserUbin8" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
         </LinearLayout>
 
+        <Button android:id="@+id/puzzlegeserBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
         <Button android:id="@+id/puzzlegeserMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
     </LinearLayout>
 </ScrollView>

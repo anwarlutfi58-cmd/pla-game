@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/game_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kuis Pengetahuan" android:textColor="@color/game_accent" android:textSize="26sp" android:textStyle="bold" android:contentDescription="Permainan Kuis Pengetahuan, layar pilihan level" />
+        <TextView android:id="@+id/kuisStartInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <Button android:id="@+id/kuisStartLanjutkan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Lanjutkan" />
+        <EditText android:id="@+id/kuisStartInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Nomor level 1 sampai 1000" android:inputType="number" android:textColor="@color/game_text" android:textSize="20sp" android:contentDescription="Kolom ketik nomor level yang ingin dibuka" />
+        <Button android:id="@+id/kuisStartBuka" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Buka Level" />
+        <Button android:id="@+id/kuisStartAwal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Main dari Awal (Level 1)" />
+        <Button android:id="@+id/kuisStartBantuan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Bantuan" />
+        <Button android:id="@+id/kuisStartKembali" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Kembali" />
+    </LinearLayout>
+</ScrollView>

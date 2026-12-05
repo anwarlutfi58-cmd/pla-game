@@ -30,16 +30,16 @@ class MainActivityMenuClickTest {
     private val expectedTargets = listOf(
         "com.pla.ulartangga.MainActivity",
         "com.pla.catur.MainActivity",
-        "com.pla.game.tekateki.TekaTekiActivity",
-        "com.pla.game.tictactoe.TicTacToeActivity",
-        "com.pla.game.tebakangka.TebakAngkaActivity",
-        "com.pla.game.memori.MemoriActivity",
-        "com.pla.game.kuis.KuisActivity",
-        "com.pla.game.batuguntingkertas.BatuGuntingKertasActivity",
-        "com.pla.game.tebakkata.TebakKataActivity",
-        "com.pla.game.sudokumini.SudokuMiniActivity",
-        "com.pla.game.reaksicepat.ReaksiCepatActivity",
-        "com.pla.game.puzzlegeser.PuzzleGeserActivity"
+        "com.pla.game.tekateki.TekaTekiStartActivity",
+        "com.pla.game.tictactoe.TicTacToeStartActivity",
+        "com.pla.game.tebakangka.TebakAngkaStartActivity",
+        "com.pla.game.memori.MemoriStartActivity",
+        "com.pla.game.kuis.KuisStartActivity",
+        "com.pla.game.batuguntingkertas.BatuGuntingKertasStartActivity",
+        "com.pla.game.tebakkata.TebakKataStartActivity",
+        "com.pla.game.sudokumini.SudokuMiniStartActivity",
+        "com.pla.game.reaksicepat.ReaksiCepatStartActivity",
+        "com.pla.game.puzzlegeser.PuzzleGeserStartActivity"
     )
 
     /** Mensimulasikan ACTION_CLICK aksesibilitas pada sebuah view baris. */

@@ -1,0 +1,48 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema {label}: file ini hanya berisi nama dan ciri khas tiap butir tema ini. */
+object TekaTekiDataProfesi {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Dokter", "mengobati orang sakit di rumah sakit"),
+        TekaTekiItem("Perawat", "membantu dokter merawat pasien"),
+        TekaTekiItem("Guru", "mengajar murid di sekolah"),
+        TekaTekiItem("Polisi", "menjaga keamanan dan mengatur lalu lintas"),
+        TekaTekiItem("Tentara", "menjaga pertahanan negara"),
+        TekaTekiItem("Petani", "menanam padi dan sayur di sawah"),
+        TekaTekiItem("Nelayan", "menangkap ikan di laut"),
+        TekaTekiItem("Pedagang", "menjual barang di pasar atau toko"),
+        TekaTekiItem("Koki", "memasak makanan di restoran"),
+        TekaTekiItem("Pramusaji", "melayani tamu dan mengantar makanan di restoran"),
+        TekaTekiItem("Sopir", "mengemudikan mobil atau bus"),
+        TekaTekiItem("Masinis", "mengemudikan kereta api"),
+        TekaTekiItem("Pilot", "menerbangkan pesawat terbang"),
+        TekaTekiItem("Nakhoda", "memimpin kapal laut"),
+        TekaTekiItem("Tukang Kayu", "membuat meja dan lemari dari kayu"),
+        TekaTekiItem("Tukang Bangunan", "membangun rumah dan gedung"),
+        TekaTekiItem("Penjahit", "menjahit pakaian"),
+        TekaTekiItem("Dokter Gigi", "mengobati gigi yang sakit"),
+        TekaTekiItem("Bidan", "membantu ibu melahirkan bayi"),
+        TekaTekiItem("Apoteker", "meracik dan memberikan obat di apotek"),
+        TekaTekiItem("Hakim", "memutuskan perkara di pengadilan"),
+        TekaTekiItem("Pengacara", "membela klien di pengadilan"),
+        TekaTekiItem("Wartawan", "mencari dan menulis berita"),
+        TekaTekiItem("Penulis", "menulis buku dan cerita"),
+        TekaTekiItem("Penyanyi", "menyanyikan lagu di panggung"),
+        TekaTekiItem("Pelukis", "melukis gambar di atas kanvas"),
+        TekaTekiItem("Pesepak Bola", "bermain sepak bola secara profesional"),
+        TekaTekiItem("Petinju", "bertinju di atas ring"),
+        TekaTekiItem("Kurir", "mengantar paket dan surat ke rumah-rumah"),
+        TekaTekiItem("Pemadam Kebakaran", "memadamkan api saat terjadi kebakaran"),
+        TekaTekiItem("Montir", "memperbaiki kendaraan di bengkel"),
+        TekaTekiItem("Pemangkas Rambut", "memotong rambut pelanggan"),
+        TekaTekiItem("Satpam", "menjaga keamanan gedung dan kantor"),
+        TekaTekiItem("Petugas Kebersihan", "membersihkan jalan dan lingkungan"),
+        TekaTekiItem("Arsitek", "merancang gambar bangunan"),
+        TekaTekiItem("Pemrogram", "membuat aplikasi dan program komputer"),
+        TekaTekiItem("Peternak", "memelihara hewan ternak seperti sapi dan ayam"),
+        TekaTekiItem("Penambang", "menggali hasil tambang dari dalam bumi"),
+        TekaTekiItem("Antariksawan", "pergi ke luar angkasa dengan roket"),
+        TekaTekiItem("Ilmuwan", "meneliti ilmu pengetahuan di laboratorium"),
+        TekaTekiItem("Fotografer", "memotret gambar dengan kamera")
+    )
+}

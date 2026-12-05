@@ -10,6 +10,7 @@
         <Button android:id="@+id/batuguntingkertasBatu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Batu" android:contentDescription="Pilih Batu" />
         <Button android:id="@+id/batuguntingkertasGunting" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Gunting" android:contentDescription="Pilih Gunting" />
         <Button android:id="@+id/batuguntingkertasKertas" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Kertas" android:contentDescription="Pilih Kertas" />
+        <Button android:id="@+id/batuguntingkertasBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
         <Button android:id="@+id/batuguntingkertasMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
     </LinearLayout>
 </ScrollView>

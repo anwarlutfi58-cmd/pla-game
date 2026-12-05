@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema {label}: file ini hanya berisi nama dan ciri khas tiap butir tema ini. */
+object TekaTekiDataTubuh {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Mata", "indera untuk melihat"),
+        TekaTekiItem("Hidung", "indera untuk mencium bau dan bernapas"),
+        TekaTekiItem("Telinga", "indera untuk mendengar suara"),
+        TekaTekiItem("Mulut", "tempat masuk makanan dan untuk berbicara"),
+        TekaTekiItem("Lidah", "indera untuk mengecap rasa"),
+        TekaTekiItem("Gigi", "bagian keras di mulut untuk mengunyah makanan"),
+        TekaTekiItem("Rambut", "yang tumbuh di kepala dan melindungi kulit kepala"),
+        TekaTekiItem("Kepala", "bagian tubuh paling atas tempat otak berada"),
+        TekaTekiItem("Otak", "pusat pikiran dan pengatur seluruh tubuh"),
+        TekaTekiItem("Leher", "penghubung kepala dengan badan"),
+        TekaTekiItem("Bahu", "bagian di samping leher tempat lengan bergantung"),
+        TekaTekiItem("Tangan", "anggota badan untuk memegang dan menulis"),
+        TekaTekiItem("Jari", "bagian kecil di ujung tangan yang jumlahnya sepuluh"),
+        TekaTekiItem("Kuku", "bagian keras di ujung jari"),
+        TekaTekiItem("Kaki", "anggota badan untuk berjalan dan berlari"),
+        TekaTekiItem("Lutut", "sendi di tengah kaki yang bisa menekuk"),
+        TekaTekiItem("Jantung", "organ yang memompa darah ke seluruh tubuh"),
+        TekaTekiItem("Paru-Paru", "organ untuk bernapas yang ada di dalam dada"),
+        TekaTekiItem("Perut", "bagian badan tempat makanan dicerna"),
+        TekaTekiItem("Punggung", "bagian belakang badan"),
+        TekaTekiItem("Kulit", "lapisan terluar yang membungkus tubuh"),
+        TekaTekiItem("Darah", "cairan merah yang mengalir di dalam tubuh"),
+        TekaTekiItem("Tulang", "rangka keras penyangga tubuh"),
+        TekaTekiItem("Vitamin", "zat penting dari makanan agar tubuh sehat"),
+        TekaTekiItem("Protein", "zat pembangun tubuh yang ada di telur, ikan, dan daging"),
+        TekaTekiItem("Kalsium", "zat yang membuat tulang dan gigi kuat, banyak terdapat di susu"),
+        TekaTekiItem("Demam", "keadaan suhu badan panas di atas normal"),
+        TekaTekiItem("Batuk", "suara keras dari tenggorokan saat sakit atau tersedak"),
+        TekaTekiItem("Pilek", "hidung berair dan tersumbat karena flu"),
+        TekaTekiItem("Bersin", "hembusan udara keras yang tiba-tiba keluar dari hidung"),
+        TekaTekiItem("Termometer", "alat untuk mengukur suhu badan"),
+        TekaTekiItem("Stetoskop", "alat dokter untuk mendengar detak jantung"),
+        TekaTekiItem("Obat", "bahan untuk menyembuhkan penyakit"),
+        TekaTekiItem("Vaksin", "suntikan untuk mencegah penyakit"),
+        TekaTekiItem("Masker", "penutup hidung dan mulut agar tidak tertular penyakit"),
+        TekaTekiItem("Olahraga", "kegiatan menggerakkan badan agar sehat"),
+        TekaTekiItem("Tidur", "istirahat dengan memejamkan mata di malam hari"),
+        TekaTekiItem("Sarapan", "makan pagi sebelum beraktivitas"),
+        TekaTekiItem("Air Minum", "minuman sehat yang dianjurkan delapan gelas sehari"),
+        TekaTekiItem("Mandi", "kegiatan membersihkan badan dengan air dan sabun")
+    )
+}

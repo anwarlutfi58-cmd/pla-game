@@ -8,6 +8,7 @@
         </LinearLayout>
         <TextView android:id="@+id/reaksicepatStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
         <Button android:id="@+id/reaksicepatTombol" android:layout_width="match_parent" android:layout_height="180dp" android:layout_marginTop="20dp" android:text="Mulai" android:textSize="22sp" android:contentDescription="Tombol mulai dan ketuk reaksi" />
+        <Button android:id="@+id/reaksicepatBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
         <Button android:id="@+id/reaksicepatMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
     </LinearLayout>
 </ScrollView>

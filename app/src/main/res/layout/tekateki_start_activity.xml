@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/game_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Teka-Teki" android:textColor="@color/game_accent" android:textSize="26sp" android:textStyle="bold" android:contentDescription="Permainan Teka-Teki, layar pilihan tema dan level" />
+        <TextView android:id="@+id/tekatekiStartInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Pilih Tema" android:textColor="@color/game_text" android:textSize="18sp" android:textStyle="bold" android:contentDescription="Pilih tema teka-teki" />
+        <LinearLayout android:id="@+id/tekatekiStartTemaContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <Button android:id="@+id/tekatekiStartLanjutkan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Lanjutkan" />
+        <EditText android:id="@+id/tekatekiStartInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Nomor level 1 sampai 1000" android:inputType="number" android:textColor="@color/game_text" android:textSize="20sp" android:contentDescription="Kolom ketik nomor level tema terpilih yang ingin dibuka" />
+        <Button android:id="@+id/tekatekiStartBuka" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Buka Level" />
+        <Button android:id="@+id/tekatekiStartAwal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Main dari Awal (Level 1)" />
+        <Button android:id="@+id/tekatekiStartBantuan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Bantuan" />
+        <Button android:id="@+id/tekatekiStartKembali" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="56dp" android:text="Kembali" />
+    </LinearLayout>
+</ScrollView>

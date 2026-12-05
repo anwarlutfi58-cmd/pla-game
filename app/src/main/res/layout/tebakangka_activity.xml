@@ -13,6 +13,7 @@
         <TextView android:id="@+id/tebakangkaStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
         <EditText android:id="@+id/tebakangkaInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Ketik angka 1 sampai 100" android:inputType="number" android:textColor="@color/game_text" android:textSize="20sp" android:contentDescription="Kolom ketik tebakan angka" />
         <Button android:id="@+id/tebakangkaTombol" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="56dp" android:text="Tebak" android:contentDescription="Kirim tebakan" />
+        <Button android:id="@+id/tebakangkaBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
         <Button android:id="@+id/tebakangkaMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
     </LinearLayout>
 </ScrollView>

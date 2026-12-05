@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema {label}: file ini hanya berisi nama dan ciri khas tiap butir tema ini. */
+object TekaTekiDataBuahSayur {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Pisang", "buah berkulit kuning yang kaya energi"),
+        TekaTekiItem("Apel", "buah bulat berkulit merah atau hijau yang renyah saat digigit"),
+        TekaTekiItem("Mangga", "buah manis beraroma harum yang punya banyak jenis"),
+        TekaTekiItem("Jeruk", "buah bulat kaya vitamin C dengan rasa segar"),
+        TekaTekiItem("Semangka", "buah besar berdaging merah berair dan berbiji banyak"),
+        TekaTekiItem("Melon", "buah bulat berkulit berjala dengan daging manis"),
+        TekaTekiItem("Pepaya", "buah lonjong berdaging oranye dan berbiji hitam kecil"),
+        TekaTekiItem("Nanas", "buah berkulit berduri dengan mahkota daun di atasnya"),
+        TekaTekiItem("Durian", "buah berduri tajam beraroma kuat yang dijuluki raja buah"),
+        TekaTekiItem("Rambutan", "buah berkulit berambut merah dengan daging putih"),
+        TekaTekiItem("Manggis", "buah berkulit ungu tebal yang dijuluki ratu buah"),
+        TekaTekiItem("Salak", "buah berkulit seperti sisik ular"),
+        TekaTekiItem("Jambu Biji", "buah berdaging putih atau merah muda dengan banyak biji kecil"),
+        TekaTekiItem("Alpukat", "buah berdaging lembut seperti mentega dan berbiji besar satu"),
+        TekaTekiItem("Kelapa", "buah besar berkulit keras, airnya segar dan dagingnya diperas jadi santan"),
+        TekaTekiItem("Anggur", "buah kecil bergerombol berwarna ungu, hijau, atau merah"),
+        TekaTekiItem("Stroberi", "buah merah kecil berbintik dengan mahkota daun hijau"),
+        TekaTekiItem("Pir", "buah berbentuk seperti lonceng, berair dan manis"),
+        TekaTekiItem("Buah Naga", "buah berkulit merah bersisik dengan daging berbintik hitam"),
+        TekaTekiItem("Nangka", "buah besar bergetah dengan biji yang bisa direbus"),
+        TekaTekiItem("Sirsak", "buah berkulit hijau berduri lunak, berdaging putih asam manis"),
+        TekaTekiItem("Belimbing", "buah yang berbentuk bintang bila dipotong melintang"),
+        TekaTekiItem("Kedondong", "buah hijau asam yang sering dibuat rujak"),
+        TekaTekiItem("Sawo", "buah berkulit cokelat dengan daging manis dan lembut"),
+        TekaTekiItem("Wortel", "sayur akar berwarna oranye yang baik untuk mata"),
+        TekaTekiItem("Bayam", "sayur daun hijau yang membuat kuat seperti Popeye"),
+        TekaTekiItem("Kangkung", "sayur daun yang hidup di air dan sering ditumis"),
+        TekaTekiItem("Brokoli", "sayur hijau berbentuk seperti pohon kecil"),
+        TekaTekiItem("Kembang Kol", "sayur putih berbentuk seperti awan kecil"),
+        TekaTekiItem("Tomat", "buah merah berair yang sering dibuat saus dan sambal"),
+        TekaTekiItem("Cabai", "buah kecil pedas, ada yang merah dan ada yang hijau"),
+        TekaTekiItem("Bawang Merah", "umbi lapis kecil untuk bumbu yang membuat mata perih saat diiris"),
+        TekaTekiItem("Bawang Putih", "umbi lapis putih berbau khas untuk bumbu masakan"),
+        TekaTekiItem("Kentang", "umbi dari dalam tanah yang sering dibuat kentang goreng"),
+        TekaTekiItem("Ubi Jalar", "umbi manis berwarna ungu, oranye, atau putih"),
+        TekaTekiItem("Singkong", "umbi panjang yang bisa dibuat tape dan keripik"),
+        TekaTekiItem("Labu", "sayur besar berkulit keras, ada yang kuning dan ada yang hijau"),
+        TekaTekiItem("Timun", "sayur hijau berair yang segar untuk lalapan"),
+        TekaTekiItem("Terong", "sayur ungu lonjong yang enak dimasak balado"),
+        TekaTekiItem("Jagung", "sayur berbiji kuning yang berbaris rapi pada tongkolnya")
+    )
+}

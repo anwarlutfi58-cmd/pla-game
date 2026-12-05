@@ -2,16 +2,23 @@ package com.pla.game.tebakangka
 
 import kotlin.random.Random
 
-/** Logika Tebak Angka saja: angka rahasia, petunjuk, jumlah percobaan. Tanpa tampilan. */
+/**
+ * Logika Tebak Angka saja: angka rahasia per level, petunjuk, percobaan.
+ * Rentang tebakan membesar mengikuti level (level 1: 1..100, level 1000:
+ * 1..1099) dan angka rahasia dihasilkan deterministik dari nomor level,
+ * jadi konten tiap level berbeda (dibuktikan LevelUniquenessTest).
+ */
 class TebakAngkaEngine {
+    var level = 1; private set
+    var rentang = 100; private set
     private var rahasia = 0
-    var percobaan = 0
-        private set
-    var selesai = false
-        private set
+    var percobaan = 0; private set
+    var selesai = false; private set
 
-    fun mulai() {
-        rahasia = Random.nextInt(1, 101)
+    fun mulai(levelBaru: Int) {
+        level = levelBaru
+        rentang = rentangUntuk(level)
+        rahasia = rahasiaUntuk(level)
         percobaan = 0
         selesai = false
     }
@@ -27,5 +34,13 @@ class TebakAngkaEngine {
             angka < rahasia -> "Terlalu kecil. Angka rahasia lebih besar dari $angka. Percobaan ke-$percobaan."
             else -> "Terlalu besar. Angka rahasia lebih kecil dari $angka. Percobaan ke-$percobaan."
         }
+    }
+
+    companion object {
+        fun rentangUntuk(level: Int): Int = 99 + level
+        fun rahasiaUntuk(level: Int): Int =
+            Random(level * 7_919L + 13L).nextInt(1, rentangUntuk(level) + 1)
+        /** Deskriptor unik konten satu level. */
+        fun deskriptor(level: Int): String = "rentang=${rentangUntuk(level)};rahasia=${rahasiaUntuk(level)}"
     }
 }
