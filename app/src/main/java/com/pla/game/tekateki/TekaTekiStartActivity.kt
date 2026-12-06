@@ -1,77 +1,77 @@
 package com.pla.game.tekateki
 
 import android.content.Intent
+import android.graphics.Typeface
 import android.os.Bundle
+import android.util.TypedValue
 import android.widget.Button
-import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.ContextCompat
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 
 /**
- * Layar pilihan Teka-Teki sebelum bermain: pilih tema dulu (permainan
- * berlanjut di tema yang sama), lalu lanjutkan level tema itu, pilih
- * level lewat nomor, atau mulai dari awal. Progres disimpan per tema.
+ * Layar awal Teka-Teki: pilih tema, langsung bermain.
+ *
+ * Aturan ingat-sendiri (arahan Lutfi 7 Des 2026): tidak ada kolom ketik
+ * level. Mengetuk satu tema LANGSUNG membuka permainan tema itu di level
+ * tersimpannya (atau level 1 bila tema itu belum pernah dimainkan).
+ * Tombol tema yang sudah pernah dimainkan menampilkan "— Level N";
+ * tema yang belum pernah dimainkan tampil namanya saja, tanpa tanda
+ * level apa pun. Semua tombol tema seragam: lebar penuh, tinggi 64dp,
+ * jarak antar tombol sama, gaya tombol utama seperti Ular Tangga.
  */
 class TekaTekiStartActivity : AppCompatActivity() {
 
-    private var temaId: String = TekaTekiTema.daftar.first().id
-    private lateinit var progress: LevelProgress
     private lateinit var txtInfo: TextView
-    private lateinit var btnLanjutkan: Button
-    private lateinit var inputLevel: EditText
     private val tombolTema = mutableMapOf<String, Button>()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.tekateki_start_activity)
-        temaId = TekaTekiProgress.temaTerakhir(this)
         txtInfo = findViewById(R.id.tekatekiStartInfo)
-        btnLanjutkan = findViewById(R.id.tekatekiStartLanjutkan)
-        inputLevel = findViewById(R.id.tekatekiStartInput)
 
         val wadahTema = findViewById<LinearLayout>(R.id.tekatekiStartTemaContainer)
+        val tinggiTema = TypedValue.applyDimension(
+            TypedValue.COMPLEX_UNIT_DIP, 64f, resources.displayMetrics
+        ).toInt()
+        val tepi = TypedValue.applyDimension(
+            TypedValue.COMPLEX_UNIT_DIP, 16f, resources.displayMetrics
+        ).toInt()
+        val jarak = TypedValue.applyDimension(
+            TypedValue.COMPLEX_UNIT_DIP, 12f, resources.displayMetrics
+        ).toInt()
         for (tema in TekaTekiTema.daftar) {
             val tombol = Button(this).apply {
                 layoutParams = LinearLayout.LayoutParams(
-                    LinearLayout.LayoutParams.MATCH_PARENT,
-                    LinearLayout.LayoutParams.WRAP_CONTENT
-                ).apply { topMargin = 8 }
-                minHeight = 56
-                setOnClickListener { pilihTema(tema.id) }
+                    LinearLayout.LayoutParams.MATCH_PARENT, tinggiTema
+                ).apply {
+                    leftMargin = tepi
+                    rightMargin = tepi
+                    bottomMargin = jarak
+                }
+                setBackgroundResource(R.drawable.game_bg_btn_primary)
+                setTextColor(ContextCompat.getColor(this@TekaTekiStartActivity, R.color.game_white))
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 18f)
+                typeface = Typeface.DEFAULT_BOLD
+                setOnClickListener { bukaTema(tema.id) }
             }
             tombolTema[tema.id] = tombol
             wadahTema.addView(tombol)
         }
 
-        btnLanjutkan.setOnClickListener { bukaLevel(progress.currentLevel) }
-        findViewById<Button>(R.id.tekatekiStartBuka).apply {
-            contentDescription = "Buka level tema terpilih yang diketik, bila sudah terbuka"
-            setOnClickListener {
-                val nomor = inputLevel.text.toString().toIntOrNull()
-                when {
-                    nomor == null -> umumkan("Ketik dulu nomor level dari 1 sampai ${LevelProgress.MAX_LEVEL}, lalu tekan Buka Level.")
-                    nomor < 1 || nomor > LevelProgress.MAX_LEVEL -> umumkan("Nomor level harus antara 1 dan ${LevelProgress.MAX_LEVEL}.")
-                    nomor > progress.highestUnlocked -> umumkan("Level $nomor tema ini belum terbuka. Level tertinggi yang terbuka adalah ${progress.highestUnlocked}.")
-                    else -> { progress.setCurrent(nomor); bukaLevel(nomor) }
-                }
-            }
-        }
-        findViewById<Button>(R.id.tekatekiStartAwal).apply {
-            contentDescription = "Main Teka-Teki tema terpilih dari level 1"
-            setOnClickListener { progress.setCurrent(1); bukaLevel(1) }
-        }
         findViewById<Button>(R.id.tekatekiStartBantuan).apply {
             contentDescription = "Bantuan cara bermain Teka-Teki"
-            setOnClickListener { startActivity(Intent(this@TekaTekiStartActivity, TekaTekiHelpActivity::class.java)) }
+            setOnClickListener {
+                startActivity(Intent(this@TekaTekiStartActivity, TekaTekiHelpActivity::class.java))
+            }
         }
         findViewById<Button>(R.id.tekatekiStartKembali).apply {
             contentDescription = "Kembali ke menu utama"
             setOnClickListener { finish() }
         }
-        pilihTema(temaId)
     }
 
     override fun onResume() {
@@ -79,41 +79,41 @@ class TekaTekiStartActivity : AppCompatActivity() {
         segarkan()
     }
 
-    private fun pilihTema(id: String) {
-        temaId = id
-        TekaTekiProgress.simpanTemaTerakhir(this, id)
-        progress = TekaTekiProgress.create(this, id)
-        segarkan()
-    }
-
     private fun segarkan() {
-        val tema = TekaTekiTema.byId(temaId)
+        var adaTerakhir = false
         for ((id, tombol) in tombolTema) {
-            val t = TekaTekiTema.byId(id)
+            val tema = TekaTekiTema.byId(id)
             val p = TekaTekiProgress.create(this, id)
-            val terpilih = id == temaId
-            tombol.text = (if (terpilih) "Tema dipilih: " else "Tema: ") + t.nama + " (level ${p.currentLevel})"
-            tombol.contentDescription = "Tema ${t.nama}, level tersimpan ${p.currentLevel} dari ${LevelProgress.MAX_LEVEL}" +
-                if (terpilih) ". Tema ini sedang dipilih." else ". Ketuk dua kali untuk memilih tema ini."
+            if (p.hasPlayed) {
+                adaTerakhir = true
+                tombol.text = "Tema ${tema.nama} — Level ${p.currentLevel}"
+                tombol.contentDescription =
+                    "Tema ${tema.nama}, terakhir main level ${p.currentLevel}. Ketuk dua kali untuk melanjutkan tema ini."
+            } else {
+                tombol.text = "Tema ${tema.nama}"
+                tombol.contentDescription =
+                    "Tema ${tema.nama}. Ketuk dua kali untuk mulai bermain tema ini."
+            }
         }
-        val teks = "Teka-Teki tema ${tema.nama}. Kamu berada di level ${progress.currentLevel} tema ini. " +
-            "Level tertinggi yang sudah terbuka: ${progress.highestUnlocked} dari ${LevelProgress.MAX_LEVEL}. " +
-            "Skor total tema ini ${progress.totalScore}. Permainan akan berlanjut di tema ${tema.nama}."
+        val temaTerakhir = TekaTekiTema.byId(TekaTekiProgress.temaTerakhir(this))
+        val pTerakhir = TekaTekiProgress.create(this, temaTerakhir.id)
+        val teks = if (adaTerakhir && pTerakhir.hasPlayed) {
+            "Teka-Teki. Terakhir main: Tema ${temaTerakhir.nama}, Level ${pTerakhir.currentLevel}. " +
+                "Ketuk tema untuk melanjutkan, atau pilih tema lain untuk memainkannya."
+        } else {
+            TekaTekiHelp.INTRO
+        }
         txtInfo.text = teks
         txtInfo.contentDescription = teks
-        btnLanjutkan.text = "Lanjutkan Level ${progress.currentLevel} — Tema ${tema.nama}"
-        btnLanjutkan.contentDescription = "Lanjutkan Teka-Teki tema ${tema.nama} di level ${progress.currentLevel}"
     }
 
-        private fun umumkan(teks: String) {
-        txtInfo.text = teks
-        txtInfo.contentDescription = teks
-    }
-
-    private fun bukaLevel(nomor: Int) {
+    private fun bukaTema(temaId: String) {
+        TekaTekiProgress.simpanTemaTerakhir(this, temaId)
+        val p = TekaTekiProgress.create(this, temaId)
+        val level = if (p.hasPlayed) p.currentLevel else 1
         startActivity(
             Intent(this, TekaTekiActivity::class.java)
-                .putExtra(LevelProgress.EXTRA_LEVEL, nomor)
+                .putExtra(LevelProgress.EXTRA_LEVEL, level)
                 .putExtra(LevelProgress.EXTRA_THEME, temaId)
         )
     }

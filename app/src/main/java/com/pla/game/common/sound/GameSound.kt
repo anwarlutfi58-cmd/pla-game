@@ -61,6 +61,20 @@ class GameSound {
     /** Satu level selesai dan level berikutnya terbuka. */
     fun selesaiLevel() = bunyi(ToneGenerator.TONE_CDMA_ALERT_CALL_GUARD, DUR_SELESAI_LEVEL)
 
+    /**
+     * Nada bernomor 1..4 untuk Ikuti Pola Suara: memakai nada DTMF yang
+     * berbeda jelas satu sama lain agar urutan nada bisa diikuti telinga.
+     */
+    fun nada(indeks: Int) {
+        val nada = when (indeks.coerceIn(1, 4)) {
+            1 -> ToneGenerator.TONE_DTMF_1
+            2 -> ToneGenerator.TONE_DTMF_4
+            3 -> ToneGenerator.TONE_DTMF_7
+            else -> ToneGenerator.TONE_DTMF_0
+        }
+        bunyi(nada, DUR_NADA)
+    }
+
     /** Lepaskan ToneGenerator; panggil dari onDestroy Activity. */
     fun release() {
         try {
@@ -81,5 +95,6 @@ class GameSound {
         const val DUR_MENANG = 400
         const val DUR_KALAH = 300
         const val DUR_SELESAI_LEVEL = 400
+        const val DUR_NADA = 280
     }
 }

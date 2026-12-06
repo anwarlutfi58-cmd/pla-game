@@ -17,19 +17,17 @@
             <Button
                 android:id="@+id/tekatekiKembali"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="56dp"
                 android:layout_weight="1"
                 android:layout_marginEnd="4dp"
-                android:minHeight="52dp"
-                android:text="Kembali" />
+                android:text="Kembali" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
             <Button
                 android:id="@+id/tekatekiBantuan"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="56dp"
                 android:layout_weight="1"
                 android:layout_marginStart="4dp"
-                android:minHeight="52dp"
-                android:text="Bantuan" />
+                android:text="Bantuan" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
         </LinearLayout>
 
         <TextView
@@ -71,44 +69,38 @@
         <Button
             android:id="@+id/tekatekiPilihan1"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:minHeight="56dp" />
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp" android:background="@drawable/game_bg_btn_primary" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" />
         <Button
             android:id="@+id/tekatekiPilihan2"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:minHeight="56dp" />
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp" android:background="@drawable/game_bg_btn_primary" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" />
         <Button
             android:id="@+id/tekatekiPilihan3"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:minHeight="56dp" />
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp" android:background="@drawable/game_bg_btn_primary" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" />
         <Button
             android:id="@+id/tekatekiPilihan4"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:minHeight="56dp" />
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp" android:background="@drawable/game_bg_btn_primary" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" />
 
         <Button
             android:id="@+id/tekatekiBerikutnya"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="56dp"
             android:layout_marginTop="16dp"
-            android:minHeight="56dp"
             android:text="Soal Berikutnya"
-            android:visibility="gone" />
+            android:visibility="gone" android:background="@drawable/game_bg_btn_success" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" />
 
         <Button
             android:id="@+id/tekatekiMainLagi"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="56dp"
             android:layout_marginTop="8dp"
-            android:minHeight="56dp"
             android:text="Main Lagi dari Awal"
-            android:contentDescription="Main lagi dari awal, acak ulang semua soal" />
+            android:contentDescription="Main lagi dari awal, acak ulang semua soal" android:background="@drawable/game_bg_btn_primary" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" />
     </LinearLayout>
 </ScrollView>

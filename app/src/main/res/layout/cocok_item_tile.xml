@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+
+    <TextView
+        android:id="@+id/tileText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/cocok_bg_tile"
+        android:gravity="center"
+        android:minHeight="54dp"
+        android:textSize="@dimen/cocok_tile_text"
+        android:padding="4dp"/>
+
+    <TextView
+        android:id="@+id/stackBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:background="@drawable/cocok_bg_slot_filled"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="1dp"
+        android:text="🂠 2"
+        android:textColor="@color/cocok_text"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:visibility="gone"/>
+</FrameLayout>

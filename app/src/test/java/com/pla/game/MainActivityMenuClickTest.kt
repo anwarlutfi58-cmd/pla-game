@@ -31,6 +31,7 @@ class MainActivityMenuClickTest {
         "com.pla.ulartangga.MainActivity",
         "com.pla.catur.MainActivity",
         "com.pla.game.tekateki.TekaTekiStartActivity",
+        "com.matchtriple.pro.MainActivity",
         "com.pla.game.tictactoe.TicTacToeStartActivity",
         "com.pla.game.tebakangka.TebakAngkaStartActivity",
         "com.pla.game.memori.MemoriStartActivity",
@@ -39,7 +40,17 @@ class MainActivityMenuClickTest {
         "com.pla.game.tebakkata.TebakKataStartActivity",
         "com.pla.game.sudokumini.SudokuMiniStartActivity",
         "com.pla.game.reaksicepat.ReaksiCepatStartActivity",
-        "com.pla.game.puzzlegeser.PuzzleGeserStartActivity"
+        "com.pla.game.puzzlegeser.PuzzleGeserStartActivity",
+        "com.pla.game.geser2048.Geser2048StartActivity",
+        "com.pla.game.polasuara.PolaSuaraStartActivity",
+        "com.pla.game.ranjau.RanjauStartActivity",
+        "com.pla.game.labirin.LabirinStartActivity",
+        "com.pla.game.hanoi.HanoiStartActivity",
+        "com.pla.game.sambungkata.SambungKataStartActivity",
+        "com.pla.game.susunkata.SusunKataStartActivity",
+        "com.pla.game.perangkapal.PerangKapalStartActivity",
+        "com.pla.game.tebakdadu.TebakDaduStartActivity",
+        "com.pla.game.tebakwarna.TebakWarnaStartActivity"
     )
 
     /** Mensimulasikan ACTION_CLICK aksesibilitas pada sebuah view baris. */
@@ -59,7 +70,7 @@ class MainActivityMenuClickTest {
         assertNotNull("ListView menu utama harus ada", listView)
         val adapter = listView.adapter
         assertNotNull(adapter)
-        assertEquals("Menu utama harus berisi 12 permainan", expectedTargets.size, adapter.count)
+        assertEquals("Menu utama harus berisi 23 permainan", expectedTargets.size, adapter.count)
 
         for (position in expectedTargets.indices) {
             val row = adapter.getView(position, null, listView)

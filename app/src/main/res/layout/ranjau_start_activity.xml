@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/game_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="20dp" android:layout_marginTop="20dp" android:text="Ranjau" android:textColor="@color/game_accent" android:textSize="26sp" android:textStyle="bold" android:contentDescription="Permainan Ranjau, layar awal" />
+        <TextView android:id="@+id/ranjauStartInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_marginBottom="16dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <Button android:id="@+id/ranjauStartLanjutkan" android:layout_width="match_parent" android:layout_height="72dp" android:layout_marginHorizontal="16dp" android:layout_marginBottom="12dp" android:background="@drawable/game_bg_btn_primary" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" android:text="Mulai Bermain" />
+        <Button android:id="@+id/ranjauStartBantuan" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginHorizontal="16dp" android:layout_marginBottom="12dp" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" android:text="Bantuan" />
+        <Button android:id="@+id/ranjauStartKembali" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginHorizontal="16dp" android:layout_marginBottom="12dp" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" android:text="Kembali" />
+    </LinearLayout>
+</ScrollView>

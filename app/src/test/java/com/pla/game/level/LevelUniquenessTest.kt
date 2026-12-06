@@ -1,6 +1,16 @@
 package com.pla.game.level
 
 import com.pla.game.batuguntingkertas.BatuGuntingKertasLevel
+import com.pla.game.geser2048.Geser2048Level
+import com.pla.game.hanoi.HanoiLevel
+import com.pla.game.labirin.LabirinLevel
+import com.pla.game.perangkapal.PerangKapalLevel
+import com.pla.game.polasuara.PolaSuaraLevel
+import com.pla.game.ranjau.RanjauLevel
+import com.pla.game.sambungkata.SambungKataLevel
+import com.pla.game.susunkata.SusunKataLevel
+import com.pla.game.tebakdadu.TebakDaduLevel
+import com.pla.game.tebakwarna.TebakWarnaLevel
 import com.pla.game.kuis.KuisLevelGenerator
 import com.pla.game.memori.MemoriLevel
 import com.pla.game.puzzlegeser.PuzzleGeserEngine
@@ -96,6 +106,36 @@ class LevelUniquenessTest {
 
     @Test
     fun reaksiCepatUnik1000() = assertUnik("ReaksiCepat") { ReaksiCepatLevel.deskriptor(it) }
+
+    @Test
+    fun geser2048Unik1000() = assertUnik("Geser2048") { Geser2048Level.deskriptor(it) }
+
+    @Test
+    fun polaSuaraUnik1000() = assertUnik("PolaSuara") { PolaSuaraLevel.deskriptor(it) }
+
+    @Test
+    fun ranjauUnik1000() = assertUnik("Ranjau") { RanjauLevel.deskriptor(it) }
+
+    @Test
+    fun labirinUnik1000() = assertUnik("Labirin") { LabirinLevel.deskriptor(it) }
+
+    @Test
+    fun hanoiUnik1000() = assertUnik("MenaraHanoi") { HanoiLevel.deskriptor(it) }
+
+    @Test
+    fun sambungKataUnik1000() = assertUnik("SambungKata") { SambungKataLevel.deskriptor(it) }
+
+    @Test
+    fun susunKataUnik1000() = assertUnik("SusunKata") { SusunKataLevel.deskriptor(it) }
+
+    @Test
+    fun perangKapalUnik1000() = assertUnik("PerangKapal") { PerangKapalLevel.deskriptor(it) }
+
+    @Test
+    fun tebakDaduUnik1000() = assertUnik("TebakDadu") { TebakDaduLevel.deskriptor(it) }
+
+    @Test
+    fun tebakWarnaUnik1000() = assertUnik("TebakWarna") { TebakWarnaLevel.deskriptor(it) }
 
     @Test
     fun puzzleGeserUnik1000DanBisaDiselesaikan() {

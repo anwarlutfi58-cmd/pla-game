@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/cocok_bg"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🧩 MatchTriple Pro"
+        android:textColor="@color/cocok_primary"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginTop="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cocok_tagline"
+        android:textColor="@color/cocok_text_soft"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnResume"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/cocok_bg_button_primary"
+        android:text="▶️ Lanjutkan Permainan"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        android:stateListAnimator="@null"/>
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/cocok_bg_button_primary"
+        android:text="@string/cocok_start_play"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:stateListAnimator="@null"/>
+
+    <Button
+        android:id="@+id/btnSettings"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/cocok_bg_button_secondary"
+        android:text="@string/cocok_settings"
+        android:textColor="@color/cocok_text"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:stateListAnimator="@null"/>
+
+    <Button
+        android:id="@+id/btnHelp"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginHorizontal="16dp"
+        android:background="@drawable/cocok_bg_button_secondary"
+        android:text="@string/cocok_how_to_play"
+        android:textColor="@color/cocok_text"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:stateListAnimator="@null"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/cocok_text_soft"
+        android:textSize="13sp"
+        android:text="@string/cocok_hi_score"/>
+
+    <TextView
+        android:id="@+id/hiScoreMain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textColor="@color/cocok_primary"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+</LinearLayout>

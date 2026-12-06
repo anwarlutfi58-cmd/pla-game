@@ -7,21 +7,22 @@ import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.level.LevelStartHelper
 
-/** Layar pilihan Puzzle Geser sebelum bermain: lanjutkan level terakhir, pilih level, atau mulai dari awal. */
+/** Layar awal Puzzle Geser: aplikasi mengingat sendiri level terakhir; tanpa kolom ketik level. */
 class PuzzleGeserStartActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.puzzlegeser_start_activity)
-        val progress = PuzzleGeserProgress.create(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
         LevelStartHelper.setup(
             activity = this,
             gameName = "Puzzle Geser",
-            progress = progress,
+            intro = PuzzleGeserHelp.INTRO,
+            progress = PuzzleGeserProgress.create(this),
             info = findViewById(R.id.puzzlegeserStartInfo),
-            btnLanjutkan = findViewById(R.id.puzzlegeserStartLanjutkan),
-            inputLevel = findViewById(R.id.puzzlegeserStartInput),
-            btnBuka = findViewById(R.id.puzzlegeserStartBuka),
-            btnAwal = findViewById(R.id.puzzlegeserStartAwal),
+            btnUtama = findViewById(R.id.puzzlegeserStartLanjutkan),
             btnBantuan = findViewById(R.id.puzzlegeserStartBantuan),
             btnKembali = findViewById(R.id.puzzlegeserStartKembali),
             helpActivity = PuzzleGeserHelpActivity::class.java

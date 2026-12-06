@@ -7,21 +7,22 @@ import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.level.LevelStartHelper
 
-/** Layar pilihan Memori Pasangan sebelum bermain: lanjutkan level terakhir, pilih level, atau mulai dari awal. */
+/** Layar awal Memori Pasangan: aplikasi mengingat sendiri level terakhir; tanpa kolom ketik level. */
 class MemoriStartActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.memori_start_activity)
-        val progress = MemoriProgress.create(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
         LevelStartHelper.setup(
             activity = this,
             gameName = "Memori Pasangan",
-            progress = progress,
+            intro = MemoriHelp.INTRO,
+            progress = MemoriProgress.create(this),
             info = findViewById(R.id.memoriStartInfo),
-            btnLanjutkan = findViewById(R.id.memoriStartLanjutkan),
-            inputLevel = findViewById(R.id.memoriStartInput),
-            btnBuka = findViewById(R.id.memoriStartBuka),
-            btnAwal = findViewById(R.id.memoriStartAwal),
+            btnUtama = findViewById(R.id.memoriStartLanjutkan),
             btnBantuan = findViewById(R.id.memoriStartBantuan),
             btnKembali = findViewById(R.id.memoriStartKembali),
             helpActivity = MemoriHelpActivity::class.java

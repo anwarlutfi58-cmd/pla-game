@@ -32,6 +32,10 @@
         <activity android:name="com.pla.catur.ShopActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.catur.SettingsActivity" android:exported="false" android:screenOrientation="portrait" />
 
+        <!-- Mencocokkan Gambar (dari repo mencocokan-gambar, paket com.matchtriple.pro) -->
+        <activity android:name="com.matchtriple.pro.MainActivity" android:exported="false" android:screenOrientation="portrait" android:theme="@style/Theme.MatchTriplePro" />
+        <activity android:name="com.matchtriple.pro.GameActivity" android:exported="false" android:screenOrientation="portrait" android:theme="@style/Theme.MatchTriplePro" />
+
         <!-- Teka-Teki -->
                 <activity android:name="com.pla.game.tekateki.TekaTekiStartActivity" android:exported="false" android:screenOrientation="portrait" />
 <activity android:name="com.pla.game.tekateki.TekaTekiActivity" android:exported="false" android:screenOrientation="portrait" />
@@ -72,5 +76,45 @@
                 <activity android:name="com.pla.game.puzzlegeser.PuzzleGeserStartActivity" android:exported="false" android:screenOrientation="portrait" />
 <activity android:name="com.pla.game.puzzlegeser.PuzzleGeserActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.puzzlegeser.PuzzleGeserHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- Geser2048 -->
+        <activity android:name="com.pla.game.geser2048.Geser2048StartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.geser2048.Geser2048Activity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.geser2048.Geser2048HelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- PolaSuara -->
+        <activity android:name="com.pla.game.polasuara.PolaSuaraStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.polasuara.PolaSuaraActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.polasuara.PolaSuaraHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- Ranjau -->
+        <activity android:name="com.pla.game.ranjau.RanjauStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.ranjau.RanjauActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.ranjau.RanjauHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- Labirin -->
+        <activity android:name="com.pla.game.labirin.LabirinStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.labirin.LabirinActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.labirin.LabirinHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- Hanoi -->
+        <activity android:name="com.pla.game.hanoi.HanoiStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.hanoi.HanoiActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.hanoi.HanoiHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- SambungKata -->
+        <activity android:name="com.pla.game.sambungkata.SambungKataStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.sambungkata.SambungKataActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.sambungkata.SambungKataHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- SusunKata -->
+        <activity android:name="com.pla.game.susunkata.SusunKataStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.susunkata.SusunKataActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.susunkata.SusunKataHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- PerangKapal -->
+        <activity android:name="com.pla.game.perangkapal.PerangKapalStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.perangkapal.PerangKapalActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.perangkapal.PerangKapalHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- TebakDadu -->
+        <activity android:name="com.pla.game.tebakdadu.TebakDaduStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.tebakdadu.TebakDaduActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.tebakdadu.TebakDaduHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- TebakWarna -->
+        <activity android:name="com.pla.game.tebakwarna.TebakWarnaStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.tebakwarna.TebakWarnaActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.tebakwarna.TebakWarnaHelpActivity" android:exported="false" android:screenOrientation="portrait" />
     </application>
 </manifest>

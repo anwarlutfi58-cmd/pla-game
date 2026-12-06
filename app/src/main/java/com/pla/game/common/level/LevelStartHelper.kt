@@ -3,78 +3,55 @@ package com.pla.game.common.level
 import android.app.Activity
 import android.content.Intent
 import android.widget.Button
-import android.widget.EditText
 import android.widget.TextView
 
 /**
- * Pengikat layar pilihan level yang dipakai bersama oleh layar mulai
- * (StartActivity) tiap permainan: tombol Lanjutkan, Pilih Level lewat
- * nomor, Main dari Awal, Bantuan, dan Kembali.
+ * Pengikat layar awal (StartActivity) tiap permainan level.
+ *
+ * Aturan ingat-sendiri (arahan Lutfi 7 Des 2026): TIDAK ada kolom ketik
+ * nomor level. Aplikasi mengingat sendiri terakhir berhenti di level
+ * berapa:
+ * - Bila SUDAH pernah main: info berbunyi "Terakhir main: Level N"
+ *   (dan skor total bila ada), tombol utama "Lanjutkan Level N".
+ * - Bila BELUM pernah main: info hanya perkenalan singkat permainan,
+ *   tanpa tanda level terakhir sama sekali, dan tombol utama hanya
+ *   "Mulai Bermain" (membuka level 1).
  *
  * Setiap permainan tetap punya Activity dan layout sendiri; helper ini
- * hanya mengurus perilaku tombol-tombol standarnya agar tidak diduplikasi.
+ * hanya mengurus perilaku tombol standarnya agar tidak diduplikasi.
  */
 object LevelStartHelper {
 
     /**
-     * @param info TextView status/progres di layar pilihan.
-     * @param onPlay dipanggil dengan nomor level yang dipilih pengguna.
+     * @param intro teks perkenalan singkat permainan untuk pengguna baru.
+     * @param onPlay dipanggil dengan nomor level yang akan dimainkan.
      */
     fun setup(
         activity: Activity,
         gameName: String,
+        intro: String,
         progress: LevelProgress,
         info: TextView,
-        btnLanjutkan: Button,
-        inputLevel: EditText,
-        btnBuka: Button,
-        btnAwal: Button,
+        btnUtama: Button,
         btnBantuan: Button,
         btnKembali: Button,
         helpActivity: Class<*>,
         onPlay: (Int) -> Unit
     ) {
-        fun segarkanInfo() {
-            val teks = "Permainan $gameName. Kamu berada di level ${progress.currentLevel}. " +
-                "Level tertinggi yang sudah terbuka: ${progress.highestUnlocked} dari ${LevelProgress.MAX_LEVEL}. " +
-                "Skor total kamu ${progress.totalScore}."
+        if (progress.hasPlayed) {
+            val skor = if (progress.totalScore > 0) " Skor total kamu ${progress.totalScore}." else ""
+            val teks = "Permainan $gameName. Terakhir main: Level ${progress.currentLevel}.$skor"
             info.text = teks
             info.contentDescription = teks
-            btnLanjutkan.text = "Lanjutkan Level ${progress.currentLevel}"
-            btnLanjutkan.contentDescription = "Lanjutkan permainan $gameName di level ${progress.currentLevel}"
-        }
-        segarkanInfo()
-
-        btnLanjutkan.setOnClickListener { onPlay(progress.currentLevel) }
-
-        btnBuka.contentDescription = "Buka level yang diketik, bila sudah terbuka"
-        btnBuka.setOnClickListener {
-            val nomor = inputLevel.text.toString().toIntOrNull()
-            when {
-                nomor == null -> {
-                    val teks = "Ketik dulu nomor level dari 1 sampai ${LevelProgress.MAX_LEVEL}, lalu tekan Buka Level."
-                    info.text = teks; info.contentDescription = teks
-                }
-                nomor < 1 || nomor > LevelProgress.MAX_LEVEL -> {
-                    val teks = "Nomor level harus antara 1 dan ${LevelProgress.MAX_LEVEL}."
-                    info.text = teks; info.contentDescription = teks
-                }
-                nomor > progress.highestUnlocked -> {
-                    val teks = "Level $nomor belum terbuka. Level tertinggi yang terbuka adalah ${progress.highestUnlocked}. Selesaikan level itu dulu."
-                    info.text = teks; info.contentDescription = teks
-                }
-                else -> {
-                    progress.setCurrent(nomor)
-                    onPlay(nomor)
-                }
-            }
-        }
-
-        btnAwal.text = "Main dari Awal (Level 1)"
-        btnAwal.contentDescription = "Main $gameName dari level 1"
-        btnAwal.setOnClickListener {
-            progress.setCurrent(1)
-            onPlay(1)
+            btnUtama.text = "Lanjutkan Level ${progress.currentLevel}"
+            btnUtama.contentDescription = "Lanjutkan permainan $gameName di level ${progress.currentLevel}"
+            btnUtama.setOnClickListener { onPlay(progress.currentLevel) }
+        } else {
+            info.text = intro
+            info.contentDescription = intro
+            btnUtama.text = "Mulai Bermain"
+            btnUtama.contentDescription = "Mulai bermain $gameName dari level 1"
+            btnUtama.setOnClickListener { onPlay(1) }
         }
 
         btnBantuan.contentDescription = "Bantuan cara bermain $gameName"

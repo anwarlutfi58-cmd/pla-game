@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cocok_bg">#E8F0F2</color>
+    <color name="cocok_panel">#FFFFFF</color>
+    <color name="cocok_primary">#3D7EA6</color>
+    <color name="cocok_primary_dark">#2C5F7E</color>
+    <color name="cocok_accent">#FFB74D</color>
+    <color name="cocok_slot">#DFE8EC</color>
+    <color name="cocok_slot_border">#B8C8D0</color>
+    <color name="cocok_text">#243B4A</color>
+    <color name="cocok_text_soft">#708890</color>
+    <color name="cocok_danger">#E57373</color>
+    <color name="cocok_tile_bg">#F5F9FB</color>
+    <color name="cocok_tile_locked_bg">#C8D2D8</color>
+    <color name="cocok_tile_border">#3D7EA6</color>
+    <color name="cocok_tier_easy">#4FC3F7</color>
+    <color name="cocok_tier_normal">#66BB6A</color>
+    <color name="cocok_tier_hard">#FFA726</color>
+    <color name="cocok_tier_expert">#AB47BC</color>
+    <color name="cocok_tier_master">#C62828</color>
+</resources>

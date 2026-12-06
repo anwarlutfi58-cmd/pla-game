@@ -7,21 +7,22 @@ import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.level.LevelStartHelper
 
-/** Layar pilihan Tebak Kata sebelum bermain: lanjutkan level terakhir, pilih level, atau mulai dari awal. */
+/** Layar awal Tebak Kata: aplikasi mengingat sendiri level terakhir; tanpa kolom ketik level. */
 class TebakKataStartActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.tebakkata_start_activity)
-        val progress = TebakKataProgress.create(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
         LevelStartHelper.setup(
             activity = this,
             gameName = "Tebak Kata",
-            progress = progress,
+            intro = TebakKataHelp.INTRO,
+            progress = TebakKataProgress.create(this),
             info = findViewById(R.id.tebakkataStartInfo),
-            btnLanjutkan = findViewById(R.id.tebakkataStartLanjutkan),
-            inputLevel = findViewById(R.id.tebakkataStartInput),
-            btnBuka = findViewById(R.id.tebakkataStartBuka),
-            btnAwal = findViewById(R.id.tebakkataStartAwal),
+            btnUtama = findViewById(R.id.tebakkataStartLanjutkan),
             btnBantuan = findViewById(R.id.tebakkataStartBantuan),
             btnKembali = findViewById(R.id.tebakkataStartKembali),
             helpActivity = TebakKataHelpActivity::class.java

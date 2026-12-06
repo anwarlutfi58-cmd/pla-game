@@ -7,21 +7,22 @@ import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.level.LevelStartHelper
 
-/** Layar pilihan Reaksi Cepat sebelum bermain: lanjutkan level terakhir, pilih level, atau mulai dari awal. */
+/** Layar awal Reaksi Cepat: aplikasi mengingat sendiri level terakhir; tanpa kolom ketik level. */
 class ReaksiCepatStartActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.reaksicepat_start_activity)
-        val progress = ReaksiCepatProgress.create(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
         LevelStartHelper.setup(
             activity = this,
             gameName = "Reaksi Cepat",
-            progress = progress,
+            intro = ReaksiCepatHelp.INTRO,
+            progress = ReaksiCepatProgress.create(this),
             info = findViewById(R.id.reaksicepatStartInfo),
-            btnLanjutkan = findViewById(R.id.reaksicepatStartLanjutkan),
-            inputLevel = findViewById(R.id.reaksicepatStartInput),
-            btnBuka = findViewById(R.id.reaksicepatStartBuka),
-            btnAwal = findViewById(R.id.reaksicepatStartAwal),
+            btnUtama = findViewById(R.id.reaksicepatStartLanjutkan),
             btnBantuan = findViewById(R.id.reaksicepatStartBantuan),
             btnKembali = findViewById(R.id.reaksicepatStartKembali),
             helpActivity = ReaksiCepatHelpActivity::class.java

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cocok_app_name">MatchTriple Pro</string>
+    <string name="cocok_tagline">Cocokkan 3 gambar sejenis!</string>
+    <string name="cocok_start_play">🎮 Mulai Bermain</string>
+    <string name="cocok_settings">⚙️ Pengaturan</string>
+    <string name="cocok_how_to_play">❓ Cara Bermain</string>
+    <string name="cocok_hi_score">Skor tertinggi:</string>
+    <string name="cocok_back">← Kembali</string>
+    <string name="cocok_score">⭐ Skor:</string>
+    <string name="cocok_level">📊 Level:</string>
+    <string name="cocok_undo">Undo</string>
+    <string name="cocok_shuffle">Shuffle</string>
+    <string name="cocok_hint">Hint</string>
+    <string name="cocok_continue_btn">Lanjutkan</string>
+    <string name="cocok_quit_menu">Keluar ke Menu</string>
+    <string name="cocok_understand">Mengerti</string>
+    <string name="cocok_next_level">Lanjut Level</string>
+    <string name="cocok_main_menu">Menu Utama</string>
+    <string name="cocok_audio_toggle">🔊 Audio Pembaca</string>
+    <string name="cocok_dim_toggle">🌙 Mode Redup</string>
+    <string name="cocok_volume">🎚️ Volume Suara</string>
+    <string name="cocok_timer_toggle">⏱️ Timer Aktif</string>
+</resources>

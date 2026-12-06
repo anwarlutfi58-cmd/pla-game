@@ -7,21 +7,22 @@ import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.level.LevelStartHelper
 
-/** Layar pilihan Kuis Pengetahuan sebelum bermain: lanjutkan level terakhir, pilih level, atau mulai dari awal. */
+/** Layar awal Kuis Pengetahuan: aplikasi mengingat sendiri level terakhir; tanpa kolom ketik level. */
 class KuisStartActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.kuis_start_activity)
-        val progress = KuisProgress.create(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
         LevelStartHelper.setup(
             activity = this,
             gameName = "Kuis Pengetahuan",
-            progress = progress,
+            intro = KuisHelp.INTRO,
+            progress = KuisProgress.create(this),
             info = findViewById(R.id.kuisStartInfo),
-            btnLanjutkan = findViewById(R.id.kuisStartLanjutkan),
-            inputLevel = findViewById(R.id.kuisStartInput),
-            btnBuka = findViewById(R.id.kuisStartBuka),
-            btnAwal = findViewById(R.id.kuisStartAwal),
+            btnUtama = findViewById(R.id.kuisStartLanjutkan),
             btnBantuan = findViewById(R.id.kuisStartBantuan),
             btnKembali = findViewById(R.id.kuisStartKembali),
             helpActivity = KuisHelpActivity::class.java

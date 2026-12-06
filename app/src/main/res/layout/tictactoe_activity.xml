@@ -7,8 +7,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal">
-            <Button android:id="@+id/tictactoeKembali" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:minHeight="52dp" android:text="Kembali" />
-            <Button android:id="@+id/tictactoeBantuan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:minHeight="52dp" android:text="Bantuan" />
+            <Button android:id="@+id/tictactoeKembali" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="Kembali" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
+            <Button android:id="@+id/tictactoeBantuan" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginStart="4dp" android:text="Bantuan" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
         </LinearLayout>
         <TextView android:id="@+id/tictactoeStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
@@ -27,7 +27,7 @@
             <Button android:id="@+id/tictactoeSel8" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="4dp" android:textSize="24sp" />
         </LinearLayout>
 
-        <Button android:id="@+id/tictactoeBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
-        <Button android:id="@+id/tictactoeMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />
+        <Button android:id="@+id/tictactoeBerikutnya" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="16dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" android:background="@drawable/game_bg_btn_success" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" />
+        <Button android:id="@+id/tictactoeMainLagi" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="16dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" android:background="@drawable/game_bg_btn_primary" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" />
     </LinearLayout>
 </ScrollView>

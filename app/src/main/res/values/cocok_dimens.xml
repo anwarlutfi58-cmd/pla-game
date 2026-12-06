@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cocok_pad">16dp</dimen>
+    <dimen name="cocok_pad_sm">8dp</dimen>
+    <dimen name="cocok_radius">16dp</dimen>
+    <dimen name="cocok_radius_sm">10dp</dimen>
+    <dimen name="cocok_tile_text">26sp</dimen>
+    <dimen name="cocok_slot_text">22sp</dimen>
+</resources>

@@ -29,6 +29,15 @@ class LevelProgress(
     val highestUnlocked: Int
         get() = prefs.getInt(key("highest_unlocked"), 1).coerceIn(1, MAX_LEVEL)
 
+    /**
+     * Apakah permainan ini SUDAH pernah dimainkan di perangkat ini.
+     * Ditulis saat level pertama kali dimulai atau diselesaikan; juga
+     * dianggap pernah bila ada jejak progres lama (level/skor).
+     */
+    val hasPlayed: Boolean
+        get() = prefs.getBoolean(key("has_played"), false) ||
+            currentLevel > 1 || highestUnlocked > 1 || totalScore > 0
+
     /** Skor total yang terkumpul dari level-level yang selesai. */
     val totalScore: Int
         get() = prefs.getInt(key("total_score"), 0)
@@ -39,6 +48,7 @@ class LevelProgress(
         prefs.edit()
             .putInt(key("current_level"), aman)
             .putInt(key("highest_unlocked"), maxOf(highestUnlocked, aman))
+            .putBoolean(key("has_played"), true)
             .apply()
     }
 
@@ -52,6 +62,7 @@ class LevelProgress(
             .putInt(key("current_level"), berikut)
             .putInt(key("highest_unlocked"), maxOf(highestUnlocked, berikut))
             .putInt(key("total_score"), totalScore + scoreTambah)
+            .putBoolean(key("has_played"), true)
             .apply()
         return berikut
     }

@@ -7,21 +7,22 @@ import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.level.LevelStartHelper
 
-/** Layar pilihan Batu Gunting Kertas sebelum bermain: lanjutkan level terakhir, pilih level, atau mulai dari awal. */
+/** Layar awal Batu Gunting Kertas: aplikasi mengingat sendiri level terakhir; tanpa kolom ketik level. */
 class BatuGuntingKertasStartActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.batuguntingkertas_start_activity)
-        val progress = BatuGuntingKertasProgress.create(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
         LevelStartHelper.setup(
             activity = this,
             gameName = "Batu Gunting Kertas",
-            progress = progress,
+            intro = BatuGuntingKertasHelp.INTRO,
+            progress = BatuGuntingKertasProgress.create(this),
             info = findViewById(R.id.batuguntingkertasStartInfo),
-            btnLanjutkan = findViewById(R.id.batuguntingkertasStartLanjutkan),
-            inputLevel = findViewById(R.id.batuguntingkertasStartInput),
-            btnBuka = findViewById(R.id.batuguntingkertasStartBuka),
-            btnAwal = findViewById(R.id.batuguntingkertasStartAwal),
+            btnUtama = findViewById(R.id.batuguntingkertasStartLanjutkan),
             btnBantuan = findViewById(R.id.batuguntingkertasStartBantuan),
             btnKembali = findViewById(R.id.batuguntingkertasStartKembali),
             helpActivity = BatuGuntingKertasHelpActivity::class.java

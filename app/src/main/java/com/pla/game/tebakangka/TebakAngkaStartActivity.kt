@@ -7,21 +7,22 @@ import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.level.LevelStartHelper
 
-/** Layar pilihan Tebak Angka sebelum bermain: lanjutkan level terakhir, pilih level, atau mulai dari awal. */
+/** Layar awal Tebak Angka: aplikasi mengingat sendiri level terakhir; tanpa kolom ketik level. */
 class TebakAngkaStartActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.tebakangka_start_activity)
-        val progress = TebakAngkaProgress.create(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
         LevelStartHelper.setup(
             activity = this,
             gameName = "Tebak Angka",
-            progress = progress,
+            intro = TebakAngkaHelp.INTRO,
+            progress = TebakAngkaProgress.create(this),
             info = findViewById(R.id.tebakangkaStartInfo),
-            btnLanjutkan = findViewById(R.id.tebakangkaStartLanjutkan),
-            inputLevel = findViewById(R.id.tebakangkaStartInput),
-            btnBuka = findViewById(R.id.tebakangkaStartBuka),
-            btnAwal = findViewById(R.id.tebakangkaStartAwal),
+            btnUtama = findViewById(R.id.tebakangkaStartLanjutkan),
             btnBantuan = findViewById(R.id.tebakangkaStartBantuan),
             btnKembali = findViewById(R.id.tebakangkaStartKembali),
             helpActivity = TebakAngkaHelpActivity::class.java
