@@ -8,7 +8,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import com.pla.game.databinding.ItemTileBinding
+import com.pla.game.databinding.CocokItemTileBinding
 
 class TileAdapter(
     private val tiles: MutableList<Tile?>,
@@ -16,10 +16,10 @@ class TileAdapter(
     private val onClick: (Int) -> Unit
 ) : RecyclerView.Adapter<TileAdapter.VH>() {
 
-    class VH(val binding: ItemTileBinding) : RecyclerView.ViewHolder(binding.root)
+    class VH(val binding: CocokItemTileBinding) : RecyclerView.ViewHolder(binding.root)
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): VH {
-        val binding = ItemTileBinding.inflate(LayoutInflater.from(parent.context), parent, false)
+        val binding = CocokItemTileBinding.inflate(LayoutInflater.from(parent.context), parent, false)
         return VH(binding)
     }
 

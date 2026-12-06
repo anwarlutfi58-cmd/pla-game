@@ -18,10 +18,10 @@ import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.GridLayoutManager
-import com.pla.game.databinding.ActivityGameBinding
+import com.pla.game.databinding.CocokActivityGameBinding
 
 class GameActivity : AppCompatActivity() {
-    private lateinit var b: ActivityGameBinding
+    private lateinit var b: CocokActivityGameBinding
     private lateinit var prefs: SharedPreferences
     private lateinit var speech: SpeechHelper
     private lateinit var vibrator: Vibrator
@@ -60,7 +60,7 @@ class GameActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        b = ActivityGameBinding.inflate(layoutInflater)
+        b = CocokActivityGameBinding.inflate(layoutInflater)
         setContentView(b.root)
 
         prefs = getSharedPreferences("matchTriplePro", MODE_PRIVATE)
