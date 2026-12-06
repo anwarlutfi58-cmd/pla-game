@@ -7,21 +7,32 @@
             <Button android:id="@+id/puzzlegeserBantuan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:minHeight="52dp" android:text="Bantuan" />
         </LinearLayout>
         <TextView android:id="@+id/puzzlegeserStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
-            <Button android:id="@+id/puzzlegeserUbin0" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-            <Button android:id="@+id/puzzlegeserUbin1" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-            <Button android:id="@+id/puzzlegeserUbin2" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-        </LinearLayout>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
-            <Button android:id="@+id/puzzlegeserUbin3" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-            <Button android:id="@+id/puzzlegeserUbin4" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-            <Button android:id="@+id/puzzlegeserUbin5" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-        </LinearLayout>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
-            <Button android:id="@+id/puzzlegeserUbin6" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-            <Button android:id="@+id/puzzlegeserUbin7" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-            <Button android:id="@+id/puzzlegeserUbin8" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:textSize="20sp" />
-        </LinearLayout>
+        <FrameLayout
+            android:id="@+id/puzzlegeserPapan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@color/game_panel"
+            android:focusable="true"
+            android:importantForAccessibility="yes">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="6dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/puzzlegeserTeks0" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                    <TextView android:id="@+id/puzzlegeserTeks1" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                    <TextView android:id="@+id/puzzlegeserTeks2" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/puzzlegeserTeks3" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                    <TextView android:id="@+id/puzzlegeserTeks4" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                    <TextView android:id="@+id/puzzlegeserTeks5" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/puzzlegeserTeks6" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                    <TextView android:id="@+id/puzzlegeserTeks7" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                    <TextView android:id="@+id/puzzlegeserTeks8" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:layout_margin="3dp" android:gravity="center" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/game_text" android:importantForAccessibility="no" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
 
         <Button android:id="@+id/puzzlegeserBerikutnya" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
         <Button android:id="@+id/puzzlegeserMainLagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Main Lagi" android:contentDescription="Main lagi dari awal" />

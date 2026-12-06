@@ -8,10 +8,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /** Layar Batu Gunting Kertas: hanya tampilan. Logika di BatuGuntingKertasEngine, pertandingan per level di BatuGuntingKertasLevel, progres di BatuGuntingKertasProgress. */
 class BatuGuntingKertasActivity : AppCompatActivity() {
     private val engine = BatuGuntingKertasEngine()
+    private val suara = GameSound()
     private lateinit var progress: LevelProgress
     private var level = 1
     private var levelSelesai = false
@@ -57,7 +59,14 @@ class BatuGuntingKertasActivity : AppCompatActivity() {
     private fun main(pilihan: String) {
         if (levelSelesai) return
         val pesan = engine.main(pilihan)
+        when {
+            pesan.startsWith("Kamu menang ronde") -> suara.benar()
+            pesan.startsWith("Komputer menang ronde") -> suara.salah()
+            pesan.startsWith("Seri") -> suara.balik()
+        }
         if (engine.matchSelesai && engine.pemainMenang) {
+            suara.menang()
+            suara.selesaiLevel()
             levelSelesai = true
             progress.completeLevel(level, 10)
             btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
@@ -65,10 +74,16 @@ class BatuGuntingKertasActivity : AppCompatActivity() {
             btnBerikutnya.visibility = View.VISIBLE
             setStatus("$pesan Level $level selesai! Level ${level + 1} sudah terbuka.")
         } else if (engine.matchSelesai) {
+            suara.kalah()
             setStatus("$pesan Level $level belum selesai. Tekan Ulangi Level Ini untuk bertanding lagi.")
         } else {
             setStatus(pesan)
         }
+    }
+
+    override fun onDestroy() {
+        suara.release()
+        super.onDestroy()
     }
 
     override fun onPause() {

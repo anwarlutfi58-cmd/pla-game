@@ -8,10 +8,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /** Layar Memori Pasangan: hanya tampilan. Logika di MemoriEngine, susunan per level di MemoriLevel, progres di MemoriProgress. */
 class MemoriActivity : AppCompatActivity() {
     private val engine = MemoriEngine()
+    private val suara = GameSound()
     private lateinit var progress: LevelProgress
     private var level = 1
     private var levelSelesai = false
@@ -62,12 +64,15 @@ class MemoriActivity : AppCompatActivity() {
         if (levelSelesai) return
         when (val hasil = engine.buka(posisi)) {
             is MemoriEngine.Hasil.BukaPertama -> {
+                suara.balik()
                 segarkan()
                 setStatus("Kartu nomor ${posisi + 1} terbuka: ${hasil.nama}. Buka satu kartu lagi untuk mencari pasangannya.")
             }
             is MemoriEngine.Hasil.Pasangan -> {
+                suara.benar()
                 segarkan()
                 if (hasil.selesai) {
+                    suara.selesaiLevel()
                     levelSelesai = true
                     progress.completeLevel(level, 10)
                     btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
@@ -79,10 +84,11 @@ class MemoriActivity : AppCompatActivity() {
                 }
             }
             is MemoriEngine.Hasil.Beda -> {
+                suara.salah()
                 segarkan()
                 setStatus("Bukan pasangan. Kartu pertama ${hasil.nama1}, kartu kedua ${hasil.nama2}. Keduanya ditutup lagi.")
             }
-            MemoriEngine.Hasil.Abaikan -> setStatus("Kartu itu sudah terbuka atau sudah berpasangan.")
+            MemoriEngine.Hasil.Abaikan -> { suara.klik(); setStatus("Kartu itu sudah terbuka atau sudah berpasangan.") }
         }
     }
 
@@ -97,6 +103,11 @@ class MemoriActivity : AppCompatActivity() {
                 else -> { b.text = "?"; b.contentDescription = "Kartu nomor ${i + 1}, masih tertutup" }
             }
         }
+    }
+
+    override fun onDestroy() {
+        suara.release()
+        super.onDestroy()
     }
 
     override fun onPause() {

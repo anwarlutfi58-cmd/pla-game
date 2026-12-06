@@ -3,12 +3,13 @@ package com.pla.game.tekateki
 /** Satu butir bank tema Teka-Teki: nama jawaban dan ciri khasnya yang unik. */
 data class TekaTekiItem(val nama: String, val ciri: String)
 
-/** Satu tema Teka-Teki: id stabil (untuk penyimpanan progres), nama tampilan, dan bank butirnya. */
+/** Satu tema Teka-Teki: id stabil (untuk penyimpanan progres), nama tampilan, bank butir teksnya, dan bank soal bergambarnya. */
 data class TekaTekiTemaInfo(
     val id: String,
     val nama: String,
     val sebutan: String,
-    val bank: List<TekaTekiItem>
+    val bank: List<TekaTekiItem>,
+    val gambar: List<TekaTekiGambarSoal> = emptyList()
 )
 
 /**
@@ -20,15 +21,15 @@ object TekaTekiTema {
     const val ID_KLASIK = "klasik"
 
     val daftar: List<TekaTekiTemaInfo> = listOf(
-        TekaTekiTemaInfo("hewan", "Hewan", "hewan", TekaTekiDataHewan.item),
-        TekaTekiTemaInfo("buahsayur", "Buah dan Sayur", "buah atau sayur", TekaTekiDataBuahSayur.item),
-        TekaTekiTemaInfo("bendarumah", "Benda di Rumah", "benda di rumah", TekaTekiDataBendaRumah.item),
-        TekaTekiTemaInfo("alam", "Alam", "hal tentang alam", TekaTekiDataAlam.item),
-        TekaTekiTemaInfo("makanan", "Makanan dan Minuman", "makanan atau minuman", TekaTekiDataMakanan.item),
-        TekaTekiTemaInfo("profesi", "Profesi", "profesi atau pekerjaan", TekaTekiDataProfesi.item),
-        TekaTekiTemaInfo("kendaraan", "Kendaraan", "kendaraan atau alat angkut", TekaTekiDataKendaraan.item),
-        TekaTekiTemaInfo("tubuh", "Tubuh dan Kesehatan", "hal tentang tubuh dan kesehatan", TekaTekiDataTubuh.item),
-        TekaTekiTemaInfo(ID_KLASIK, "Klasik", "teka-teki klasik", emptyList())
+        TekaTekiTemaInfo("hewan", "Hewan", "hewan", TekaTekiDataHewan.item + TekaTekiDataHewan2.item, TekaTekiGambarHewan.soal),
+        TekaTekiTemaInfo("buahsayur", "Buah dan Sayur", "buah atau sayur", TekaTekiDataBuahSayur.item + TekaTekiDataBuahSayur2.item, TekaTekiGambarBuahSayur.soal),
+        TekaTekiTemaInfo("bendarumah", "Benda di Rumah", "benda di rumah", TekaTekiDataBendaRumah.item + TekaTekiDataBendaRumah2.item, TekaTekiGambarBendaRumah.soal),
+        TekaTekiTemaInfo("alam", "Alam", "hal tentang alam", TekaTekiDataAlam.item + TekaTekiDataAlam2.item, TekaTekiGambarAlam.soal),
+        TekaTekiTemaInfo("makanan", "Makanan dan Minuman", "makanan atau minuman", TekaTekiDataMakanan.item + TekaTekiDataMakanan2.item, TekaTekiGambarMakanan.soal),
+        TekaTekiTemaInfo("profesi", "Profesi", "profesi atau pekerjaan", TekaTekiDataProfesi.item + TekaTekiDataProfesi2.item, TekaTekiGambarProfesi.soal),
+        TekaTekiTemaInfo("kendaraan", "Kendaraan", "kendaraan atau alat angkut", TekaTekiDataKendaraan.item + TekaTekiDataKendaraan2.item, TekaTekiGambarKendaraan.soal),
+        TekaTekiTemaInfo("tubuh", "Tubuh dan Kesehatan", "hal tentang tubuh dan kesehatan", TekaTekiDataTubuh.item + TekaTekiDataTubuh2.item, TekaTekiGambarTubuh.soal),
+        TekaTekiTemaInfo(ID_KLASIK, "Klasik", "teka-teki klasik", emptyList(), emptyList())
     )
 
     fun byId(id: String?): TekaTekiTemaInfo =

@@ -5,7 +5,11 @@ data class TekaTekiSoal(
     val pertanyaan: String,
     val pilihan: List<String>,
     val jawabanBenar: Int,
-    val penjelasan: String
+    val penjelasan: String,
+    /** Nama drawable ilustrasi untuk soal bergambar ("Tebak Gambar"); null untuk soal teks biasa. */
+    val gambar: String? = null,
+    /** Petunjuk teks soal bergambar, dibacakan untuk pemain TalkBack. Tidak memuat jawabannya. */
+    val petunjukGambar: String? = null
 )
 
 object TekaTekiData {

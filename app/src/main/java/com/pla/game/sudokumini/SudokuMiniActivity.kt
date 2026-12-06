@@ -8,10 +8,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /** Layar Sudoku Mini: hanya tampilan. Logika di SudokuMiniEngine, soal per level di SudokuMiniLevel, progres di SudokuMiniProgress. */
 class SudokuMiniActivity : AppCompatActivity() {
     private val engine = SudokuMiniEngine()
+    private val suara = GameSound()
     private lateinit var progress: LevelProgress
     private var level = 1
     private var levelSelesai = false
@@ -62,9 +64,11 @@ class SudokuMiniActivity : AppCompatActivity() {
     private fun ketuk(posisi: Int) {
         if (levelSelesai) return
         if (!engine.ketuk(posisi)) {
+            suara.salah()
             setStatus("Sel baris ${posisi / 4 + 1} kolom ${posisi % 4 + 1} adalah angka bawaan soal, tidak bisa diubah.")
             return
         }
+        suara.klik()
         segarkan()
         val isi = engine.sel[posisi]
         setStatus("Sel baris ${posisi / 4 + 1} kolom ${posisi % 4 + 1} sekarang " + if (isi == 0) "kosong." else "angka $isi.")
@@ -72,7 +76,9 @@ class SudokuMiniActivity : AppCompatActivity() {
 
     private fun periksa() {
         val pesan = engine.periksa()
+        if (engine.semuaBenar()) suara.benar() else suara.salah()
         if (engine.semuaBenar() && !levelSelesai) {
+            suara.selesaiLevel()
             levelSelesai = true
             progress.completeLevel(level, 10)
             btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
@@ -91,6 +97,11 @@ class SudokuMiniActivity : AppCompatActivity() {
             selBtn[i].contentDescription = "Sel baris ${i / 4 + 1} kolom ${i % 4 + 1}, " +
                 (if (engine.bawaan[i]) "angka bawaan $isi" else if (isi == 0) "kosong" else "angka $isi")
         }
+    }
+
+    override fun onDestroy() {
+        suara.release()
+        super.onDestroy()
     }
 
     override fun onPause() {

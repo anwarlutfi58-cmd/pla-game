@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema Buah dan Sayur, bagian 2: tiap butir punya 2–3 ciri agar soal terasa lengkap. File ini hanya berisi data. */
+object TekaTekiDataBuahSayur2 {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Leci", "buah kecil berkulit merah kasar; dagingnya bening manis berair; bijinya hitam mengkilap"),
+        TekaTekiItem("Kelengkeng", "buah bulat berkulit cokelat tipis; daging bening kenyal; dijuluki mata naga oleh sebagian orang"),
+        TekaTekiItem("Markisa", "buah merambat berkulit ungu atau kuning; isinya berbiji banyak dan asam segar; sering dibuat sirup"),
+        TekaTekiItem("Srikaya", "buah berkulit bersisik hijau; daging putih lembut manis; bijinya banyak berwarna hitam"),
+        TekaTekiItem("Jambu Air", "buah berbentuk lonceng yang banyak air; kulitnya merah atau hijau mengkilap; rasanya segar sedikit sepat"),
+        TekaTekiItem("Duku", "buah bulat kecil berkulit kuning pucat; dagingnya tersusun ruas bening; bergetah putih pada kulitnya"),
+        TekaTekiItem("Ceremai", "buah kecil kuning kehijauan yang sangat asam; bergerombol di tangkai; sering dibuat manisan"),
+        TekaTekiItem("Matoa", "buah dari Papua berkulit keras hijau; rasa campuran rambutan dan leci; dagingnya kenyal manis"),
+        TekaTekiItem("Kiwi", "buah berkulit cokelat berbulu halus; daging hijau berbiji kecil hitam; rasanya asam manis segar"),
+        TekaTekiItem("Persik", "buah berkulit kemerahan berbulu lembut; daging kuning harum; biji besar berlekuk di tengah"),
+        TekaTekiItem("Plum", "buah bulat berkulit ungu gelap halus; dagingnya juicy; biji tunggal pipih di tengah"),
+        TekaTekiItem("Zaitun", "buah kecil hijau atau hitam dari Mediterania; diperas menjadi minyak sehat; daunnya lambang perdamaian"),
+        TekaTekiItem("Kurma", "buah cokelat manis dari pohon palem gurun; berbiji lonjong keras; populer untuk berbuka puasa"),
+        TekaTekiItem("Tin", "buah lembut berbiji sangat banyak dan kecil; disebut dalam kitab suci; daunnya lebar bercangap"),
+        TekaTekiItem("Delima", "buah berkulit tebal merah; isinya ratusan biji merah bening seperti permata; rasanya manis asam"),
+        TekaTekiItem("Asam Jawa", "buah polong cokelat melengkung; dagingnya sangat asam; bahan bumbu dan jamu tradisional"),
+        TekaTekiItem("Kecapi", "buah bulat berkulit tebal kekuningan; daging putih asam manis; kulitnya keras harus ditekan untuk membuka"),
+        TekaTekiItem("Buni", "buah kecil bergerombol yang berubah dari merah ke hitam; rasanya asam; pohonnya rindang untuk peneduh"),
+        TekaTekiItem("Menteng", "buah bulat berkulit cokelat kemerahan; dagingnya putih asam segar tersusun ruas; makin jarang ditemukan"),
+        TekaTekiItem("Gandaria", "buah kecil kuning oranye dari Maluku; rasanya asam manis; daun mudanya dimakan sebagai lalap"),
+        TekaTekiItem("Pare", "sayur buah bergerigi dan pahit; kulitnya berbintil hijau; dipercaya membantu menurunkan gula darah"),
+        TekaTekiItem("Oyong", "sayur buah panjang bersudut sepuluh; dagingnya lembut berair; disebut juga gambas di sebagian daerah"),
+        TekaTekiItem("Seledri", "daun aromatik bertangkai kecil; taburan wajib pada sop dan bakso; baunya khas menyegarkan"),
+        TekaTekiItem("Daun Bawang", "sayur daun berbentuk pipa hijau; taburan pada martabak dan sup; baunya tajam saat diiris"),
+        TekaTekiItem("Kacang Panjang", "sayur polong hijau yang sangat panjang; biasa ditumis atau dilalap; tumbuh merambat pada ajir"),
+        TekaTekiItem("Buncis", "sayur polong hijau ramping; lebih pendek dari kacang panjang; enak ditumis dengan bawang putih"),
+        TekaTekiItem("Kacang Merah", "kacang berbiji merah besar; bahan sayur asem dan sup; harus direndam sebelum dimasak"),
+        TekaTekiItem("Kedelai", "kacang kecil kuning pucat; bahan tempe, tahu, dan susu nabati; kaya protein"),
+        TekaTekiItem("Tauge", "kecambah kacang hijau yang putih segar; tumbuh dalam beberapa hari; bahan wajib soto dan pecel"),
+        TekaTekiItem("Rebung", "tunas muda bambu yang bisa dimakan; bahan isi lumpia Semarang; baunya khas saat direbus"),
+        TekaTekiItem("Jantung Pisang", "bunga pisang berbentuk jantung kemerahan; bisa disayur lodeh; berada di ujung tandan buah"),
+        TekaTekiItem("Daun Singkong", "daun menjari dari tanaman umbi; disayur santan di rumah makan Padang; harus dimasak sampai empuk"),
+        TekaTekiItem("Daun Pepaya", "daun lebar bercangap dalam; rasanya pahit; sering disayur dan dipercaya menambah nafsu makan"),
+        TekaTekiItem("Kemangi", "daun kecil beraroma wangi segar; lalap pendamping ayam goreng; bahan pepes dan sambal"),
+        TekaTekiItem("Petai", "biji hijau besar dalam polong panjang; baunya sangat khas dan tajam; teman makan sambal yang digemari banyak orang"),
+        TekaTekiItem("Jengkol", "biji cokelat pipih beraroma kuat; dimasak semur atau rendang; baunya tertinggal lama setelah makan"),
+        TekaTekiItem("Lengkuas", "rimpang berkulit cokelat kemerahan berserat; bumbu rendang dan soto; lebih keras dari jahe"),
+        TekaTekiItem("Jahe", "rimpang beraroma pedas hangat; bahan wedang dan jamu; dipercaya menghangatkan badan"),
+        TekaTekiItem("Kunyit", "rimpang oranye terang; memberi warna kuning pada nasi dan kari; bahan jamu kunyit asam"),
+        TekaTekiItem("Kencur", "rimpang kecil beraroma segar khas; bumbu seblak dan urap; bahan jamu beras kencur")
+    )
+}

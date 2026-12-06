@@ -57,6 +57,17 @@
             android:textColor="@color/game_text"
             android:textSize="19sp" />
 
+        <ImageView
+            android:id="@+id/tekatekiGambar"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/game_panel"
+            android:contentDescription="Gambar soal"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:visibility="gone" />
+
         <Button
             android:id="@+id/tekatekiPilihan1"
             android:layout_width="match_parent"

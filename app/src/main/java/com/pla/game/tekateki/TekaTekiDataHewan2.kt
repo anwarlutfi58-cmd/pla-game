@@ -1,0 +1,46 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema Hewan, bagian 2: tiap butir punya 2–3 ciri agar soal terasa lengkap. File ini hanya berisi data. */
+object TekaTekiDataHewan2 {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Penguin", "burung yang tidak bisa terbang; hidup di daerah dingin bersalju; berenang dengan sayap seperti sirip"),
+        TekaTekiItem("Flamingo", "burung berkaki jenjang; bulu berwarna merah muda; berdiri dengan satu kaki di air dangkal"),
+        TekaTekiItem("Burung Beo", "burung berparuh bengkok; pandai menirukan suara manusia; bulunya berwarna-warni"),
+        TekaTekiItem("Angsa", "unggas berleher panjang melengkung; berenang anggun di danau; bersuara keras bila terganggu"),
+        TekaTekiItem("Kalkun", "unggas besar dari Amerika; jantan mengembangkan ekor seperti kipas; ada gelambir merah di leher"),
+        TekaTekiItem("Kenari", "burung kecil penyanyi; suara kicauannya merdu dan panjang; sering dipelihara dalam sangkar"),
+        TekaTekiItem("Cendrawasih", "burung surga dari Papua; bulu jantannya sangat indah; dipakai menari untuk menarik betina"),
+        TekaTekiItem("Kerbau", "hewan ternak bertanduk melengkung; suka berkubang di lumpur; membantu membajak sawah"),
+        TekaTekiItem("Banteng", "sapi liar bertubuh kekar; ujung kaki berwarna putih seperti kaus kaki; dilindungi di taman nasional"),
+        TekaTekiItem("Rusa", "hewan hutan berkaki ramping; jantan bertanduk bercabang; larinya cepat dan lompatannya jauh"),
+        TekaTekiItem("Landak", "tubuhnya dipenuhi duri tajam; duri ditegakkan bila terancam; aktif di malam hari"),
+        TekaTekiItem("Trenggiling", "tubuh bersisik keras seperti genting; lidahnya sangat panjang untuk makan semut; menggulung jadi bola bila takut"),
+        TekaTekiItem("Musang", "hewan malam bermoncong runcing; pandai memanjat pohon; ada yang membantu membuat kopi luwak"),
+        TekaTekiItem("Komodo", "kadal terbesar di dunia dari Indonesia; lidahnya bercabang; air liurnya berbahaya bagi mangsa"),
+        TekaTekiItem("Biawak", "kadal besar yang suka dekat air; lidahnya bercabang dua; makan telur dan hewan kecil"),
+        TekaTekiItem("Tokek", "reptil yang menempel di dinding rumah; bersuara tokek berulang; ekornya bisa putus dan tumbuh lagi"),
+        TekaTekiItem("Bunglon", "kadal yang bisa berubah warna kulit; matanya bisa melihat dua arah; lidahnya lengket dan panjang"),
+        TekaTekiItem("Kura-Kura", "reptil bercangkang keras di darat; berjalan lambat; umurnya bisa sangat panjang"),
+        TekaTekiItem("Belut", "ikan bertubuh panjang licin seperti ular; hidup di lumpur sawah dan sungai; aktif di malam hari"),
+        TekaTekiItem("Ikan Gurame", "ikan air tawar berbadan pipih lebar; dagingnya gurih dan berduri sedikit; sering dipelihara di kolam"),
+        TekaTekiItem("Ikan Mujair", "ikan air tawar yang cepat berkembang biak; jantan berwarna kemerahan saat musim kawin; mudah dipelihara"),
+        TekaTekiItem("Ikan Tongkol", "ikan laut berdaging tebal kemerahan; berenang berkelompok; sering dibuat pindang dan abon"),
+        TekaTekiItem("Kelelawar", "mamalia yang bisa terbang; tidur bergelantung terbalik; mencari makan malam hari dengan pantulan suara"),
+        TekaTekiItem("Tupai", "hewan kecil berekor lebat; pandai melompat antar dahan; suka menyimpan biji dan kacang"),
+        TekaTekiItem("Berang-Berang", "mamalia air berbulu tebal; pandai berenang dan menyelam; makan ikan dan kepiting"),
+        TekaTekiItem("Kuda Laut", "hewan laut kecil yang berenang tegak; kepalanya mirip kuda; jantan yang mengandung anak"),
+        TekaTekiItem("Bintang Laut", "hewan laut berbentuk bintang berlengan lima; tidak punya otak dan darah; lengannya bisa tumbuh kembali"),
+        TekaTekiItem("Kerang", "hewan laut bercangkang dua keping; hidup menempel atau terbenam di pasir; sebagian menghasilkan mutiara"),
+        TekaTekiItem("Siput", "hewan lunak membawa cangkang spiral di punggung; berjalan sangat lambat; meninggalkan jejak lendir"),
+        TekaTekiItem("Capung", "serangga bersayap bening empat; terbang lincah di atas kolam; masa kecilnya hidup di air"),
+        TekaTekiItem("Belalang", "serangga berkaki belakang panjang untuk melompat; bersuara dengan menggesek sayap; makan daun tanaman"),
+        TekaTekiItem("Jangkrik", "serangga malam bersuara krik krik; suara dihasilkan dari gesekan sayap jantan; suka bersembunyi di tanah"),
+        TekaTekiItem("Kunang-Kunang", "serangga kecil yang perutnya bercahaya; cahayanya berkelip di malam hari; hidup dekat sawah dan sungai"),
+        TekaTekiItem("Rayap", "serangga kecil pemakan kayu; hidup berkoloni besar dengan ratu; membuat gundukan sarang dari tanah"),
+        TekaTekiItem("Tawon", "serangga bersayap dengan pinggang ramping; sengatnya menyakitkan; membuat sarang dari tanah atau kertas kayu"),
+        TekaTekiItem("Kumbang", "serangga bersayap keras seperti perisai; jenisnya paling banyak di dunia; ada yang bisa bercahaya dan ada yang bertanduk"),
+        TekaTekiItem("Keong", "hewan bercangkang spiral yang hidup di sawah; berjalan lambat dengan perutnya; telurnya berwarna merah muda berkelompok"),
+        TekaTekiItem("Cacing Tanah", "hewan lunak panjang tanpa kaki; hidup di dalam tanah; membuat tanah menjadi gembur dan subur"),
+        TekaTekiItem("Walabi", "kerabat kanguru yang lebih kecil; melompat dengan kaki belakang besar; membawa anak di kantong perut")
+    )
+}

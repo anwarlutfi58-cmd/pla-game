@@ -61,6 +61,20 @@ object TekaTekiLevelGenerator {
             }
             hasil.add(soal)
         }
+        // Satu dari lima soal adalah soal bergambar ("Tebak Gambar") bila
+        // tema ini punya bank gambar: posisinya ditentukan benih level ini.
+        if (tema.gambar.isNotEmpty()) {
+            val g = tema.gambar[rng.nextInt(tema.gambar.size)]
+            val pilihanG = (listOf(g.jawaban) + g.pengecoh).shuffled(rng)
+            val soalGambar = TekaTekiSoal(
+                "Gambar apakah ini?",
+                pilihanG, pilihanG.indexOf(g.jawaban),
+                "Jawabannya ${g.jawaban}. Petunjuknya: ${g.petunjuk}.",
+                gambar = g.gambar,
+                petunjukGambar = g.petunjuk
+            )
+            hasil[rng.nextInt(SOAL_PER_LEVEL)] = soalGambar
+        }
         return hasil
     }
 
@@ -75,9 +89,9 @@ object TekaTekiLevelGenerator {
         }
     }
 
-    /** Deskriptor unik konten satu level: gabungan semua soal dan pilihannya. */
+    /** Deskriptor unik konten satu level: gabungan semua soal, pilihannya, dan id gambarnya. */
     fun deskriptor(temaId: String, level: Int): String =
         soalUntukLevel(temaId, level).joinToString("||") { soal ->
-            soal.pertanyaan + ">>" + soal.pilihan.joinToString("|") + ">>" + soal.jawabanBenar
+            soal.pertanyaan + ">>" + soal.pilihan.joinToString("|") + ">>" + soal.jawabanBenar + ">>" + (soal.gambar ?: "")
         }
 }

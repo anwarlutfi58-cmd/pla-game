@@ -8,10 +8,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /** Layar Kuis: hanya tampilan. Logika di KuisEngine, soal per level di KuisLevelGenerator, progres di KuisProgress. */
 class KuisActivity : AppCompatActivity() {
     private val engine = KuisEngine()
+    private val suara = GameSound()
     private lateinit var progress: LevelProgress
     private var level = 1
     private var levelSelesai = false
@@ -78,9 +80,11 @@ class KuisActivity : AppCompatActivity() {
 
     private fun jawab(pilihan: Int) {
         val pesan = engine.jawab(pilihan) ?: return
+        if (pesan.startsWith("Benar")) suara.benar() else suara.salah()
         btnPilihan.forEach { it.isEnabled = false }
         if (engine.isTerakhir) {
             levelSelesai = true
+            suara.selesaiLevel()
             progress.completeLevel(level, engine.skor)
             btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
             btnBerikutnya.contentDescription = if (level >= LevelProgress.MAX_LEVEL) "Semua level selesai, kembali" else "Lanjut ke level ${level + 1}"
@@ -91,6 +95,11 @@ class KuisActivity : AppCompatActivity() {
             setStatus(pesan)
         }
         btnBerikutnya.visibility = View.VISIBLE
+    }
+
+    override fun onDestroy() {
+        suara.release()
+        super.onDestroy()
     }
 
     override fun onPause() {

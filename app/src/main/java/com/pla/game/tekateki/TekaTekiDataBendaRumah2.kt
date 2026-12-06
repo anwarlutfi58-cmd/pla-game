@@ -1,0 +1,46 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema Benda di Rumah, bagian 2: tiap butir punya 2–3 ciri agar soal terasa lengkap. File ini hanya berisi data. */
+object TekaTekiDataBendaRumah2 {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Sofa", "tempat duduk empuk berlengan sandaran; biasanya di ruang tamu; muat beberapa orang sekaligus"),
+        TekaTekiItem("Rak Buku", "perabot bertingkat untuk menyimpan buku; berdiri menempel dinding; membuat buku tertata rapi"),
+        TekaTekiItem("Bufet", "lemari pendek lebar di ruang keluarga; tempat memajang foto dan menyimpan barang; televisi sering ditaruh di atasnya"),
+        TekaTekiItem("Gorden", "kain penutup jendela; menghalangi cahaya dan pandangan dari luar; dibuka tutup dengan ditarik"),
+        TekaTekiItem("Karpet", "alas lantai dari kain tebal bermotif; membuat ruangan hangat dan nyaman; digelar di bawah meja tamu"),
+        TekaTekiItem("Keset", "alas kecil di depan pintu; untuk membersihkan alas kaki sebelum masuk; sering bertuliskan sambutan"),
+        TekaTekiItem("Vas Bunga", "wadah berisi air untuk bunga potong; ditaruh di meja sebagai hiasan; terbuat dari kaca atau keramik"),
+        TekaTekiItem("Foto Keluarga", "gambar berbingkai yang dipajang di dinding; isinya potret anggota keluarga; menyimpan kenangan bersama"),
+        TekaTekiItem("Lilin", "batang lilin bersumbu untuk penerangan; menyala dengan api kecil; dipakai saat listrik padam atau acara khusus"),
+        TekaTekiItem("Korek Api", "alat kecil untuk menyalakan api; ada yang berbahan gas dan ada yang batang kayu; dipakai menyalakan kompor dan lilin"),
+        TekaTekiItem("Baterai", "sumber listrik kecil berbentuk tabung; dipasang di remote dan jam; ada ukurannya seperti AA dan AAA"),
+        TekaTekiItem("Remote", "alat genggam untuk mengendalikan televisi dari jauh; penuh tombol kecil; bekerja dengan sinar inframerah"),
+        TekaTekiItem("Setrika", "alat panas untuk merapikan pakaian kusut; digosokkan di atas kain; ada yang memakai uap"),
+        TekaTekiItem("Jemuran", "tempat menggantung pakaian basah agar kering; bisa berupa tali atau rak lipat; ditaruh di tempat berangin atau berjemur"),
+        TekaTekiItem("Ember Cat", "wadah berisi cat untuk mengecat dinding; dibuka dengan mengungkit tutupnya; dilengkapi kuas atau rol"),
+        TekaTekiItem("Kuas", "alat bergagang dengan bulu di ujung; untuk mengoles cat atau lem; ukurannya bermacam-macam"),
+        TekaTekiItem("Meteran", "alat ukur panjang berbentuk pita yang bisa digulung; dipakai tukang dan penjahit; bertanda angka sentimeter"),
+        TekaTekiItem("Paku", "batang logam runcing berkepala pipih; dipukul palu untuk menyatukan kayu; menancap kuat pada dinding"),
+        TekaTekiItem("Sekrup", "pengikat logam berulir spiral; diputar dengan obeng; lebih kuat dari paku untuk sambungan"),
+        TekaTekiItem("Tang", "alat penjepit logam bergagang; untuk mencabut paku dan memotong kawat; rahangnya bergerigi"),
+        TekaTekiItem("Termos", "wadah penahan panas untuk air; minuman tetap panas berjam-jam; ada tutup putar dan pegangannya"),
+        TekaTekiItem("Teko", "wadah bercerat untuk menyeduh dan menuang teh; ada pegangan dan tutupnya; pasangannya adalah cangkir"),
+        TekaTekiItem("Cangkir", "wadah kecil bertangkai untuk minuman panas; lebih kecil dari gelas; sering berpasangan dengan tatakan"),
+        TekaTekiItem("Saringan", "alat berlubang halus untuk menyaring; memisahkan ampas dari cairan; dipakai saat membuat teh atau santan"),
+        TekaTekiItem("Parutan", "alat logam berlubang tajam; untuk memarut kelapa dan keju; digosokkan dengan hati-hati agar tangan tidak luka"),
+        TekaTekiItem("Cobek", "piring batu tebal untuk mengulek sambal; pasangannya bernama ulekan; membuat bumbu jadi halus"),
+        TekaTekiItem("Rice Cooker", "alat listrik penanak nasi otomatis; nasi matang sendiri lalu beralih mode hangat; ada panci anti lengket di dalamnya"),
+        TekaTekiItem("Blender", "alat listrik berpisau putar untuk menghaluskan; membuat jus dan bumbu halus; wadahnya dari kaca atau plastik tebal"),
+        TekaTekiItem("Kulkas", "lemari pendingin penyimpan makanan; membuat es di bagian pembeku; menjaga sayur dan daging tetap segar"),
+        TekaTekiItem("Mesin Cuci", "mesin pencuci pakaian otomatis; tabungnya berputar dan bergetar; pakaian lebih bersih tanpa dikucek lama"),
+        TekaTekiItem("Vacuum Cleaner", "alat penyedot debu bertenaga listrik; membersihkan karpet dan lantai; kotoran tertampung di kantong atau tabung"),
+        TekaTekiItem("Jam Alarm", "jam kecil yang bisa berbunyi pada waktu yang diatur; membangunkan tidur di pagi hari; ada tombol tunda bunyinya"),
+        TekaTekiItem("Timbangan Badan", "alat untuk menimbang berat tubuh; diinjak lalu angka muncul; membantu memantau kesehatan"),
+        TekaTekiItem("Payung Lipat", "pelindung hujan yang bisa dilipat kecil; muat di dalam tas; dibuka dengan menekan tombol atau mendorong gagang"),
+        TekaTekiItem("Dompet", "tempat menyimpan uang dan kartu; terbuat dari kulit atau kain; disimpan di saku atau tas"),
+        TekaTekiItem("Koper", "tas besar beroda untuk bepergian; ada pegangan tariknya; menyimpan pakaian untuk perjalanan jauh"),
+        TekaTekiItem("Senter", "alat penerang genggam bertenaga baterai; cahayanya bisa diarahkan; berguna saat gelap atau listrik padam"),
+        TekaTekiItem("Lakban", "pita perekat lebar berwarna cokelat atau bening; untuk menutup kardus; lengket di satu sisi"),
+        TekaTekiItem("Lem", "cairan atau batang perekat; menyatukan kertas dan benda ringan; ada yang cepat kering dan sangat kuat")
+    )
+}

@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema Makanan dan Minuman, bagian 2: tiap butir punya 2–3 ciri agar soal terasa lengkap. File ini hanya berisi data. */
+object TekaTekiDataMakanan2 {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Rawon", "sup daging berkuah hitam dari Jawa Timur; warna hitamnya dari kluwek; disajikan dengan tauge pendek dan telur asin"),
+        TekaTekiItem("Coto Makassar", "sup daging dan jeroan berkuah kental dari Sulawesi Selatan; dimakan dengan ketupat atau buras; bumbunya kacang sangrai"),
+        TekaTekiItem("Papeda", "bubur sagu kental bening dari Papua dan Maluku; dimakan dengan ikan kuah kuning; digulung memakai sumpit atau garpu"),
+        TekaTekiItem("Kapurung", "makanan sagu berbentuk bola dari Sulawesi; disiram kuah sayur dan ikan; rasanya asam segar"),
+        TekaTekiItem("Tinutuan", "bubur sayur khas Manado; isinya labu, jagung, dan daun-daunan; sering disebut bubur Manado"),
+        TekaTekiItem("Lawar", "campuran sayur dan kelapa parut berbumbu dari Bali; ada yang memakai daging cincang; pendamping nasi khas upacara"),
+        TekaTekiItem("Ayam Betutu", "ayam utuh berbumbu sangat pedas dari Bali; dibungkus daun lalu dimasak lama; dagingnya empuk dan harum"),
+        TekaTekiItem("Bika Ambon", "kue kuning bersarang dari Medan; teksturnya kenyal berongga; harum daun jeruk dan serai"),
+        TekaTekiItem("Klappertaart", "kue kelapa muda berlapis susu dari Manado; warisan kuliner Belanda; ditaburi kismis dan kacang kenari"),
+        TekaTekiItem("Panada", "roti goreng berbentuk pastel dari Manado; isinya ikan cakalang pedas; kulitnya seperti roti lembut"),
+        TekaTekiItem("Es Pisang Ijo", "pisang berbalut adonan hijau dari Makassar; disiram bubur sumsum dan sirup merah; segar untuk berbuka puasa"),
+        TekaTekiItem("Es Palu Butung", "minuman es pisang dari Makassar; mirip es pisang ijo tetapi pisangnya tanpa balutan; disiram santan dan sirup"),
+        TekaTekiItem("Sarabba", "minuman jahe hangat dari Sulawesi; dicampur santan dan gula merah; menghangatkan badan di malam hari"),
+        TekaTekiItem("Bajigur", "minuman hangat santan gula aren dari Sunda; ada aroma jahe dan daun pandan; dijual dengan gerobak dorong"),
+        TekaTekiItem("Bandrek", "minuman jahe pedas hangat dari Sunda; dicampur gula merah dan rempah; cocok diminum saat udara dingin"),
+        TekaTekiItem("Wedang Uwuh", "minuman rempah dari Yogyakarta; uwuh berarti sampah karena isinya daun dan rempah kering; berwarna merah alami dari kayu secang"),
+        TekaTekiItem("Bir Pletok", "minuman rempah Betawi berwarna merah; namanya mengandung bir tetapi tidak beralkohol; bahannya jahe dan kayu secang"),
+        TekaTekiItem("Kopi Tubruk", "kopi yang diseduh langsung dengan ampasnya; bubuk kopi kasar disiram air panas; ampas mengendap di dasar gelas"),
+        TekaTekiItem("Kopi Luwak", "kopi dari biji yang dimakan dan dikeluarkan hewan luwak; harganya mahal; berasal dari Indonesia"),
+        TekaTekiItem("Teh Talua", "teh telur berbusa dari Sumatera Barat; kuning telur dikocok sampai mengembang; disajikan berlapis dalam gelas"),
+        TekaTekiItem("Sanger", "kopi susu panas khas Aceh; disaring dengan saringan kain panjang; dituang tarik sampai berbusa"),
+        TekaTekiItem("Mi Aceh", "mi kuning tebal berbumbu kari pedas dari Aceh; disajikan dengan daging atau makanan laut; kuahnya kental kemerahan"),
+        TekaTekiItem("Nasi Liwet", "nasi gurih dimasak dengan santan dan rempah dari Solo; disajikan dengan suwiran ayam dan labu siam; dimakan beralas daun pisang"),
+        TekaTekiItem("Nasi Kuning", "nasi berwarna kuning dari kunyit; disajikan saat syukuran; dibentuk kerucut menjadi tumpeng"),
+        TekaTekiItem("Tumpeng", "nasi kuning berbentuk kerucut; dikelilingi lauk pauk; potongan puncaknya diberikan kepada yang dituakan"),
+        TekaTekiItem("Lemper", "ketan berisi ayam dibungkus daun pisang; dikukus sampai pulen; jajanan wajib pada acara hajatan"),
+        TekaTekiItem("Arem-Arem", "nasi berisi sayur atau daging dibungkus daun pisang; mirip lontong tetapi berisi; dikukus sampai padat"),
+        TekaTekiItem("Wajik", "kue ketan gula merah yang lengket dan manis; dipotong berbentuk jajar genjang; jajanan tradisional Jawa"),
+        TekaTekiItem("Klepon", "bola ketan hijau berisi gula merah cair; berbalut kelapa parut; gula meledak manis saat digigit"),
+        TekaTekiItem("Onde-Onde", "bola wijen berisi kacang hijau; digoreng sampai merekah; kulitnya dari tepung ketan"),
+        TekaTekiItem("Serabi", "kue dari tepung beras dimasak di wajan tanah liat; disiram kuah santan gula; ada varian oncom dari Bandung"),
+        TekaTekiItem("Apem", "kue kukus dari tepung beras dan tape; teksturnya lembut berserat; sering untuk acara selamatan"),
+        TekaTekiItem("Getuk", "olahan singkong tumbuk berwarna-warni; ditaburi kelapa parut; ada getuk lindri yang dicetak memanjang"),
+        TekaTekiItem("Tiwul", "makanan pokok dari tepung gaplek singkong; dulu pengganti nasi di Gunung Kidul; dimakan dengan sayur dan lauk"),
+        TekaTekiItem("Gatot", "olahan singkong fermentasi berwarna kehitaman; dikukus dan ditabur kelapa; makanan tradisional Jawa yang makin langka"),
+        TekaTekiItem("Emping", "keripik tipis dari biji melinjo; rasanya sedikit pahit gurih; pendamping soto dan nasi uduk"),
+        TekaTekiItem("Rempeyek", "gorengan tepung tipis renyah bertabur kacang; dimasak melebar di pinggir wajan; pendamping pecel"),
+        TekaTekiItem("Otak-Otak", "olahan ikan dibungkus daun pisang lalu dibakar; dicocol saus kacang atau cuko; khas Palembang dan Bangka"),
+        TekaTekiItem("Empek-Empek Kapal Selam", "pempek besar berisi telur utuh; namanya dari bentuknya yang tenggelam saat direbus; dimakan dengan kuah cuko"),
+        TekaTekiItem("Tekwan", "sup bola ikan dari Palembang; kuahnya bening berkaldu udang; disajikan dengan soun dan jamur kuping")
+    )
+}

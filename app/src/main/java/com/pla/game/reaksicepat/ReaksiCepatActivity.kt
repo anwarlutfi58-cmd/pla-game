@@ -11,10 +11,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /** Layar Reaksi Cepat: hanya tampilan dan penjadwalan sinyal. Logika waktu di ReaksiCepatEngine, konfigurasi per level di ReaksiCepatLevel, progres di ReaksiCepatProgress. */
 class ReaksiCepatActivity : AppCompatActivity() {
     private val engine = ReaksiCepatEngine()
+    private val suara = GameSound()
     private val handler = Handler(Looper.getMainLooper())
     private lateinit var progress: LevelProgress
     private var level = 1
@@ -73,6 +75,7 @@ class ReaksiCepatActivity : AppCompatActivity() {
         when (engine.fase) {
             ReaksiCepatEngine.Fase.SIAP, ReaksiCepatEngine.Fase.SELESAI -> {
                 if (levelSelesai) return
+                suara.klik()
                 engine.mulaiMenunggu()
                 tombol.text = "Tunggu sinyal..."
                 tombol.contentDescription = "Sedang menunggu sinyal, jangan ketuk dulu"
@@ -80,6 +83,7 @@ class ReaksiCepatActivity : AppCompatActivity() {
                 handler.postDelayed(munculkan, engine.jedaRondeIni())
             }
             ReaksiCepatEngine.Fase.MENUNGGU -> {
+                suara.salah()
                 handler.removeCallbacks(munculkan)
                 engine.reset()
                 tombol.text = "Mulai"
@@ -92,6 +96,7 @@ class ReaksiCepatActivity : AppCompatActivity() {
                 tombol.contentDescription = "Tombol mulai dan ketuk reaksi"
                 when {
                     engine.semuaRondeSelesai -> {
+                        suara.selesaiLevel()
                         levelSelesai = true
                         progress.completeLevel(level, 10)
                         btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
@@ -99,8 +104,8 @@ class ReaksiCepatActivity : AppCompatActivity() {
                         btnBerikutnya.visibility = View.VISIBLE
                         setStatus("Waktu reaksimu $hasil milidetik.${engine.teksTerbaik()} Semua ronde selesai. Level $level selesai! Level ${level + 1} sudah terbuka.")
                     }
-                    engine.memenuhiTarget(hasil) -> setStatus("Waktu reaksimu $hasil milidetik, memenuhi target ${engine.konfig.targetMs} milidetik.${engine.teksTerbaik()} Tekan tombol untuk ronde ${engine.rondeKe} dari ${engine.konfig.jumlahRonde}.")
-                    else -> setStatus("Waktu reaksimu $hasil milidetik, belum memenuhi target ${engine.konfig.targetMs} milidetik. Ronde ${engine.rondeKe} diulang. Tekan tombol untuk mencoba lagi.")
+                    engine.memenuhiTarget(hasil) -> { suara.benar(); setStatus("Waktu reaksimu $hasil milidetik, memenuhi target ${engine.konfig.targetMs} milidetik.${engine.teksTerbaik()} Tekan tombol untuk ronde ${engine.rondeKe} dari ${engine.konfig.jumlahRonde}.") }
+                    else -> { suara.salah(); setStatus("Waktu reaksimu $hasil milidetik, belum memenuhi target ${engine.konfig.targetMs} milidetik. Ronde ${engine.rondeKe} diulang. Tekan tombol untuk mencoba lagi.") }
                 }
             }
         }
@@ -114,6 +119,7 @@ class ReaksiCepatActivity : AppCompatActivity() {
 
     override fun onDestroy() {
         handler.removeCallbacks(munculkan)
+        suara.release()
         super.onDestroy()
     }
 

@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema Kendaraan, bagian 2: tiap butir punya 2–3 ciri agar soal terasa lengkap. File ini hanya berisi data. */
+object TekaTekiDataKendaraan2 {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Mobil Boks", "truk beruang tertutup kotak besar; mengangkut barang agar aman dari hujan; pintunya di belakang atau samping"),
+        TekaTekiItem("Mobil Tangki", "truk pembawa cairan seperti bahan bakar dan air; badannya tabung besar; bertuliskan peringatan mudah terbakar untuk tangki BBM"),
+        TekaTekiItem("Mobil Pikap", "mobil berbak terbuka di belakang; untuk mengangkut barang dan hasil kebun; kabinnya muat dua sampai tiga orang"),
+        TekaTekiItem("Mobil Jip", "mobil tangguh untuk medan berat; bannya besar dan badannya tinggi; bisa mengarungi jalan berbatu dan lumpur"),
+        TekaTekiItem("Mobil Sport", "mobil cepat berbentuk rendah aerodinamis; mesinnya bertenaga besar; harganya mahal dan tempat duduknya sedikit"),
+        TekaTekiItem("Mobil Listrik", "mobil bertenaga baterai yang bisa diisi ulang; tidak mengeluarkan asap; suaranya sangat senyap"),
+        TekaTekiItem("Bus Tingkat", "bus berlantai dua; penumpang di atas bisa melihat pemandangan; populer sebagai bus wisata kota"),
+        TekaTekiItem("Bus Sekolah", "bus khusus antar jemput pelajar; berhenti di titik yang ditentukan; sopir menunggu anak menyeberang dengan aman"),
+        TekaTekiItem("Angkot Listrik", "angkutan kota kecil bertenaga baterai; rute tetap dalam kota; ongkosnya murah dan berhenti atas permintaan"),
+        TekaTekiItem("Bajaj", "kendaraan roda tiga berisik dari India; atapnya kain terpal; lincah di gang sempit kota"),
+        TekaTekiItem("Bentor", "becak bermotor gabungan becak dan sepeda motor; banyak di Sumatera dan Gorontalo; penumpang duduk di depan"),
+        TekaTekiItem("Dokar", "nama lain andong berkuda di beberapa daerah; rodanya dua besar; kusir memegang tali kendali kuda"),
+        TekaTekiItem("Sado", "kereta kuda khas Jawa Barat; membawa penumpang keliling kota; kudanya diberi lonceng kecil"),
+        TekaTekiItem("Sepeda Ontel", "sepeda tua berangka tinggi dari zaman Belanda; belnya berbunyi kring keras; masih dipakai dan dikoleksi"),
+        TekaTekiItem("Sepeda Gunung", "sepeda berban kasar dan bergerigi; punya banyak gigi perseneling; untuk jalur tanah dan tanjakan"),
+        TekaTekiItem("Sepeda Lipat", "sepeda yang rangkanya bisa dilipat; mudah dibawa masuk kereta dan bus; populer untuk pekerja kota"),
+        TekaTekiItem("Motor Trail", "sepeda motor tinggi berban pacul; untuk tanah dan lumpur; knalpotnya melengkung ke atas"),
+        TekaTekiItem("Motor Bebek", "sepeda motor berangka rendah dengan perseneling semi otomatis; irit bahan bakar; paling banyak dipakai harian"),
+        TekaTekiItem("Motor Sport", "sepeda motor besar bertangki di depan; posisi duduk menunduk; kecepatannya tinggi"),
+        TekaTekiItem("Vespa", "skuter klasik berbody melengkung dari Italia; rodanya kecil; punya komunitas penggemar yang besar"),
+        TekaTekiItem("Kereta Barang", "kereta api pengangkut kontainer dan hasil tambang; gerbongnya panjang tanpa tempat duduk penumpang; lokomotifnya sangat kuat"),
+        TekaTekiItem("Kereta Wisata", "kereta khusus perjalanan santai dengan gerbong panoramik; kacanya lebar untuk melihat pemandangan; rutenya melewati daerah indah"),
+        TekaTekiItem("LRT", "kereta ringan layang dalam kota; gerbongnya pendek dan otomatis sebagian; jalurnya di atas jalan raya"),
+        TekaTekiItem("KRL Komuter", "kereta listrik untuk pekerja antar kota penyangga; berangkat tiap beberapa menit; penuh pada jam sibuk"),
+        TekaTekiItem("Kapal Pesiar", "kapal besar mewah untuk wisata laut; ada kolam renang dan restorannya; berlayar berhari-hari antar pelabuhan"),
+        TekaTekiItem("Kapal Kargo", "kapal pengangkut peti kemas raksasa; dibantu derek pelabuhan saat bongkar muat; berlayar antar negara"),
+        TekaTekiItem("Kapal Tanker", "kapal pembawa minyak dan gas cair; badannya tabung-tabung besar; ukurannya bisa sepanjang tiga lapangan bola"),
+        TekaTekiItem("Perahu Layar", "perahu yang bergerak dengan tenaga angin pada layar; tidak bermesin besar; butuh keahlian membaca angin"),
+        TekaTekiItem("Perahu Pinisi", "kapal layar tradisional Bugis dari Sulawesi Selatan; bertiang dua dan layar tujuh; diakui warisan budaya dunia"),
+        TekaTekiItem("Sampan", "perahu kecil kayu bermesin atau dayung; dipakai nelayan dekat pantai; muatannya sedikit"),
+        TekaTekiItem("Rakit", "alat apung dari batang bambu atau kayu yang diikat; untuk menyeberang sungai; didorong dengan galah panjang"),
+        TekaTekiItem("Getek", "perahu penyeberangan sungai yang ditarik tali; bergerak mengikuti kabel melintang; membawa orang dan motor"),
+        TekaTekiItem("Pesawat Kargo", "pesawat khusus angkutan barang; hidung atau ekornya bisa dibuka untuk muatan besar; tidak berjendela penumpang"),
+        TekaTekiItem("Pesawat Amfibi", "pesawat yang bisa mendarat di air dan darat; badannya seperti perahu; untuk menjangkau pulau terpencil"),
+        TekaTekiItem("Glider", "pesawat layang tanpa mesin; terbang mengikuti arus udara panas; ditarik pesawat lain saat lepas landas"),
+        TekaTekiItem("Parasut", "payung besar penahan laju jatuh dari udara; dipakai penerjun dan keadaan darurat; terlipat rapi dalam ransel"),
+        TekaTekiItem("Zeppelin", "kapal udara berbentuk cerutu raksasa berisi gas ringan; bergerak lambat dengan baling-baling; populer di masa lalu"),
+        TekaTekiItem("Gondola", "kereta gantung yang bergerak di kabel baja; membawa wisatawan naik gunung; kabinnya bergelantung di udara"),
+        TekaTekiItem("Travelator", "lantai berjalan datar di bandara; membantu penumpang berpindah terminal jauh; seperti eskalator tanpa tangga"),
+        TekaTekiItem("Mobil Salju", "kendaraan untuk berjalan di atas salju; bagian bawahnya seperti papan seluncur dan rantai; dipakai di daerah kutub dan pegunungan es")
+    )
+}

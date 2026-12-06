@@ -39,6 +39,42 @@ class PuzzleGeserEngine {
         return true
     }
 
+    /** Arah usapan pada papan. */
+    enum class Arah { ATAS, BAWAH, KIRI, KANAN }
+
+    /**
+     * Posisi ubin yang akan bergerak bila pemain mengusap ke [arah],
+     * atau -1 bila tidak ada ubin yang bisa bergerak ke arah itu.
+     *
+     * Semantiknya: usapan ke satu arah menggeser ubin yang berada di sisi
+     * BERLAWANAN tempat kosong ke arah itu. Contoh: usap ke KANAN menggeser
+     * ubin di sebelah KIRI tempat kosong ke kanan, masuk ke tempat kosong.
+     * Usap ke ATAS menggeser ubin di BAWAH tempat kosong ke atas.
+     */
+    fun posisiSumberGeser(arah: Arah): Int {
+        val kosong = posisiKosong()
+        val r = kosong / 3
+        val c = kosong % 3
+        return when (arah) {
+            Arah.KANAN -> if (c > 0) kosong - 1 else -1
+            Arah.KIRI -> if (c < 2) kosong + 1 else -1
+            Arah.BAWAH -> if (r > 0) kosong - 3 else -1
+            Arah.ATAS -> if (r < 2) kosong + 3 else -1
+        }
+    }
+
+    /**
+     * Menggeser satu ubin sesuai arah usapan. Mengembalikan true bila ada
+     * ubin yang benar-benar bergerak; false bila arah itu mustahil
+     * (tempat kosong sudah di tepi yang sesuai). Fungsi murni tanpa Android
+     * agar bisa diuji unit langsung.
+     */
+    fun geserArah(arah: Arah): Boolean {
+        val sumber = posisiSumberGeser(arah)
+        if (sumber < 0) return false
+        return geser(sumber)
+    }
+
     fun selesai(): Boolean {
         for (i in 0..7) if (ubin[i] != i + 1) return false
         return ubin[8] == 0

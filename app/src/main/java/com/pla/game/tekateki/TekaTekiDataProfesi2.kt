@@ -1,0 +1,46 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema Profesi, bagian 2: tiap butir punya 2–3 ciri agar soal terasa lengkap. File ini hanya berisi data. */
+object TekaTekiDataProfesi2 {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Dokter Anak", "dokter khusus pasien bayi dan anak; memeriksa tumbuh kembang dan imunisasi; pasiennya belum bisa menjelaskan sakitnya sendiri"),
+        TekaTekiItem("Dokter Bedah", "dokter yang melakukan operasi; bekerja di ruang bedah dengan tim; memakai lampu khusus dan alat steril"),
+        TekaTekiItem("Psikolog", "ahli kesehatan jiwa dan perilaku; membantu lewat konseling dan tes; mendengarkan cerita klien dengan saksama"),
+        TekaTekiItem("Fisioterapis", "terapis pemulihan gerak tubuh; membantu pasien pasca cedera dan stroke; memakai latihan dan alat khusus"),
+        TekaTekiItem("Ahli Gizi", "ahli yang mengatur pola makan sehat; menyusun menu untuk pasien dan atlet; paham kandungan nutrisi makanan"),
+        TekaTekiItem("Guru Ngaji", "pengajar membaca Al-Qur'an; mengajar anak-anak di musala atau rumah; mengenalkan huruf hijaiyah dan tajwid"),
+        TekaTekiItem("Dosen", "pengajar di perguruan tinggi; juga meneliti dan menulis karya ilmiah; membimbing skripsi mahasiswa"),
+        TekaTekiItem("Pustakawan", "pengelola perpustakaan; merapikan katalog dan melayani peminjam buku; menjaga koleksi tetap terawat"),
+        TekaTekiItem("Penerjemah", "ahli mengalihbahasakan teks dan ucapan; bekerja untuk buku, film, dan pertemuan; menguasai minimal dua bahasa"),
+        TekaTekiItem("Editor", "penyunting naskah buku dan berita; memeriksa ejaan dan alur tulisan; bekerja sebelum karya diterbitkan"),
+        TekaTekiItem("Desainer Grafis", "perancang tampilan visual seperti logo dan poster; bekerja dengan perangkat lunak gambar; paham warna dan huruf"),
+        TekaTekiItem("Animator", "pembuat gambar bergerak untuk film dan game; menghidupkan tokoh lewat rangkaian gambar; bekerja bingkai demi bingkai"),
+        TekaTekiItem("Pengembang Aplikasi", "pembuat program untuk ponsel dan komputer; menulis kode setiap hari; memperbaiki bug yang dilaporkan pengguna"),
+        TekaTekiItem("Teknisi Jaringan", "perawat jaringan internet dan komputer kantor; memasang kabel dan router; dipanggil saat koneksi bermasalah"),
+        TekaTekiItem("Listrikawan", "teknisi instalasi listrik; memasang dan memperbaiki kabel di rumah dan gedung; bekerja dengan pengaman khusus"),
+        TekaTekiItem("Tukang Ledeng", "tukang yang memasang dan memperbaiki pipa air; dipanggil saat keran bocor; membawa kunci pipa dan seal tape"),
+        TekaTekiItem("Tukang Las", "pekerja penyambung logam dengan api listrik; memakai topeng pelindung mata; percikan apinya sangat terang"),
+        TekaTekiItem("Pandai Besi", "pengrajin yang menempa besi panas menjadi alat; membakar besi di tungku; menghasilkan parang, cangkul, dan pisau"),
+        TekaTekiItem("Pengrajin Gerabah", "pembuat pot dan kendi dari tanah liat; membentuk dengan roda putar; membakar hasilnya di tungku"),
+        TekaTekiItem("Penenun", "pengrajin kain dengan alat tenun; menyusun benang menjadi songket dan sarung; motifnya khas tiap daerah"),
+        TekaTekiItem("Pembatik", "pengrajin kain bermotif lilin malam; menggambar pola dengan canting; karyanya diakui warisan dunia"),
+        TekaTekiItem("Dalang", "seniman pencerita pertunjukan wayang; memainkan boneka dan menyuarakan semua tokoh; diiringi gamelan semalam suntuk"),
+        TekaTekiItem("Penari Tradisional", "seniman gerak tari daerah; memakai kostum dan rias khas; gerakannya penuh makna cerita"),
+        TekaTekiItem("Pemusik Gamelan", "pemain alat musik tradisional Jawa dan Bali; memukul gong, saron, dan kenong; bermain bersama dalam satu ansambel"),
+        TekaTekiItem("Wasit", "pemimpin pertandingan olahraga; meniup peluit dan memberi kartu; keputusannya menentukan jalannya laga"),
+        TekaTekiItem("Pelatih", "pembina atlet dan tim; menyusun strategi dan program latihan; berdiri di pinggir lapangan saat bertanding"),
+        TekaTekiItem("Atlet Lari", "olahragawan adu cepat di lintasan; memakai sepatu berpaku khusus; start dengan aba-aba bersedia siap ya"),
+        TekaTekiItem("Perenang", "atlet yang berlomba di air; memakai kacamata renang dan topi khusus; gayanya ada bebas, dada, punggung, dan kupu-kupu"),
+        TekaTekiItem("Penyelam", "pekerja atau atlet yang masuk ke dalam air dengan tabung oksigen; memeriksa kapal dan terumbu; memakai kaki katak dan masker"),
+        TekaTekiItem("Nelayan Modern", "penangkap ikan dengan kapal dan alat sonar; melaut berhari-hari; hasilnya disimpan di ruang pendingin kapal"),
+        TekaTekiItem("Pembudidaya Ikan", "peternak ikan di kolam dan keramba; memberi pakan dan menjaga kualitas air; memanen saat ukuran cukup"),
+        TekaTekiItem("Petani Sayur", "penanam sayuran di ladang dan pegunungan; memanen dalam waktu singkat; hasilnya dijual ke pasar setiap pagi"),
+        TekaTekiItem("Penyadap Karet", "pekerja yang mengiris kulit pohon karet; menampung getah putih di mangkuk; bekerja sejak subuh"),
+        TekaTekiItem("Pemetik Teh", "pekerja yang memetik pucuk daun teh di kebun pegunungan; membawa keranjang di punggung; memilih pucuk muda terbaik"),
+        TekaTekiItem("Barista", "peracik kopi di kedai; menggambar latte art di atas busa susu; mengoperasikan mesin espresso"),
+        TekaTekiItem("Juru Masak Hotel", "koki profesional di dapur hotel; memimpin banyak asisten; menyajikan makanan untuk ratusan tamu"),
+        TekaTekiItem("Pemandu Wisata", "pendamping rombongan wisatawan; menjelaskan sejarah dan budaya tempat; membawa bendera kecil agar rombongan tidak tersesat"),
+        TekaTekiItem("Pramugari", "petugas pelayanan di kabin pesawat; menjelaskan keselamatan sebelum terbang; melayani makanan dan minuman penumpang"),
+        TekaTekiItem("Petugas Imigrasi", "pemeriksa paspor dan dokumen perjalanan di bandara; menentukan izin masuk suatu negara; bekerja di perbatasan")
+    )
+}

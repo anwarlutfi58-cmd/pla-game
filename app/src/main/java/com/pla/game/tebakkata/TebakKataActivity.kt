@@ -9,10 +9,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /** Layar Tebak Kata: hanya tampilan. Logika di TebakKataEngine, bank kata di file TebakKataData per kategori, progres di TebakKataProgress. */
 class TebakKataActivity : AppCompatActivity() {
     private val engine = TebakKataEngine()
+    private val suara = GameSound()
     private lateinit var progress: LevelProgress
     private var level = 1
     private var levelSelesai = false
@@ -65,13 +67,21 @@ class TebakKataActivity : AppCompatActivity() {
         if (engine.selesai) { setStatus("Level ini sudah selesai. Tekan Level Berikutnya atau Ulangi Level Ini."); return }
         val teks = input.text.toString().trim().uppercase()
         if (teks.length != 1 || !teks[0].isLetter()) {
+            suara.salah()
             setStatus("Ketik tepat satu huruf dulu, lalu tekan Tebak Huruf.")
             return
         }
         val pesan = engine.tebak(teks[0])
         input.text.clear()
         segarkan()
+        when {
+            pesan.startsWith("Benar, huruf") -> suara.benar()
+            pesan.startsWith("Huruf") && pesan.contains("tidak ada") -> suara.salah()
+            pesan.startsWith("Nyawa habis") -> { suara.salah(); suara.kalah() }
+            pesan.contains("sudah pernah ditebak") -> suara.klik()
+        }
         if (engine.selesai && engine.menang) {
+            suara.selesaiLevel()
             levelSelesai = true
             progress.completeLevel(level, 10)
             btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
@@ -88,6 +98,11 @@ class TebakKataActivity : AppCompatActivity() {
         txtTampilan.contentDescription = "Kata saat ini: ${engine.tampilan()}"
         txtPetunjuk.text = "Petunjuk: ${engine.target.petunjuk}"
         txtPetunjuk.contentDescription = "Petunjuk: ${engine.target.petunjuk}"
+    }
+
+    override fun onDestroy() {
+        suara.release()
+        super.onDestroy()
     }
 
     override fun onPause() {

@@ -4,10 +4,12 @@ import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
+import android.widget.ImageView
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /**
  * Layar Teka-Teki: hanya mengatur tampilan.
@@ -17,6 +19,7 @@ import com.pla.game.common.level.LevelProgress
 class TekaTekiActivity : AppCompatActivity() {
 
     private val engine = TekaTekiEngine()
+    private val suara = GameSound()
     private lateinit var progress: LevelProgress
     private var temaId: String = TekaTekiTema.daftar.first().id
     private var level: Int = 1
@@ -24,6 +27,7 @@ class TekaTekiActivity : AppCompatActivity() {
 
     private lateinit var txtStatus: TextView
     private lateinit var txtSoal: TextView
+    private lateinit var imgSoal: ImageView
     private lateinit var btnBerikutnya: Button
     private val btnPilihan = mutableListOf<Button>()
 
@@ -36,6 +40,7 @@ class TekaTekiActivity : AppCompatActivity() {
             .takeIf { it in 1..LevelProgress.MAX_LEVEL } ?: progress.currentLevel
         txtStatus = findViewById(R.id.tekatekiStatus)
         txtSoal = findViewById(R.id.tekatekiSoal)
+        imgSoal = findViewById(R.id.tekatekiGambar)
         btnBerikutnya = findViewById(R.id.tekatekiBerikutnya)
         btnPilihan.add(findViewById(R.id.tekatekiPilihan1))
         btnPilihan.add(findViewById(R.id.tekatekiPilihan2))
@@ -80,7 +85,23 @@ class TekaTekiActivity : AppCompatActivity() {
         val soal = engine.soalSekarang
         val tema = TekaTekiTema.byId(temaId)
         txtSoal.text = soal.pertanyaan
-        txtSoal.contentDescription = "Soal nomor ${engine.indeks + 1}. ${soal.pertanyaan}"
+        if (soal.gambar != null) {
+            // Soal bergambar: gambar tampil untuk pemain awas; pemain
+            // TalkBack menjawab dari petunjuk teks. Deskripsi gambar TIDAK
+            // memuat jawabannya, hanya petunjuknya.
+            val resId = resources.getIdentifier(soal.gambar, "drawable", packageName)
+            if (resId != 0) {
+                imgSoal.setImageResource(resId)
+                imgSoal.visibility = View.VISIBLE
+            } else {
+                imgSoal.visibility = View.GONE
+            }
+            imgSoal.contentDescription = "Gambar soal. Petunjuk: ${soal.petunjukGambar}"
+            txtSoal.contentDescription = "Soal nomor ${engine.indeks + 1}. ${soal.pertanyaan} Petunjuk: ${soal.petunjukGambar}"
+        } else {
+            imgSoal.visibility = View.GONE
+            txtSoal.contentDescription = "Soal nomor ${engine.indeks + 1}. ${soal.pertanyaan}"
+        }
         soal.pilihan.forEachIndexed { i, teks ->
             btnPilihan[i].text = teks
             btnPilihan[i].contentDescription = "Pilihan ${('A' + i)}: $teks"
@@ -92,9 +113,11 @@ class TekaTekiActivity : AppCompatActivity() {
 
     private fun jawab(pilihan: Int) {
         val pesan = engine.jawab(pilihan) ?: return
+        if (pesan.startsWith("Benar")) suara.benar() else suara.salah()
         btnPilihan.forEach { it.isEnabled = false }
         if (engine.isTerakhir) {
             levelSelesai = true
+            suara.selesaiLevel()
             progress.completeLevel(level, engine.skor)
             btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
             btnBerikutnya.contentDescription = if (level >= LevelProgress.MAX_LEVEL) "Semua level selesai, kembali" else "Lanjut ke level ${level + 1}"
@@ -105,6 +128,11 @@ class TekaTekiActivity : AppCompatActivity() {
             setStatus(pesan)
         }
         btnBerikutnya.visibility = View.VISIBLE
+    }
+
+    override fun onDestroy() {
+        suara.release()
+        super.onDestroy()
     }
 
     override fun onPause() {

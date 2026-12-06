@@ -9,10 +9,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /** Layar Tebak Angka: hanya tampilan. Logika di TebakAngkaEngine, progres di TebakAngkaProgress. */
 class TebakAngkaActivity : AppCompatActivity() {
     private val engine = TebakAngkaEngine()
+    private val suara = GameSound()
     private lateinit var progress: LevelProgress
     private var level = 1
     private var levelSelesai = false
@@ -62,12 +64,15 @@ class TebakAngkaActivity : AppCompatActivity() {
         if (engine.selesai) { setStatus("Level ini sudah selesai. Tekan Level Berikutnya atau Ulangi Level Ini."); return }
         val angka = input.text.toString().toIntOrNull()
         if (angka == null || angka !in 1..engine.rentang) {
+            suara.salah()
             setStatus("Ketik dulu angka dari 1 sampai ${engine.rentang}, lalu tekan Tebak.")
             return
         }
         val pesan = engine.tebak(angka)
         input.text.clear()
         if (engine.selesai) {
+            suara.benar()
+            suara.selesaiLevel()
             levelSelesai = true
             progress.completeLevel(level, 10)
             btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
@@ -75,8 +80,14 @@ class TebakAngkaActivity : AppCompatActivity() {
             btnBerikutnya.visibility = View.VISIBLE
             setStatus("$pesan Level $level selesai! Level ${level + 1} sudah terbuka.")
         } else {
+            suara.klik()
             setStatus(pesan)
         }
+    }
+
+    override fun onDestroy() {
+        suara.release()
+        super.onDestroy()
     }
 
     override fun onPause() {

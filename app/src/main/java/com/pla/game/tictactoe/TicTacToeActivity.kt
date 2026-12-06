@@ -8,10 +8,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
+import com.pla.game.common.sound.GameSound
 
 /** Layar Tic-Tac-Toe: hanya tampilan. Logika di TicTacToeEngine, tantangan per level di TicTacToeLevel, progres di TicTacToeProgress. */
 class TicTacToeActivity : AppCompatActivity() {
     private val engine = TicTacToeEngine()
+    private val suara = GameSound()
     private lateinit var progress: LevelProgress
     private var level = 1
     private var levelSelesai = false
@@ -60,9 +62,11 @@ class TicTacToeActivity : AppCompatActivity() {
     private fun ketuk(posisi: Int) {
         if (levelSelesai) return
         if (!engine.taruhPemain(posisi)) {
+            suara.salah()
             if (!engine.selesai) setStatus("Kotak ${engine.namaPosisi(posisi)} sudah terisi. Pilih kotak lain.")
             return
         }
+        suara.klik()
         if (engine.selesai) { akhir(); return }
         val posKomputer = engine.langkahKomputer()
         if (engine.selesai) { akhir(); return }
@@ -73,6 +77,7 @@ class TicTacToeActivity : AppCompatActivity() {
         segarkan("")
         when (engine.pemenang()) {
             'X' -> {
+                suara.menang()
                 levelSelesai = true
                 progress.completeLevel(level, 10)
                 btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
@@ -80,8 +85,8 @@ class TicTacToeActivity : AppCompatActivity() {
                 btnBerikutnya.visibility = View.VISIBLE
                 setStatus("Selamat, kamu menang! Level $level selesai! Level ${level + 1} sudah terbuka.")
             }
-            'O' -> setStatus("Komputer menang dengan tiga O sebaris. Level $level belum selesai. Tekan Ulangi Level Ini untuk mencoba lagi.")
-            else -> setStatus("Permainan seri. Level $level belum selesai. Tekan Ulangi Level Ini untuk mencoba lagi.")
+            'O' -> { suara.kalah(); setStatus("Komputer menang dengan tiga O sebaris. Level $level belum selesai. Tekan Ulangi Level Ini untuk mencoba lagi.") }
+            else -> { suara.salah(); setStatus("Permainan seri. Level $level belum selesai. Tekan Ulangi Level Ini untuk mencoba lagi.") }
         }
     }
 
@@ -92,6 +97,11 @@ class TicTacToeActivity : AppCompatActivity() {
             sel[i].contentDescription = "Kotak ${engine.namaPosisi(i)}, " + if (isi == ' ') "kosong" else "terisi $isi"
         }
         if (pesan.isNotEmpty()) setStatus(pesan)
+    }
+
+    override fun onDestroy() {
+        suara.release()
+        super.onDestroy()
     }
 
     override fun onPause() {

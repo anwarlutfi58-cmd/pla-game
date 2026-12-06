@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema Alam, bagian 2: tiap butir punya 2–3 ciri agar soal terasa lengkap. File ini hanya berisi data. */
+object TekaTekiDataAlam2 {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Air Sumur", "air tanah yang diambil dari lubang galian; dinaikkan dengan timba atau pompa; jernih dan sejuk"),
+        TekaTekiItem("Sumber Panas Bumi", "tempat keluarnya uap dan air panas dari perut bumi; bisa untuk pembangkit listrik; baunya seperti belerang"),
+        TekaTekiItem("Belerang", "mineral kuning berbau tajam seperti telur busuk; ditemukan di kawah gunung; bahan obat kulit dan korek api"),
+        TekaTekiItem("Kawah", "lubang besar berbentuk mangkuk di puncak gunung berapi; kadang berisi danau asam; mengeluarkan asap dan gas"),
+        TekaTekiItem("Tebing", "dinding batu curam dan tinggi; terbentuk di tepi pantai atau pegunungan; berbahaya bila dipanjat tanpa alat"),
+        TekaTekiItem("Jurang", "lembah curam dan dalam di antara dua tebing; dasarnya sulit terlihat dari atas; terbentuk oleh aliran air atau retakan bumi"),
+        TekaTekiItem("Delta", "daratan baru di muara sungai berbentuk kipas; terbentuk dari endapan lumpur; tanahnya subur untuk pertanian"),
+        TekaTekiItem("Muara", "tempat bertemunya sungai dengan laut; airnya campuran tawar dan asin; banyak ikan dan perahu nelayan"),
+        TekaTekiItem("Teluk", "bagian laut yang menjorok ke daratan; ombaknya lebih tenang; sering jadi pelabuhan alami"),
+        TekaTekiItem("Tanjung", "daratan yang menjorok ke laut; terlihat menonjol di peta; sering ada mercusuar di ujungnya"),
+        TekaTekiItem("Selat", "laut sempit di antara dua pulau; jalur penting kapal; arusnya bisa deras"),
+        TekaTekiItem("Laguna", "danau air asin dangkal di tepi laut; dipisahkan oleh pasir atau karang; airnya tenang dan jernih"),
+        TekaTekiItem("Terumbu Karang", "taman bawah laut tempat tinggal ikan warna-warni; terbentuk dari hewan karang kecil; harus dijaga agar tidak rusak"),
+        TekaTekiItem("Rumput Laut", "tanaman laut yang dibudidayakan petani pantai; bahan agar-agar dan makanan; dijemur setelah dipanen"),
+        TekaTekiItem("Bakau", "pohon pantai berakar tunjang yang menancap di lumpur; melindungi pantai dari abrasi; tempat anak ikan berlindung"),
+        TekaTekiItem("Rawa Gambut", "lahan basah berlapis sisa tanaman membusuk; tanahnya gelap dan asam; menyimpan banyak karbon"),
+        TekaTekiItem("Savana", "padang rumput luas dengan pohon jarang; banyak hewan pemakan rumput; musim keringnya panjang"),
+        TekaTekiItem("Stepa", "padang rumput luas tanpa pohon di daerah kering; anginnya kencang; mirip savana tetapi lebih sejuk"),
+        TekaTekiItem("Tundra", "daratan sangat dingin dekat kutub; tanahnya membeku sepanjang tahun; hanya lumut dan perdu pendek yang tumbuh"),
+        TekaTekiItem("Gletser", "sungai es raksasa yang bergerak sangat lambat; berada di pegunungan tinggi dan kutub; sumber air sungai besar"),
+        TekaTekiItem("Gunung Es", "bongkahan es raksasa yang mengapung di laut; sebagian besar tubuhnya tersembunyi di bawah air; berasal dari gletser yang patah"),
+        TekaTekiItem("Embun", "titik air kecil yang muncul di daun pada pagi hari; terbentuk dari uap air yang mendingin; membuat rumput basah tanpa hujan"),
+        TekaTekiItem("Kabut", "awan tipis yang turun menyentuh tanah; membuat jarak pandang pendek; sering muncul di pegunungan pagi hari"),
+        TekaTekiItem("Hujan Es", "hujan berupa butiran es keras; terjadi saat badai petir; bisa merusak atap dan tanaman"),
+        TekaTekiItem("Angin Puting Beliung", "angin berputar kencang berbentuk corong; menerbangkan benda ringan; terjadi tiba-tiba dalam waktu singkat"),
+        TekaTekiItem("Badai", "cuaca buruk dengan angin sangat kencang dan hujan lebat; bisa merobohkan pohon; kapal berlindung saat terjadi"),
+        TekaTekiItem("Musim Kemarau", "musim tanpa hujan yang panjang; tanah retak dan sungai menyusut; petani menunggu hujan untuk menanam"),
+        TekaTekiItem("Musim Hujan", "musim dengan hujan hampir setiap hari; sungai meluap di beberapa tempat; tanaman tumbuh subur"),
+        TekaTekiItem("Pasang Surut", "naik turunnya air laut secara teratur; dipengaruhi gaya tarik bulan; nelayan memperhatikannya sebelum melaut"),
+        TekaTekiItem("Arus Laut", "gerakan mengalirnya air laut ke satu arah; membawa plankton dan ikan; memengaruhi cuaca pesisir"),
+        TekaTekiItem("Mata Air Panas", "sumber air hangat alami dari dalam bumi; dipakai berendam untuk kesehatan; sering jadi tempat wisata"),
+        TekaTekiItem("Batu Apung", "batu ringan berlubang yang bisa mengapung di air; berasal dari lava gunung berapi; dipakai menggosok kulit"),
+        TekaTekiItem("Batu Akik", "batu berwarna indah yang diasah mengkilap; dijadikan cincin dan hiasan; motifnya tidak ada yang sama"),
+        TekaTekiItem("Pasir Kuarsa", "pasir putih bersih berkilau; bahan membuat kaca; banyak di pantai dan sungai tertentu"),
+        TekaTekiItem("Tanah Liat", "tanah lengket yang mudah dibentuk saat basah; bahan gerabah dan genting; mengeras setelah dibakar"),
+        TekaTekiItem("Humus", "lapisan tanah subur dari sisa daun membusuk; berwarna gelap; membuat tanaman tumbuh baik"),
+        TekaTekiItem("Akar Pohon", "bagian pohon di dalam tanah yang menyerap air; menahan tanah dari longsor; bisa menjalar sangat jauh"),
+        TekaTekiItem("Daun Gugur", "daun kering yang jatuh di musim tertentu; menutupi tanah hutan; membusuk menjadi pupuk alami"),
+        TekaTekiItem("Biji", "calon tanaman baru di dalam buah; bisa tumbuh bila ditanam di tanah; ukurannya bermacam-macam"),
+        TekaTekiItem("Spora", "serbuk halus calon tumbuhan seperti paku dan jamur; diterbangkan angin; tumbuh di tempat lembap")
+    )
+}

@@ -1,0 +1,47 @@
+package com.pla.game.tekateki
+
+/** Bank butir Teka-Teki tema Tubuh dan Kesehatan, bagian 2: tiap butir punya 2–3 ciri agar soal terasa lengkap. File ini hanya berisi data. */
+object TekaTekiDataTubuh2 {
+    val item: List<TekaTekiItem> = listOf(
+        TekaTekiItem("Bulu Mata", "rambut pendek di tepi kelopak mata; menahan debu masuk ke mata; berkedip membuatnya bergerak"),
+        TekaTekiItem("Alis", "rambut melengkung di atas mata; menahan keringat mengalir ke mata; membentuk ekspresi wajah"),
+        TekaTekiItem("Pipi", "bagian wajah di samping hidung; merona saat malu atau panas; tempat tersenyum terlihat"),
+        TekaTekiItem("Dagu", "ujung bawah wajah di bawah mulut; ada yang berlesung; bergerak saat mengunyah dan bicara"),
+        TekaTekiItem("Dahi", "bagian wajah di atas alis; berkerut saat berpikir keras; tempat mengukur suhu dengan tempelan tangan"),
+        TekaTekiItem("Leher Belakang", "bagian belakang leher yang sering pegal; disebut tengkuk; menopang kepala dari belakang"),
+        TekaTekiItem("Kerongkongan", "saluran tempat makanan turun ke lambung; berada di belakang saluran napas; bekerja saat kita menelan"),
+        TekaTekiItem("Pita Suara", "bagian di tenggorokan penghasil suara; bergetar saat bicara; membuat suara serak bila lelah atau sakit"),
+        TekaTekiItem("Amandel", "dua benjolan di samping tenggorokan penjaga dari kuman; bisa membengkak dan sakit; kadang diangkat lewat operasi"),
+        TekaTekiItem("Gusi", "jaringan merah muda tempat gigi menancap; bisa berdarah bila menyikat terlalu keras; harus dijaga agar gigi kuat"),
+        TekaTekiItem("Gigi Geraham", "gigi besar di belakang untuk menghaluskan makanan; tumbuh terakhir dibanding gigi lain; gigi bungsunya sering bermasalah"),
+        TekaTekiItem("Gigi Susu", "gigi pertama anak yang akan tanggal; jumlahnya dua puluh; digantikan gigi tetap saat sekolah dasar"),
+        TekaTekiItem("Ludah", "cairan di mulut pembantu mencerna makanan; membuat makanan mudah ditelan; mulut kering bila kurang minum"),
+        TekaTekiItem("Keringat", "cairan yang keluar dari kulit saat panas; membantu menurunkan suhu tubuh; berbau bila bercampur bakteri"),
+        TekaTekiItem("Pori-Pori", "lubang sangat kecil pada kulit; jalan keluar keringat dan minyak; bisa tersumbat menjadi jerawat"),
+        TekaTekiItem("Jerawat", "benjolan kecil pada kulit wajah karena pori tersumbat; sering muncul pada remaja; tidak boleh dipencet sembarangan"),
+        TekaTekiItem("Tahi Lalat", "bintik cokelat atau hitam pada kulit; ada sejak lahir atau muncul kemudian; umumnya tidak berbahaya"),
+        TekaTekiItem("Sidik Jari", "pola garis unik pada ujung jari; tidak ada dua orang yang sama; dipakai untuk identifikasi dan kunci ponsel"),
+        TekaTekiItem("Telapak Tangan", "sisi dalam tangan bergaris-garis; tempat memegang benda; berkeringat saat gugup"),
+        TekaTekiItem("Telapak Kaki", "sisi bawah kaki yang menginjak tanah; ada lengkung di tengahnya; terasa geli pada sebagian orang"),
+        TekaTekiItem("Tumit", "bagian belakang telapak kaki; pertama menahan beban saat berjalan; bisa pecah-pecah bila kulit kering"),
+        TekaTekiItem("Pergelangan Tangan", "sendi antara tangan dan lengan; tempat merasakan denyut nadi; sering memakai jam di sini"),
+        TekaTekiItem("Siku", "sendi di tengah lengan; membuat lengan bisa menekuk; kulitnya lebih gelap dan kasar"),
+        TekaTekiItem("Tulang Rusuk", "tulang melengkung pelindung jantung dan paru-paru; tersusun berpasangan di dada; ikut bergerak saat bernapas"),
+        TekaTekiItem("Tulang Belakang", "rangkaian tulang dari leher sampai pinggang; menopang tubuh tegak; melindungi saraf utama"),
+        TekaTekiItem("Otot", "jaringan tubuh penggerak tulang; membesar bila rajin berlatih; membuat kita bisa berlari dan mengangkat"),
+        TekaTekiItem("Lemak Tubuh", "cadangan energi di bawah kulit; menjaga tubuh tetap hangat; berlebih membuat berat badan naik"),
+        TekaTekiItem("Usus", "saluran panjang pencerna makanan di perut; menyerap sari makanan; panjangnya bisa beberapa meter"),
+        TekaTekiItem("Hati", "organ besar di perut kanan atas penawar racun dalam darah; menghasilkan cairan empedu; bukan hati perasaan dalam lagu"),
+        TekaTekiItem("Ginjal", "sepasang organ berbentuk kacang penyaring darah; hasil saringannya menjadi urine; rusak bila kurang minum dan sering menahan kencing"),
+        TekaTekiItem("Kandung Kemih", "kantong penampung urine sebelum dibuang; memberi rasa ingin buang air kecil saat penuh; berada di perut bagian bawah"),
+        TekaTekiItem("Denyut Nadi", "denyutan aliran darah yang terasa di pergelangan; dihitung untuk memeriksa jantung; lebih cepat setelah berolahraga"),
+        TekaTekiItem("Tekanan Darah", "kekuatan aliran darah pada pembuluh; diukur dengan alat manset di lengan; terlalu tinggi berbahaya bagi jantung"),
+        TekaTekiItem("Suhu Tubuh", "panas badan normal sekitar 36 sampai 37 derajat; naik saat demam; diukur dengan termometer"),
+        TekaTekiItem("Imunisasi", "pemberian vaksin untuk kekebalan tubuh; melindungi dari penyakit berbahaya; diberikan sejak bayi"),
+        TekaTekiItem("Alergi", "reaksi tubuh berlebihan terhadap debu, makanan, atau obat tertentu; gejalanya gatal, bersin, atau bengkak; harus menghindari pemicunya"),
+        TekaTekiItem("Asma", "penyakit sesak napas karena saluran napas menyempit; penderita membawa inhaler; kambuh karena debu dan udara dingin"),
+        TekaTekiItem("Mimisan", "pendarahan dari hidung; bisa karena panas dalam atau benturan; diatasi dengan duduk dan menjepit hidung"),
+        TekaTekiItem("Keseleo", "cedera sendi karena terkilir; gejalanya bengkak dan nyeri; diatasi dengan istirahat, kompres dingin, dan balutan"),
+        TekaTekiItem("Plester Luka", "penutup luka kecil berperekat; melindungi luka dari kotoran; diganti secara berkala agar bersih")
+    )
+}
