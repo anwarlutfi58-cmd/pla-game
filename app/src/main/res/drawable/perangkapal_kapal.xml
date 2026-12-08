@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <!-- Kapal perang: lambung putih agar jelas di atas latar merah/ungu terang -->
+    <path android:pathData="M12,58 h76 l-10,20 a6,6 0 0,1 -6,4 H28 a6,6 0 0,1 -6,-4 Z" android:fillColor="#FFFFFF"/>
+    <path android:pathData="M32,44 h32 v14 H32 Z" android:fillColor="#B0BEC5"/>
+    <path android:pathData="M40,30 h10 v14 H40 Z" android:fillColor="#78909C"/>
+    <path android:pathData="M64,48 h22 v6 H64 Z" android:fillColor="#37474F"/>
+    <path android:pathData="M58,28 h8 v16 h-8 Z" android:fillColor="#37474F"/>
+    <path android:pathData="M66,28 h18 l-7,7 7,7 H66 Z" android:fillColor="#FFD600"/>
+    <path android:pathData="M36,64 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 M50,64 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 M64,64 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" android:fillColor="#37474F"/>
+    <path android:pathData="M8,90 q7,-6 14,0 q7,6 14,0 q7,-6 14,0 q7,6 14,0 q7,-6 14,0 q7,6 14,0" android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:fillColor="#00000000"/>
+</vector>

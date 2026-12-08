@@ -103,7 +103,7 @@ class PerangKapalActivity : AppCompatActivity() {
             2 -> {
                 suara.benar()
                 segarkan()
-                setStatus("Kena! Kapal lawan terkena di baris $r kolom $c. Sudah ${engine.kenaCount()} dari ${engine.totalSelKapal()} sel kapal kena. Tembakan ke-${engine.tembakan} dari ${engine.batas()}.")
+                setStatus("KENA! Kapal musuh terbakar di baris $r kolom $c! Sudah ${engine.kenaCount()} dari ${engine.totalSelKapal()} sel kapal kena. Tembakan ke-${engine.tembakan} dari ${engine.batas()}.")
             }
             3 -> {
                 suara.benar()
@@ -115,9 +115,9 @@ class PerangKapalActivity : AppCompatActivity() {
                     btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
                     btnBerikutnya.contentDescription = if (level >= LevelProgress.MAX_LEVEL) "Semua level selesai, kembali" else "Lanjut ke level ${level + 1}"
                     btnBerikutnya.visibility = View.VISIBLE
-                    setStatus("Kapal terakhir tenggelam di baris $r kolom $c! Semua ${engine.kapal.size} kapal lawan tenggelam dalam ${engine.tembakan} tembakan. Level $level selesai! Level ${level + 1} sudah terbuka.")
+                    setStatus("Kapal musuh tenggelam dan terbakar di baris $r kolom $c! Semua ${engine.kapal.size} kapal lawan tenggelam dalam ${engine.tembakan} tembakan. Level $level selesai! Level ${level + 1} sudah terbuka.")
                 } else {
-                    setStatus("Satu kapal lawan tenggelam di baris $r kolom $c! Masih ada kapal lain. Sudah ${engine.kenaCount()} dari ${engine.totalSelKapal()} sel kapal kena.")
+                    setStatus("Satu kapal musuh tenggelam dan terbakar di baris $r kolom $c! Masih ada kapal lain. Sudah ${engine.kenaCount()} dari ${engine.totalSelKapal()} sel kapal kena.")
                 }
             }
         }
@@ -125,6 +125,18 @@ class PerangKapalActivity : AppCompatActivity() {
 
     private fun segarkan() {
         val kapalSel = engine.kapal.flatten().toSet()
+        // Indeks kapal yang sudah tenggelam (semua selnya sudah ditembak),
+        // supaya sel kapal yang tenggelam tampil beda dari kapal yang baru kena.
+        val kapalTenggelam = engine.kapal.withIndex()
+            .filter { it.value.all { s -> s in engine.sudahDitembak } }
+            .map { it.index }.toSet()
+        val selKeKapal = mutableMapOf<Int, Int>()
+        engine.kapal.forEachIndexed { i, sel -> for (s in sel) selKeKapal[s] = i }
+        val biruLaut = getColor(R.color.perangkapal_laut)
+        val merahKena = getColor(R.color.perangkapal_kena)
+        val biruMuda = getColor(R.color.perangkapal_meleset)
+        val unguTenggelam = getColor(R.color.perangkapal_tenggelam)
+        val putih = getColor(R.color.game_white)
         for (i in 0 until engine.ukuran * engine.ukuran) {
             val b = selBtn[i]
             val r = i / engine.ukuran + 1
@@ -132,17 +144,41 @@ class PerangKapalActivity : AppCompatActivity() {
             when {
                 i !in engine.sudahDitembak -> {
                     b.text = ""
-                    b.contentDescription = "Baris $r kolom $c, belum ditembak"
+                    b.textSize = 14f
+                    b.setTextColor(putih)
+                    b.setBackgroundColor(biruLaut)
+                    b.setCompoundDrawablesWithIntrinsicBounds(0, R.drawable.perangkapal_ombak, 0, 0)
+                    b.contentDescription = "Baris $r kolom $c, belum ditembak, air biru"
                     b.isEnabled = true
+                }
+                i in kapalSel && selKeKapal[i] in kapalTenggelam -> {
+                    b.text = "X"
+                    b.textSize = 16f
+                    b.setTypeface(null, android.graphics.Typeface.BOLD)
+                    b.setTextColor(putih)
+                    b.setBackgroundColor(unguTenggelam)
+                    b.setCompoundDrawablesWithIntrinsicBounds(0, R.drawable.perangkapal_kapal_tenggelam, 0, 0)
+                    b.contentDescription = "Baris $r kolom $c, kapal sudah tenggelam dan terbakar, ungu"
+                    b.isEnabled = false
                 }
                 i in kapalSel -> {
                     b.text = "X"
-                    b.contentDescription = "Baris $r kolom $c, kena kapal"
+                    b.textSize = 16f
+                    b.setTypeface(null, android.graphics.Typeface.BOLD)
+                    b.setTextColor(putih)
+                    b.setBackgroundColor(merahKena)
+                    b.setCompoundDrawablesWithIntrinsicBounds(0, R.drawable.perangkapal_kapal_kena, 0, 0)
+                    b.contentDescription = "Baris $r kolom $c, kena kapal, kapal terbakar, merah"
                     b.isEnabled = false
                 }
                 else -> {
                     b.text = "~"
-                    b.contentDescription = "Baris $r kolom $c, meleset, hanya air"
+                    b.textSize = 16f
+                    b.setTypeface(null, android.graphics.Typeface.BOLD)
+                    b.setTextColor(putih)
+                    b.setBackgroundColor(biruMuda)
+                    b.setCompoundDrawablesWithIntrinsicBounds(0, R.drawable.perangkapal_ombak, 0, 0)
+                    b.contentDescription = "Baris $r kolom $c, meleset, hanya air, biru muda"
                     b.isEnabled = false
                 }
             }

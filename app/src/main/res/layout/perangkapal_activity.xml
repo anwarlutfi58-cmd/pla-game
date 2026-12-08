@@ -8,6 +8,25 @@
             <Button android:id="@+id/perangkapalSuara" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginStart="4dp" android:text="Suara: Hidup" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
         </LinearLayout>
         <TextView android:id="@+id/perangkapalStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="20dp" android:layout_marginBottom="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginHorizontal="20dp" android:layout_marginBottom="12dp" android:background="@drawable/game_bg_board" android:padding="12dp" android:contentDescription="Keterangan warna: biru artinya belum ditembak, merah artinya kena kapal, biru muda artinya meleset, ungu artinya kapal tenggelam">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Keterangan warna:" android:textColor="@color/game_text" android:textSize="15sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="6dp">
+                <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/perangkapal_laut" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Biru = belum ditembak" android:textColor="@color/game_text" android:textSize="14sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="4dp">
+                <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/perangkapal_kena" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Merah + kapal terbakar = kena kapal" android:textColor="@color/game_text" android:textSize="14sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="4dp">
+                <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/perangkapal_meleset" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Biru muda = meleset, hanya air" android:textColor="@color/game_text" android:textSize="14sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="4dp">
+                <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/perangkapal_tenggelam" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Ungu + kapal miring berasap = kapal tenggelam" android:textColor="@color/game_text" android:textSize="14sp" />
+            </LinearLayout>
+        </LinearLayout>
         <GridLayout android:id="@+id/perangkapalGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp" android:layout_marginBottom="12dp" />
         <Button android:id="@+id/perangkapalBerikutnya" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginHorizontal="16dp" android:layout_marginBottom="12dp" android:background="@drawable/game_bg_btn_success" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" android:text="Level Berikutnya" android:contentDescription="Lanjut ke level berikutnya" android:visibility="gone" />
         <Button android:id="@+id/perangkapalMainLagi" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginHorizontal="16dp" android:layout_marginBottom="12dp" android:background="@drawable/game_bg_btn_primary" android:textColor="@color/game_white" android:textSize="18sp" android:textStyle="bold" android:text="Ulangi Level Ini" android:contentDescription="Ulangi level ini dari awal" />

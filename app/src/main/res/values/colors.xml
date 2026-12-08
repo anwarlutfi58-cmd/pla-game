@@ -9,4 +9,9 @@
     <color name="game_success">#4CAF50</color>
     <color name="game_danger">#E57373</color>
     <color name="game_white">#FFFFFF</color>
+    <!-- Perang Kapal: warna sel terang berkontras tinggi -->
+    <color name="perangkapal_laut">#2196F3</color>
+    <color name="perangkapal_kena">#FF5722</color>
+    <color name="perangkapal_meleset">#81D4FA</color>
+    <color name="perangkapal_tenggelam">#7B1FA2</color>
 </resources>

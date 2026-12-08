@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <!-- Kapal perang kena tembak: ledakan bintang kuning-oranye + api di atas kapal.
+         Lambung putih supaya tetap jelas di atas latar merah terang. -->
+    <path android:pathData="M72,26 L58,19 L52,4 L45,19 L30,26 L45,33 L52,48 L58,33 Z" android:fillColor="#FFD600"/>
+    <path android:pathData="M64,26 L55,21 L51,10 L46,21 L38,26 L46,31 L51,42 L55,31 Z" android:fillColor="#FF9800"/>
+    <path android:pathData="M50,26 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#FF5722"/>
+    <path android:pathData="M20,62 h60 l-8,16 a5,5 0 0,1 -5,3 H33 a5,5 0 0,1 -5,-3 Z" android:fillColor="#FFFFFF"/>
+    <path android:pathData="M34,50 h28 v12 H34 Z" android:fillColor="#B0BEC5"/>
+    <path android:pathData="M42,38 h9 v12 H42 Z" android:fillColor="#78909C"/>
+    <path android:pathData="M62,52 h18 v5 H62 Z" android:fillColor="#37474F"/>
+    <path android:pathData="M56,34 h6 v16 h-6 Z" android:fillColor="#37474F"/>
+    <path android:pathData="M62,34 h14 l-5,5 5,5 H62 Z" android:fillColor="#FFD600"/>
+    <path android:pathData="M36,68 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 M50,68 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 M64,68 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" android:fillColor="#37474F"/>
+    <path android:pathData="M8,90 q7,-5 14,0 q7,5 14,0 q7,-5 14,0 q7,5 14,0 q7,-5 14,0 q7,5 14,0" android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:fillColor="#00000000"/>
+</vector>
