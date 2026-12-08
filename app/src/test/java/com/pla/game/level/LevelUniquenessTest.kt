@@ -1,6 +1,7 @@
 package com.pla.game.level
 
 import com.pla.game.batuguntingkertas.BatuGuntingKertasLevel
+import com.pla.game.candy.CandyLevel
 import com.pla.game.geser2048.Geser2048Level
 import com.pla.game.hanoi.HanoiLevel
 import com.pla.game.labirin.LabirinLevel
@@ -73,6 +74,9 @@ class LevelUniquenessTest {
             assertTrue("Level $level: papan tidak boleh penuh", papan.any { it == ' ' })
         }
     }
+
+    @Test
+    fun candyUnik1000() = assertUnik("Candy") { CandyLevel.deskriptor(it) }
 
     @Test
     fun batuGuntingKertasUnik1000() = assertUnik("BatuGuntingKertas") { BatuGuntingKertasLevel.deskriptor(it) }

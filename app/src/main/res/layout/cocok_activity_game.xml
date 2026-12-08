@@ -21,7 +21,7 @@
             android:background="@drawable/cocok_bg_panel"
             android:paddingHorizontal="14dp"
             android:paddingVertical="8dp"
-            android:text="⭐ Skor: 0"
+            android:text="Skor: 0"
             android:textColor="@color/cocok_text"
             android:textSize="13sp"
             android:textStyle="bold"/>
@@ -34,7 +34,7 @@
             android:background="@drawable/cocok_bg_panel"
             android:paddingHorizontal="14dp"
             android:paddingVertical="8dp"
-            android:text="📊 Level: 1"
+            android:text="Level: 1"
             android:textColor="@color/cocok_text"
             android:textSize="13sp"
             android:textStyle="bold"/>
@@ -50,7 +50,7 @@
             android:layout_height="44dp"
             android:background="?android:attr/selectableItemBackgroundBorderless"
             android:src="@drawable/cocok_ic_pause"
-            android:contentDescription="Pause"/>
+            android:contentDescription="Pengaturan dan jeda"/>
     </LinearLayout>
 
     <ProgressBar
@@ -71,7 +71,7 @@
         android:background="@drawable/cocok_bg_panel"
         android:paddingHorizontal="12dp"
         android:paddingVertical="4dp"
-        android:text="⏱ 120s"
+        android:text="120 dtk"
         android:textColor="@color/cocok_danger"
         android:textSize="12sp"
         android:textStyle="bold"
@@ -105,12 +105,13 @@
 
         <Button
             android:id="@+id/btnUndo"
+            android:contentDescription="Undo, kembalikan kartu terakhir"
             android:layout_width="0dp"
             android:layout_height="64dp"
             android:layout_weight="1"
             android:layout_marginEnd="4dp"
             android:background="@drawable/cocok_bg_booster"
-            android:text="↩️&#10;Undo x3"
+            android:text="Undo x3"
             android:textColor="@color/cocok_text"
             android:textSize="11sp"
             android:textStyle="bold"
@@ -118,12 +119,13 @@
 
         <Button
             android:id="@+id/btnShuffle"
+            android:contentDescription="Acak ulang papan"
             android:layout_width="0dp"
             android:layout_height="64dp"
             android:layout_weight="1"
             android:layout_marginHorizontal="4dp"
             android:background="@drawable/cocok_bg_booster"
-            android:text="🔀&#10;Shuffle x3"
+            android:text="Shuffle x3"
             android:textColor="@color/cocok_text"
             android:textSize="11sp"
             android:textStyle="bold"
@@ -131,12 +133,13 @@
 
         <Button
             android:id="@+id/btnHint"
+            android:contentDescription="Petunjuk, buka satu kartu"
             android:layout_width="0dp"
             android:layout_height="64dp"
             android:layout_weight="1"
             android:layout_marginStart="4dp"
             android:background="@drawable/cocok_bg_booster"
-            android:text="💡&#10;Hint x3"
+            android:text="Hint x3"
             android:textColor="@color/cocok_text"
             android:textSize="11sp"
             android:textStyle="bold"

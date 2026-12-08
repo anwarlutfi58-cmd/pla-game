@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Sambung Kata: pilih kata sambungan yang benar dari 4 pilihan.
@@ -40,6 +41,7 @@ class SambungKataActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.sambungkataMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         SambungKataNavigation.setup(this, findViewById(R.id.sambungkataKembali), findViewById(R.id.sambungkataBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.sambungkataSuara), "Sambung Kata")
         mulaiLevel(level)
     }
 

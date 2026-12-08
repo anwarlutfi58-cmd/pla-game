@@ -11,6 +11,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Ikuti Pola Suara: aplikasi memainkan urutan nada (bunyi +
@@ -44,6 +45,7 @@ class PolaSuaraActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.polasuaraMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         PolaSuaraNavigation.setup(this, findViewById(R.id.polasuaraKembali), findViewById(R.id.polasuaraBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.polasuaraSuara), "Ikuti Pola Suara")
         mulaiLevel(level)
     }
 

@@ -12,6 +12,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /** Layar Reaksi Cepat: hanya tampilan dan penjadwalan sinyal. Logika waktu di ReaksiCepatEngine, konfigurasi per level di ReaksiCepatLevel, progres di ReaksiCepatProgress. */
 class ReaksiCepatActivity : AppCompatActivity() {
@@ -50,6 +51,7 @@ class ReaksiCepatActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         ReaksiCepatNavigation.setup(this, findViewById(R.id.reaksicepatKembali), findViewById(R.id.reaksicepatBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.reaksicepatSuara), "Reaksi Cepat")
         mulaiLevel(level)
     }
 

@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Teka-Teki: hanya mengatur tampilan.
@@ -60,6 +61,7 @@ class TekaTekiActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         TekaTekiNavigation.setup(this, findViewById(R.id.tekatekiKembali), findViewById(R.id.tekatekiBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.tekatekiSuara), "Teka-Teki")
         mulaiLevel(level)
     }
 

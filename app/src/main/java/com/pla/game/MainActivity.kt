@@ -5,6 +5,7 @@ import android.os.Bundle
 import android.widget.ListView
 import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.batuguntingkertas.BatuGuntingKertasStartActivity
+import com.pla.game.candy.CandyStartActivity
 import com.pla.game.geser2048.Geser2048StartActivity
 import com.pla.game.hanoi.HanoiStartActivity
 import com.pla.game.labirin.LabirinStartActivity
@@ -55,7 +56,8 @@ class MainActivity : AppCompatActivity() {
         GameMenuItem("Susun Kata", "Susun huruf yang teracak menjadi kata yang benar", SusunKataStartActivity::class.java),
         GameMenuItem("Perang Kapal", "Tebak dan tenggelamkan kapal lawan di petak lautan", PerangKapalStartActivity::class.java),
         GameMenuItem("Tebak Dadu", "Tebak kategori hasil kocokan dua dadu dan kumpulkan poin", TebakDaduStartActivity::class.java),
-        GameMenuItem("Tebak Warna", "Pilih ubin yang warnanya sama dengan warna yang dicari", TebakWarnaStartActivity::class.java)
+        GameMenuItem("Tebak Warna", "Pilih ubin yang warnanya sama dengan warna yang dicari", TebakWarnaStartActivity::class.java),
+        GameMenuItem("Candy", "Tukar dua permen bersebelahan, cocokkan tiga atau lebih permen sewarna dan raih tiga bintang", CandyStartActivity::class.java)
     )
 
     override fun onCreate(savedInstanceState: Bundle?) {

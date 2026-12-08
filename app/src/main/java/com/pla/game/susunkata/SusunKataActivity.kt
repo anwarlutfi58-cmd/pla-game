@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Susun Kata: huruf teracak ditampilkan, pemain mengetik susunan
@@ -38,6 +39,7 @@ class SusunKataActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.susunkataMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         SusunKataNavigation.setup(this, findViewById(R.id.susunkataKembali), findViewById(R.id.susunkataBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.susunkataSuara), "Susun Kata")
         mulaiLevel(level)
     }
 

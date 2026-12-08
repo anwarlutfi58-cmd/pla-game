@@ -12,6 +12,7 @@ import androidx.core.view.ViewCompat
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 import kotlin.math.abs
 
 /**
@@ -65,6 +66,7 @@ class PuzzleGeserActivity : AppCompatActivity() {
             setOnClickListener { suara.klik(); mulaiLevel(level) }
         }
         PuzzleGeserNavigation.setup(this, findViewById(R.id.puzzlegeserKembali), findViewById(R.id.puzzlegeserBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.puzzlegeserSuara), "Puzzle Geser")
         mulaiLevel(level)
     }
 

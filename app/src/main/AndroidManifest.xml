@@ -116,5 +116,9 @@
         <activity android:name="com.pla.game.tebakwarna.TebakWarnaStartActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.tebakwarna.TebakWarnaActivity" android:exported="false" android:screenOrientation="portrait" />
         <activity android:name="com.pla.game.tebakwarna.TebakWarnaHelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        <!-- Candy -->
+        <activity android:name="com.pla.game.candy.CandyStartActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.candy.CandyActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name="com.pla.game.candy.CandyHelpActivity" android:exported="false" android:screenOrientation="portrait" />
     </application>
 </manifest>

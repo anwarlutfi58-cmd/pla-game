@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /** Layar Tebak Kata: hanya tampilan. Logika di TebakKataEngine, bank kata di file TebakKataData per kategori, progres di TebakKataProgress. */
 class TebakKataActivity : AppCompatActivity() {
@@ -43,6 +44,7 @@ class TebakKataActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         TebakKataNavigation.setup(this, findViewById(R.id.tebakkataKembali), findViewById(R.id.tebakkataBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.tebakkataSuara), "Tebak Kata")
         mulaiLevel(level)
     }
 

@@ -12,6 +12,7 @@ import androidx.core.view.ViewCompat
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 import kotlin.math.abs
 
 /**
@@ -53,6 +54,7 @@ class LabirinActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.labirinMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         LabirinNavigation.setup(this, findViewById(R.id.labirinKembali), findViewById(R.id.labirinBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.labirinSuara), "Labirin")
         mulaiLevel(level)
     }
 

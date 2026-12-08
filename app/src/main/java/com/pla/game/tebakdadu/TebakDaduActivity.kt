@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Tebak Dadu: pilih kategori tebakan, dadu langsung dikocok dan
@@ -39,6 +40,7 @@ class TebakDaduActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.tebakdaduMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         TebakDaduNavigation.setup(this, findViewById(R.id.tebakdaduKembali), findViewById(R.id.tebakdaduBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.tebakdaduSuara), "Tebak Dadu")
         mulaiLevel(level)
     }
 

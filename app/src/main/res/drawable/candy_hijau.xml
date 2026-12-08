@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Permen hijau: kotak bersudut bulat, warna hijau -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#43A047" android:pathData="M14,10 h36 a8,8 0 0,1 8,8 v28 a8,8 0 0,1 -8,8 h-36 a8,8 0 0,1 -8,-8 v-28 a8,8 0 0,1 8,-8 z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.35" android:pathData="M24,19 a6,6 0 1,0 0,12 a6,6 0 1,0 0,-12 z" />
+</vector>

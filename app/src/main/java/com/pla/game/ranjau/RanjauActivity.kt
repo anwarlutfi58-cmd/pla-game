@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Ranjau: kisi tombol sel berlabel koordinat. Logika di
@@ -38,6 +39,7 @@ class RanjauActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.ranjauMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         RanjauNavigation.setup(this, findViewById(R.id.ranjauKembali), findViewById(R.id.ranjauBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.ranjauSuara), "Ranjau")
         mulaiLevel(level)
     }
 
@@ -116,7 +118,7 @@ class RanjauActivity : AppCompatActivity() {
                     b.isEnabled = true
                 }
                 engine.isRanjau(i) -> {
-                    b.text = "✹"
+                    b.text = "X"
                     b.contentDescription = "Baris $r kolom $c, ranjau"
                     b.isEnabled = false
                 }

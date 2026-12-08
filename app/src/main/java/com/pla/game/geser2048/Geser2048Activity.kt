@@ -13,6 +13,7 @@ import androidx.core.view.ViewCompat
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 import kotlin.math.abs
 
 /**
@@ -55,6 +56,7 @@ class Geser2048Activity : AppCompatActivity() {
             setOnClickListener { suara.klik(); mulaiLevel(level) }
         }
         Geser2048Navigation.setup(this, findViewById(R.id.geser2048Kembali), findViewById(R.id.geser2048Bantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.geser2048Suara), "Geser 2048")
         mulaiLevel(level)
     }
 

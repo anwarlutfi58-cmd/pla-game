@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Permen oranye: berlian/wajik, warna oranye -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#FB8C00" android:pathData="M32,4 L57,32 L32,60 L7,32 Z" />
+    <path android:fillColor="#FFB74D" android:pathData="M32,4 L57,32 L32,32 Z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.4" android:pathData="M26,22 a4,4 0 1,0 0,8 a4,4 0 1,0 0,-8 z" />
+</vector>

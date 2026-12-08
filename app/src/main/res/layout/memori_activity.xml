@@ -9,6 +9,7 @@
             android:orientation="horizontal">
             <Button android:id="@+id/memoriKembali" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="Kembali" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
             <Button android:id="@+id/memoriBantuan" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginStart="4dp" android:text="Bantuan" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
+            <Button android:id="@+id/memoriSuara" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginStart="4dp" android:text="Suara: Hidup" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
         </LinearLayout>
         <TextView android:id="@+id/memoriStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">

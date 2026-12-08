@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /** Layar Tic-Tac-Toe: hanya tampilan. Logika di TicTacToeEngine, tantangan per level di TicTacToeLevel, progres di TicTacToeProgress. */
 class TicTacToeActivity : AppCompatActivity() {
@@ -41,6 +42,7 @@ class TicTacToeActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         TicTacToeNavigation.setup(this, findViewById(R.id.tictactoeKembali), findViewById(R.id.tictactoeBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.tictactoeSuara), "Tic-Tac-Toe")
         mulaiLevel(level)
     }
 

@@ -12,6 +12,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Tebak Warna: contoh warna ditampilkan, pemain memilih ubin
@@ -43,6 +44,7 @@ class TebakWarnaActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.tebakwarnaMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         TebakWarnaNavigation.setup(this, findViewById(R.id.tebakwarnaKembali), findViewById(R.id.tebakwarnaBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.tebakwarnaSuara), "Tebak Warna")
         mulaiLevel(level)
     }
 

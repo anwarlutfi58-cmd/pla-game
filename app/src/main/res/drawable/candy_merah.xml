@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Permen merah: permen bulat berbungkus, warna merah -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#C62828" android:pathData="M10,32 L24,23 L24,41 Z" />
+    <path android:fillColor="#C62828" android:pathData="M54,32 L40,23 L40,41 Z" />
+    <path android:fillColor="#E53935" android:pathData="M32,12 a20,20 0 1,0 0,40 a20,20 0 1,0 0,-40 z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.35" android:pathData="M25,21 a6,6 0 1,0 0,12 a6,6 0 1,0 0,-12 z" />
+</vector>

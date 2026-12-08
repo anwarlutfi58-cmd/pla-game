@@ -1,7 +1,5 @@
 package com.matchtriple.pro
 
-import com.pla.game.R
-
 import android.content.Context
 import android.content.SharedPreferences
 import android.os.Build
@@ -10,14 +8,15 @@ import android.os.Handler
 import android.os.Looper
 import android.os.VibrationEffect
 import android.os.Vibrator
-import android.view.Gravity
 import android.view.View
 import android.widget.Button
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.GridLayoutManager
+import com.pla.game.R
 import com.pla.game.databinding.CocokActivityGameBinding
 
 class GameActivity : AppCompatActivity() {
@@ -46,7 +45,7 @@ class GameActivity : AppCompatActivity() {
             if (!timerRunning) return
 
             timeLeft--
-            b.txtTimer.text = "⏱ ${timeLeft}s"
+            b.txtTimer.text = "$timeLeft dtk"
 
             if (timeLeft <= 0) {
                 timerRunning = false
@@ -83,6 +82,7 @@ class GameActivity : AppCompatActivity() {
             startLevel(1)
         }
 
+        b.btnPause.contentDescription = "Pengaturan dan jeda"
         b.btnPause.setOnClickListener { showSettings() }
         b.btnUndo.setOnClickListener { useUndo() }
         b.btnShuffle.setOnClickListener { useShuffle() }
@@ -123,7 +123,7 @@ class GameActivity : AppCompatActivity() {
 
         timeLeft = config.timeLimitSec
         b.txtTimer.visibility = View.VISIBLE
-        b.txtTimer.text = "⏱ ${timeLeft}s"
+        b.txtTimer.text = "$timeLeft dtk"
         timerRunning = true
         handler.postDelayed(timerRunnable, 1000)
 
@@ -149,8 +149,8 @@ class GameActivity : AppCompatActivity() {
     }
 
     private fun updateHUD() {
-        b.txtScore.text = "⭐ Skor: $score"
-        b.txtLevel.text = "📊 Lv $level • ${engine.remaining()} sisa"
+        b.txtScore.text = "Skor: $score"
+        b.txtLevel.text = "Lv $level • ${engine.remaining()} sisa"
 
         val total = config.totalTiles
         val done = total - engine.remaining()
@@ -160,9 +160,12 @@ class GameActivity : AppCompatActivity() {
     }
 
     private fun updateBoosters() {
-        b.btnUndo.text = "↩️\nUndo x${boosters[0]}"
-        b.btnShuffle.text = "🔀\nShuffle x${boosters[1]}"
-        b.btnHint.text = "💡\nHint x${boosters[2]}"
+        b.btnUndo.text = "Undo x${boosters[0]}"
+        b.btnUndo.contentDescription = "Undo, sisa ${boosters[0]}"
+        b.btnShuffle.text = "Shuffle x${boosters[1]}"
+        b.btnShuffle.contentDescription = "Acak papan, sisa ${boosters[1]}"
+        b.btnHint.text = "Hint x${boosters[2]}"
+        b.btnHint.contentDescription = "Petunjuk, sisa ${boosters[2]}"
 
         b.btnUndo.isEnabled = boosters[0] > 0
         b.btnShuffle.isEnabled = boosters[1] > 0
@@ -173,26 +176,28 @@ class GameActivity : AppCompatActivity() {
         b.trayContainer.removeAllViews()
 
         for (i in 0 until config.traySlots) {
-            val tv = TextView(this)
+            val iv = ImageView(this)
             val lp = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
             lp.marginEnd = 4
 
-            tv.layoutParams = lp
-            tv.gravity = Gravity.CENTER
-            tv.textSize = 20f
-            tv.setPadding(0, 12, 0, 12)
+            iv.layoutParams = lp
+            iv.scaleType = ImageView.ScaleType.FIT_CENTER
+            iv.adjustViewBounds = true
+            iv.setPadding(0, 12, 0, 12)
+            iv.minimumHeight = (48 * resources.displayMetrics.density).toInt()
 
             val tile = engine.tray.getOrNull(i)
 
             if (tile != null) {
-                tv.text = tile.emoji
-                tv.setBackgroundResource(R.drawable.cocok_bg_slot_filled)
+                iv.setImageResource(tile.imageRes)
+                iv.contentDescription = tile.name
+                iv.setBackgroundResource(R.drawable.cocok_bg_slot_filled)
             } else {
-                tv.text = ""
-                tv.setBackgroundResource(R.drawable.cocok_bg_slot)
+                iv.setImageDrawable(null)
+                iv.setBackgroundResource(R.drawable.cocok_bg_slot)
             }
 
-            b.trayContainer.addView(tv)
+            b.trayContainer.addView(iv)
         }
     }
 
@@ -221,10 +226,10 @@ class GameActivity : AppCompatActivity() {
         adapter.notifyItemChanged(idx)
         vibrate(15)
 
-        val firstEmoji = engine.emojiAt(first)
-        val secondEmoji = second.emoji
+        val firstImageRes = engine.imageResAt(first)
+        val secondImageRes = second.imageRes
 
-        if (firstEmoji == secondEmoji) {
+        if (firstImageRes == secondImageRes) {
             busy = true
             handler.postDelayed({
                 engine.pick(first)
@@ -313,7 +318,7 @@ class GameActivity : AppCompatActivity() {
 
         val view = layoutInflater.inflate(R.layout.cocok_dialog_result, null)
 
-        view.findViewById<TextView>(R.id.resTitle).text = "🎉 Level Selesai!"
+        view.findViewById<TextView>(R.id.resTitle).text = "Level Selesai!"
         view.findViewById<TextView>(R.id.resText).text =
             "Skor: $score\nBonus +$bonus\nSisa waktu ikut jadi bonus."
 
@@ -325,7 +330,7 @@ class GameActivity : AppCompatActivity() {
         btnContinue.visibility = View.GONE
         btnRetry.visibility = View.GONE
         btnNext.visibility = View.VISIBLE
-        btnNext.text = "▶️ Lanjutkan Bermain"
+        btnNext.text = "Lanjutkan Bermain"
 
         val dlg = AlertDialog.Builder(this)
             .setView(view)
@@ -359,7 +364,7 @@ class GameActivity : AppCompatActivity() {
 
         val view = layoutInflater.inflate(R.layout.cocok_dialog_result, null)
 
-        view.findViewById<TextView>(R.id.resTitle).text = "😢 Game Over"
+        view.findViewById<TextView>(R.id.resTitle).text = "Game Over"
         view.findViewById<TextView>(R.id.resText).text = "$reason\nSkor akhir: $score"
 
         val btnContinue = view.findViewById<Button>(R.id.btnContinuePlay)
@@ -419,7 +424,7 @@ class GameActivity : AppCompatActivity() {
 
         timeLeft = maxOf(timeLeft, 45)
         b.txtTimer.visibility = View.VISIBLE
-        b.txtTimer.text = "⏱ ${timeLeft}s"
+        b.txtTimer.text = "$timeLeft dtk"
         timerRunning = true
         handler.postDelayed(timerRunnable, 1000)
 

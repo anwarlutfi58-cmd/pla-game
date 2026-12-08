@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /** Layar Batu Gunting Kertas: hanya tampilan. Logika di BatuGuntingKertasEngine, pertandingan per level di BatuGuntingKertasLevel, progres di BatuGuntingKertasProgress. */
 class BatuGuntingKertasActivity : AppCompatActivity() {
@@ -38,6 +39,7 @@ class BatuGuntingKertasActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         BatuGuntingKertasNavigation.setup(this, findViewById(R.id.batuguntingkertasKembali), findViewById(R.id.batuguntingkertasBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.batuguntingkertasSuara), "Batu Gunting Kertas")
         mulaiLevel(level)
     }
 

@@ -9,6 +9,7 @@
             android:orientation="horizontal">
             <Button android:id="@+id/tebakangkaKembali" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="Kembali" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
             <Button android:id="@+id/tebakangkaBantuan" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginStart="4dp" android:text="Bantuan" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
+            <Button android:id="@+id/tebakangkaSuara" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginStart="4dp" android:text="Suara: Hidup" android:background="@drawable/game_bg_btn_outline" android:textColor="@color/game_text" android:textSize="14sp" />
         </LinearLayout>
         <TextView android:id="@+id/tebakangkaStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/game_text" android:textSize="16sp" />
         <EditText android:id="@+id/tebakangkaInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Ketik angka 1 sampai 100" android:inputType="number" android:textColor="@color/game_text" android:textSize="20sp" android:contentDescription="Kolom ketik tebakan angka" />

@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Menara Hanoi: ketuk tiang asal lalu tiang tujuan untuk
@@ -42,6 +43,7 @@ class HanoiActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.hanoiMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         HanoiNavigation.setup(this, findViewById(R.id.hanoiKembali), findViewById(R.id.hanoiBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.hanoiSuara), "Menara Hanoi")
         mulaiLevel(level)
     }
 

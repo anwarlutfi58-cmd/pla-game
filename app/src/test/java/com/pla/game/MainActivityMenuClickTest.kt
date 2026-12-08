@@ -50,7 +50,8 @@ class MainActivityMenuClickTest {
         "com.pla.game.susunkata.SusunKataStartActivity",
         "com.pla.game.perangkapal.PerangKapalStartActivity",
         "com.pla.game.tebakdadu.TebakDaduStartActivity",
-        "com.pla.game.tebakwarna.TebakWarnaStartActivity"
+        "com.pla.game.tebakwarna.TebakWarnaStartActivity",
+        "com.pla.game.candy.CandyStartActivity"
     )
 
     /** Mensimulasikan ACTION_CLICK aksesibilitas pada sebuah view baris. */
@@ -70,7 +71,7 @@ class MainActivityMenuClickTest {
         assertNotNull("ListView menu utama harus ada", listView)
         val adapter = listView.adapter
         assertNotNull(adapter)
-        assertEquals("Menu utama harus berisi 23 permainan", expectedTargets.size, adapter.count)
+        assertEquals("Menu utama harus berisi 24 permainan", expectedTargets.size, adapter.count)
 
         for (position in expectedTargets.indices) {
             val row = adapter.getView(position, null, listView)

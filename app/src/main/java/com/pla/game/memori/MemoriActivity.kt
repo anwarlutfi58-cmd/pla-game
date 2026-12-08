@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /** Layar Memori Pasangan: hanya tampilan. Logika di MemoriEngine, susunan per level di MemoriLevel, progres di MemoriProgress. */
 class MemoriActivity : AppCompatActivity() {
@@ -41,6 +42,7 @@ class MemoriActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         MemoriNavigation.setup(this, findViewById(R.id.memoriKembali), findViewById(R.id.memoriBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.memoriSuara), "Memori Pasangan")
         mulaiLevel(level)
     }
 

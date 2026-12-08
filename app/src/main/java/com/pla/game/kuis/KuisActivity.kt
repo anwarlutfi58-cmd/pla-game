@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /** Layar Kuis: hanya tampilan. Logika di KuisEngine, soal per level di KuisLevelGenerator, progres di KuisProgress. */
 class KuisActivity : AppCompatActivity() {
@@ -48,6 +49,7 @@ class KuisActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         KuisNavigation.setup(this, findViewById(R.id.kuisKembali), findViewById(R.id.kuisBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.kuisSuara), "Kuis Pengetahuan")
         mulaiLevel(level)
     }
 

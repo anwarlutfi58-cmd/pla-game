@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /** Layar Sudoku Mini: hanya tampilan. Logika di SudokuMiniEngine, soal per level di SudokuMiniLevel, progres di SudokuMiniProgress. */
 class SudokuMiniActivity : AppCompatActivity() {
@@ -42,6 +43,7 @@ class SudokuMiniActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         SudokuMiniNavigation.setup(this, findViewById(R.id.sudokuminiKembali), findViewById(R.id.sudokuminiBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.sudokuminiSuara), "Sudoku Mini")
         mulaiLevel(level)
     }
 

@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /**
  * Layar Perang Kapal: kisi tombol sel berlabel koordinat baris-kolom.
@@ -38,6 +39,7 @@ class PerangKapalActivity : AppCompatActivity() {
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.perangkapalMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
         PerangKapalNavigation.setup(this, findViewById(R.id.perangkapalKembali), findViewById(R.id.perangkapalBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.perangkapalSuara), "Perang Kapal")
         mulaiLevel(level)
     }
 
@@ -134,7 +136,7 @@ class PerangKapalActivity : AppCompatActivity() {
                     b.isEnabled = true
                 }
                 i in kapalSel -> {
-                    b.text = "✹"
+                    b.text = "X"
                     b.contentDescription = "Baris $r kolom $c, kena kapal"
                     b.isEnabled = false
                 }

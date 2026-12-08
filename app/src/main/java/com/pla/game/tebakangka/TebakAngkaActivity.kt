@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.pla.game.R
 import com.pla.game.common.level.LevelProgress
 import com.pla.game.common.sound.GameSound
+import com.pla.game.common.sound.SoundToggleHelper
 
 /** Layar Tebak Angka: hanya tampilan. Logika di TebakAngkaEngine, progres di TebakAngkaProgress. */
 class TebakAngkaActivity : AppCompatActivity() {
@@ -39,6 +40,7 @@ class TebakAngkaActivity : AppCompatActivity() {
             setOnClickListener { mulaiLevel(level) }
         }
         TebakAngkaNavigation.setup(this, findViewById(R.id.tebakangkaKembali), findViewById(R.id.tebakangkaBantuan))
+        SoundToggleHelper.setup(this, suara, findViewById(R.id.tebakangkaSuara), "Tebak Angka")
         mulaiLevel(level)
     }
 
