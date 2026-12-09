@@ -1,19 +1,21 @@
 package com.pla.game.tebakdadu
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
  * Penghasil urutan dadu Tebak Dadu per level: pasangan dadu tiap ronde
- * deterministik berbenih (level, ronde). Jumlah ronde dan target poin
+ * deterministik berbenih (benih pemasangan, level, ronde). Jumlah ronde dan target poin
  * naik mengikuti level.
  */
 object TebakDaduLevel {
+    private const val GAME_ID = 22L
     fun jumlahRonde(level: Int): Int = 5 + (level - 1) / 100
 
     fun targetPoin(level: Int): Int = jumlahRonde(level) * 8
 
     fun dadu(level: Int, ronde: Int): Pair<Int, Int> {
-        val acak = Random(level * 1_000L + ronde * 37L + 3L)
+        val acak = Random(InstallSeed.mix(GAME_ID, level, ronde.toLong()))
         return acak.nextInt(1, 7) to acak.nextInt(1, 7)
     }
 

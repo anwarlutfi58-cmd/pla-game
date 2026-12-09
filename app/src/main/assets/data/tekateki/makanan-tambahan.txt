@@ -1,0 +1,120 @@
+Nasi Uduk|nasi gurih santan dengan bawang goreng dan aneka lauk
+Nasi Padang|nasi dengan aneka lauk pedas khas Minangkabau
+Nasi Campur|nasi dengan berbagai macam lauk dalam satu piring
+Gudeg|masakan nangka muda manis yang khas dari Yogyakarta
+Nasi Lengko|nasi dengan tahu tempe dan sambal kacang khas Cirebon
+Nasi Jamblang|nasi bungkus daun jati yang khas dari Cirebon
+Bubur Ayam|bubur nasi dengan suwiran ayam dan taburan kerupuk
+Bubur Kacang Hijau|bubur manis kacang hijau dengan kuah santan
+Bubur Sumsum|bubur tepung beras lembut dengan kuah gula merah
+Bubur Ketan Hitam|bubur ketan hitam manis dengan siraman santan
+Bubur Candil|bubur bola ketan dengan kuah gula merah santan
+Mi Rebus|mi berkuah panas dengan telur dan sayuran
+Mi Ayam|mi dengan potongan ayam manis dan sawi hijau
+Mi Kocok|mi kuah kaldu sapi dengan kikil khas Bandung
+Mi Celor|mi kuah santan dan ebi yang khas Palembang
+Kwetiau|mi pipih lebar dari tepung beras yang digoreng
+Bihun|mi tipis putih yang terbuat dari tepung beras
+Soun|mi bening tipis dari pati kacang hijau
+Spageti|mi panjang khas Italia dengan saus tomat atau keju
+Ramen|mi berkuah kaldu gurih yang berasal dari Jepang
+Udon|mi tebal dari Jepang yang berkuah bening
+Makaroni|pasta pendek berlubang untuk sup dan schotel
+Soto Ayam|soto berkuah kuning dengan suwiran daging ayam
+Soto Betawi|soto berkuah santan dan susu yang khas Jakarta
+Soto Lamongan|soto ayam dengan taburan koya gurih khas Lamongan
+Sop|masakan berkuah bening berisi sayur dan daging
+Sayur Lodeh|sayur berkuah santan dengan aneka macam sayuran
+Sayur Bayam|sayur bening bayam dengan jagung dan temu kunci
+Capcai|tumisan aneka sayur dan daging khas Tionghoa
+Tumis Kangkung|kangkung yang ditumis bawang putih dengan rasa pedas gurih
+Urap|sayur rebus dengan parutan kelapa yang berbumbu
+Pecel|sayur rebus dengan siraman sambal kacang khas Jawa
+Lalapan|sayuran mentah segar sebagai pendamping sambal
+Asinan|sayur atau buah berkuah acar cuka yang segar pedas
+Rujak|potongan buah segar dengan sambal gula merah pedas
+Lotek|sayur rebus bersambal kacang yang khas dari Sunda
+Karedok|sayur mentah bersambal kacang yang khas dari Sunda
+Ayam Bakar|ayam panggang berbumbu yang manis dan gurih
+Ayam Kecap|ayam masak kecap manis dengan irisan bawang bombai
+Ayam Rica-Rica|ayam pedas berbumbu cabai yang khas dari Manado
+Ayam Woku|ayam berbumbu kuning pedas wangi khas Manado
+Ayam Taliwang|ayam bakar pedas yang khas dari Lombok
+Ayam Geprek|ayam goreng tepung yang digeprek bersama sambal bawang
+Ayam Penyet|ayam goreng yang dipenyet di atas sambal terasi
+Bebek Goreng|bebek goreng gurih dengan sambal yang khas Madura
+Opor Ayam|ayam berkuah santan kuning untuk hidangan lebaran
+Kari Ayam|ayam berkuah santan berempah yang gurih dan kental
+Gulai|masakan berkuah santan kuning dengan rempah yang kental
+Semur|masakan berkuah kecap manis yang berwarna cokelat
+Balado|masakan bersambal cabai merah yang khas Minangkabau
+Dendeng|daging sapi iris tipis kering yang digoreng gurih
+Abon|daging suwir kering dan gurih untuk taburan nasi
+Empal|daging sapi empuk berbumbu yang digoreng hingga harum
+Sate Ayam|sate daging ayam dengan bumbu kacang yang gurih
+Sate Kambing|sate daging kambing dengan kecap dan irisan bawang
+Sate Lilit|sate daging cincang melilit batang serai khas Bali
+Sate Padang|sate dengan siraman kuah kental pedas khas Padang
+Sate Maranggi|sate sapi manis gurih yang khas dari Purwakarta
+Ikan Goreng|ikan yang digoreng garing dan dimakan dengan sambal
+Pepes Ikan|ikan berbumbu dibungkus daun pisang lalu dikukus
+Pindang|ikan berkuah asam segar khas Palembang dan Jawa
+Arsik|ikan mas berbumbu kuning andaliman khas Batak
+Udang Goreng|udang yang digoreng berbalut tepung hingga renyah
+Cumi Goreng|cumi goreng tepung yang berbentuk seperti cincin
+Kepiting Saus Padang|kepiting yang dimasak dengan saus pedas gurih
+Telur Balado|telur rebus goreng yang dimasak bersambal merah
+Telur Ceplok|telur goreng mata sapi yang digoreng di wajan
+Telur Rebus|telur yang direbus utuh hingga matang sempurna
+Telur Asin|telur bebek asin yang kuningnya oranye dan berminyak
+Telur Pindang|telur rebus berbumbu kecokelatan dengan corak retak
+Martabak Telur|martabak gurih berisi telur dan daging cincang
+Martabak Manis|kue tebal manis berisi cokelat keju dan kacang
+Tahu Isi|tahu goreng renyah yang berisi tumisan sayur
+Tempe Mendoan|tempe berbalut tepung setengah matang khas Banyumas
+Tempe Goreng|tempe berbumbu bawang yang digoreng hingga garing
+Perkedel|gorengan kentang tumbuk berbentuk bulat pipih
+Risoles|gorengan berisi ragout yang dibalut tepung panir
+Lumpia|gorengan berisi rebung yang khas dari Semarang
+Pastel|kue goreng berbentuk setengah lingkaran berisi sayur
+Cireng|gorengan aci kenyal yang khas dari Sunda
+Cimol|bola aci goreng kopong yang khas dari Sunda
+Cilok|bola aci kenyal dengan saus sambal kacang
+Batagor|bakso tahu goreng dengan sambal kacang khas Bandung
+Siomay|pangsit kukus dari ikan dengan sambal kacang
+Sempol|jajanan ayam tusuk yang digoreng berbalut telur
+Telur Gulung|jajanan telur dadar yang digulung pada tusuk bambu
+Seblak|kerupuk basah berkuah pedas yang khas dari Bandung
+Basreng|bakso goreng kering pedas yang khas dari Sunda
+Dadar Gulung|kue hijau manis berisi unti kelapa gula merah
+Kue Lapis|kue berlapis-lapis warna dari tepung beras dan santan
+Kue Lumpur|kue lembut dari kentang dan santan khas Sidoarjo
+Kue Cucur|kue goreng gula merah yang berenda di pinggirnya
+Kue Putu|kue kukus bambu berisi gula merah bersuara uap
+Kue Pukis|kue cetakan setengah lingkaran bertabur cokelat meses
+Kue Pancong|kue kelapa gurih berbentuk cetakan setengah lingkaran
+Kue Cubit|kue kecil bertabur meses yang khas dari Jakarta
+Kue Ape|kue hijau berenda renyah dengan bagian tengah lembut
+Kue Talam|kue dua lapis santan yang lembut dan legit
+Kue Nagasari|kue pisang yang dibungkus daun pisang lalu dikukus
+Kue Mendut|kue ketan berisi kelapa yang dibungkus daun pisang
+Kue Bugis|kue ketan hitam berisi unti kelapa gula merah
+Kue Ku|kue merah berbentuk kura-kura berisi kacang hijau
+Kue Mangkok|kue kukus yang mekar merekah seperti mangkok
+Kue Bolu|kue panggang lembut yang mengembang dari telur
+Bolu Kukus|bolu yang dikukus hingga mekar merekah indah
+Brownies|kue cokelat padat dan lembut dari Amerika
+Lapis Legit|kue berlapis tipis banyak dengan rempah yang wangi
+Kue Nastar|kue kering lebaran yang berisi selai nanas
+Kue Kastengel|kue kering lebaran yang bertabur parutan keju
+Kue Putri Salju|kue kering lebaran bertabur gula halus putih
+Kue Lidah Kucing|kue kering tipis panjang yang sangat renyah
+Kue Semprit|kue kering berbentuk bunga yang dicetak dengan spuit
+Kue Sagu|kue kering lumer dari tepung sagu dan keju
+Roti Bakar|roti panggang dengan isi cokelat atau keju
+Croissant|roti berlapis renyah berbentuk bulan sabit dari Prancis
+Bomboloni|donat tanpa lubang yang berisi krim atau selai
+Burger|roti lapis berisi daging panggang dan sayuran segar
+Hot Dog|roti panjang yang berisi sosis panggang
+Roti Lapis|roti yang dilapis berisi telur keju dan sayur
+Kentang Goreng|kentang yang digoreng memanjang hingga renyah keemasan

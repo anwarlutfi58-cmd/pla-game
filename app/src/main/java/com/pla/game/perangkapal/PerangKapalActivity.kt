@@ -50,7 +50,7 @@ class PerangKapalActivity : AppCompatActivity() {
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
         bangunKisi()
-        setStatus("Level $level. Lautan ${engine.ukuran} kali ${engine.ukuran}. Ada ${engine.kapal.size} kapal lawan dengan total ${engine.totalSelKapal()} sel. Kamu punya ${engine.batas()} tembakan. Tembak sel untuk mencari kapal.")
+        setStatus("Level $level. Lautan ${engine.ukuran} kali ${engine.ukuran}. Ada ${engine.kapal.size} kapal lawan dengan total ${engine.totalSelKapal()} sel. Kamu punya ${engine.batas()} tembakan. Tembak sel untuk mencari kapal. Kamu menang bila semua kapal tenggelam sebelum tembakanmu habis.")
     }
 
     private fun bukaLevel(nomor: Int) {

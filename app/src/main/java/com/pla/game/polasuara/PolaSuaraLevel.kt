@@ -1,5 +1,6 @@
 package com.pla.game.polasuara
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -24,7 +25,7 @@ object PolaSuaraLevel {
             sisa /= 4
         }
         for (d in digit.reversed()) hasil.add(d + 1)
-        val acak = Random(level * 31_557L + 5L)
+        val acak = Random(InstallSeed.mix(15L, level))
         while (hasil.size < panjang(level)) hasil.add(acak.nextInt(1, 5))
         return hasil
     }

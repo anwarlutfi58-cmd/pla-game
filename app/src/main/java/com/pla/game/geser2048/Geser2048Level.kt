@@ -1,5 +1,6 @@
 package com.pla.game.geser2048
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -14,7 +15,7 @@ object Geser2048Level {
     /** Papan awal: dua ubin di posisi acak berbenih level. */
     fun papanAwal(level: Int): IntArray {
         val papan = IntArray(16)
-        val acak = Random(level * 1_000_003L + 77L)
+        val acak = Random(InstallSeed.mix(14L, level))
         val posisi = (0..15).shuffled(acak).take(2)
         papan[posisi[0]] = if (acak.nextInt(4) == 0) 4 else 2
         papan[posisi[1]] = if (acak.nextInt(4) == 0) 4 else 2

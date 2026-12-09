@@ -11,6 +11,7 @@ import com.pla.game.common.level.LevelStartHelper
 class KuisStartActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        KuisDataLoader.muat(this)
         setContentView(R.layout.kuis_start_activity)
     }
 

@@ -34,6 +34,7 @@ class TekaTekiActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        TekaTekiDataLoader.muat(this)
         setContentView(R.layout.tekateki_activity)
         temaId = intent.getStringExtra(LevelProgress.EXTRA_THEME) ?: TekaTekiProgress.temaTerakhir(this)
         progress = TekaTekiProgress.create(this, temaId)
@@ -91,12 +92,23 @@ class TekaTekiActivity : AppCompatActivity() {
             // Soal bergambar: gambar tampil untuk pemain awas; pemain
             // TalkBack menjawab dari petunjuk teks. Deskripsi gambar TIDAK
             // memuat jawabannya, hanya petunjuknya.
-            val resId = resources.getIdentifier(soal.gambar, "drawable", packageName)
-            if (resId != 0) {
-                imgSoal.setImageResource(resId)
+            val kodeGen = soal.gambar
+            val penyajian = if (kodeGen != null && kodeGen.startsWith("gen:")) {
+                TekaTekiGambarGen.urai(temaId, kodeGen)
+            } else null
+            if (penyajian != null) {
+                imgSoal.setImageDrawable(
+                    TekaTekiGambarGenDrawable(penyajian.objek, penyajian.palet, penyajian.latar, penyajian.balik)
+                )
                 imgSoal.visibility = View.VISIBLE
             } else {
-                imgSoal.visibility = View.GONE
+                val resId = resources.getIdentifier(soal.gambar, "drawable", packageName)
+                if (resId != 0) {
+                    imgSoal.setImageResource(resId)
+                    imgSoal.visibility = View.VISIBLE
+                } else {
+                    imgSoal.visibility = View.GONE
+                }
             }
             imgSoal.contentDescription = "Gambar soal. Petunjuk: ${soal.petunjukGambar}"
             txtSoal.contentDescription = "Soal nomor ${engine.indeks + 1}. ${soal.pertanyaan} Petunjuk: ${soal.petunjukGambar}"

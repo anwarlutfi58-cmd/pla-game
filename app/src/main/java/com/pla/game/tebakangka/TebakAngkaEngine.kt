@@ -1,5 +1,6 @@
 package com.pla.game.tebakangka
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -39,7 +40,7 @@ class TebakAngkaEngine {
     companion object {
         fun rentangUntuk(level: Int): Int = 99 + level
         fun rahasiaUntuk(level: Int): Int =
-            Random(level * 7_919L + 13L).nextInt(1, rentangUntuk(level) + 1)
+            Random(InstallSeed.mix(6L, level)).nextInt(1, rentangUntuk(level) + 1)
         /** Deskriptor unik konten satu level. */
         fun deskriptor(level: Int): String = "rentang=${rentangUntuk(level)};rahasia=${rahasiaUntuk(level)}"
     }

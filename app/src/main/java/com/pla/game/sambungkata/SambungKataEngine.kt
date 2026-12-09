@@ -29,7 +29,7 @@ class SambungKataEngine {
     fun pilihan(): List<String> {
         val benar = jawabanBenar()
         val semua = (SambungKataLevel.pengecoh(level, langkah, hurufDibutuhkan(), benar) + benar)
-        return semua.shuffled(Random(level * 31_557L + langkah * 17L + 3L))
+        return semua.shuffled(Random(com.pla.game.common.seed.InstallSeed.mix(19L, level, 50_000L + langkah)))
     }
 
     /** Memilih satu kata. True bila benar (rantai maju). */

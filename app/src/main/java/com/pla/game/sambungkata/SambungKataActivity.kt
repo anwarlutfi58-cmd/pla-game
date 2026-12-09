@@ -52,7 +52,7 @@ class SambungKataActivity : AppCompatActivity() {
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
         tampilkanLangkah()
-        setStatus("Level $level. Kata awal: ${engine.kataKini()}. Sambung dengan kata yang berawal huruf ${engine.hurufDibutuhkan()}. Target rantai ${engine.rantai.size} kata.")
+        setStatus("Level $level. Kata awal: ${engine.kataKini()}. Sambung dengan kata yang berawal huruf ${engine.hurufDibutuhkan()}. Target rantai ${engine.rantai.size} kata. Kamu menang bila rantai selesai sampai kata terakhir tanpa salah pilih.")
     }
 
     private fun bukaLevel(nomor: Int) {

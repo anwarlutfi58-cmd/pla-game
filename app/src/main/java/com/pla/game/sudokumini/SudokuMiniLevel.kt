@@ -1,5 +1,6 @@
 package com.pla.game.sudokumini
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /** Satu soal Sudoku Mini: petak solusi lengkap dan posisi angka bawaan soal. */
@@ -29,7 +30,7 @@ object SudokuMiniLevel {
     }
 
     fun soalUntuk(level: Int): SudokuMiniSoal {
-        val rng = Random(level * 50_021L + 3L)
+        val rng = Random(InstallSeed.mix(11L, level))
         val dasar = SudokuMiniData.solusi
         // Permutasi angka 1..4.
         val peta = (1..4).shuffled(rng)

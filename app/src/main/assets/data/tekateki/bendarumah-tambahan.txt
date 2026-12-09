@@ -1,0 +1,120 @@
+Sajadah|alas kain untuk salat yang bermotif mihrab
+Mukena|kain penutup khusus untuk salat bagi perempuan
+Sarung|kain panjang yang dililitkan untuk salat dan bersantai
+Peci|penutup kepala hitam untuk salat dan acara resmi
+Tasbih|untaian manik-manik yang dipakai untuk berzikir
+Buku|kumpulan halaman berjilid yang berisi tulisan untuk dibaca
+Kamus|buku tebal yang berisi arti kata-kata
+Atlas|buku yang berisi kumpulan peta dunia
+Majalah|buku tipis berkala berisi artikel dan gambar menarik
+Koran|lembaran berita harian yang dicetak di kertas besar
+Amplop|kertas lipat yang dipakai sebagai pembungkus surat
+Prangko|kertas kecil bergambar yang ditempel pada surat pos
+Stapler|alat penjepret kertas yang memakai kawat kecil
+Klip Kertas|kawat kecil yang dipakai menjepit lembaran kertas
+Selotip|pita perekat bening untuk menempel kertas dan benda ringan
+Map|sampul plastik atau kertas untuk menyimpan berkas
+Pensil|alat tulis dari kayu yang berisi grafit hitam
+Pulpen|alat tulis bertinta untuk menulis di kertas
+Penghapus|karet kecil untuk menghapus tulisan pensil yang salah
+Penggaris|alat lurus berskala untuk mengukur dan menggambar garis
+Rautan|alat kecil untuk menajamkan ujung pensil
+Ponsel|telepon genggam pintar untuk komunikasi dan internet
+Komputer|mesin elektronik untuk bekerja belajar dan bermain
+Laptop|komputer jinjing yang layarnya bisa dilipat
+Tablet|gawai layar sentuh yang ukurannya sebesar buku
+Printer|mesin untuk mencetak dokumen dan foto ke kertas
+Kamera|alat untuk memotret gambar dan merekam video
+Tripod|penyangga kamera berkaki tiga agar gambar tidak goyang
+Pengeras Suara|alat untuk memperkeras suara musik dan pengumuman
+Headset|alat dengar yang dipasang di telinga untuk mendengar suara
+Kabel|kawat panjang penghantar listrik dan data antar alat
+Stopkontak|lubang di dinding untuk mencolokkan steker listrik
+Steker|ujung kabel yang dicolokkan ke stopkontak
+Sakelar|tombol untuk menyalakan dan mematikan lampu
+Bohlam|bola lampu kaca yang berpendar terang saat menyala
+Lentera|lampu minyak atau baterai untuk penerangan saat darurat
+Pemanas Air|alat untuk memanaskan air mandi di kamar mandi
+Pancuran|alat penyembur air untuk mandi dari atas kepala
+Keran|alat putar untuk membuka dan menutup aliran air
+Selang|pipa karet lentur untuk menyiram tanaman dan mencuci
+Bak Mandi|wadah besar penampung air di dalam kamar mandi
+Kloset|tempat duduk untuk buang air di kamar mandi
+Wastafel|tempat untuk mencuci tangan dan muka
+Pasta Gigi|krim pembersih gigi yang berbusa saat disikat
+Sampo|cairan pembersih rambut yang dipakai saat keramas
+Baskom|wadah cekung besar untuk mencuci atau membuat adonan
+Dandang|panci besar yang dipakai untuk mengukus nasi
+Kukusan|alat dari bambu atau logam untuk mengukus makanan
+Spatula|alat pipih untuk membalik dan mengangkat gorengan
+Centong|sendok besar dari kayu untuk mengambil nasi
+Sumpit|dua batang kayu yang dipakai mengambil makanan
+Mangkuk|wadah cekung untuk makanan berkuah seperti bakso
+Nampan|wadah datar lebar untuk membawa hidangan ke meja
+Tudung Saji|penutup berbentuk jaring untuk melindungi makanan di meja
+Ceret|teko berujung corong yang dipakai merebus air
+Botol|wadah bertutup untuk menyimpan air minum
+Galon|wadah besar untuk air minum isi ulang
+Dispenser|alat penyalur air galon yang panas dan dingin
+Freezer|lemari pembeku untuk menyimpan daging dan es
+Oven|alat pemanggang kue dengan panas yang tertutup
+Microwave|alat pemanas makanan cepat dengan gelombang mikro
+Mixer|alat pengocok adonan kue yang bertenaga listrik
+Juicer|alat pembuat jus yang memisahkan ampas buah
+Timbangan Dapur|alat untuk menimbang bahan masakan dengan tepat
+Pemanggang Roti|alat listrik untuk memanggang roti tawar hingga renyah
+Ulekan|batu atau kayu penggerus bumbu di atas cobek
+Lumpang|wadah batu besar untuk menumbuk padi atau kopi
+Tampah|anyaman bambu lebar untuk menampi beras
+Papan Setrika|papan panjang tempat menyetrika pakaian agar rapi
+Gantungan Baju|alat berbentuk segitiga untuk menggantung pakaian
+Jepit Jemuran|penjepit kecil untuk menahan baju di tali jemuran
+Keranjang|wadah anyaman untuk belanjaan atau pakaian kotor
+Sapu Lidi|sapu dari lidi daun kelapa untuk menyapu halaman
+Kemoceng|alat dari bulu ayam untuk membersihkan debu
+Pengki|wadah datar penampung sampah saat menyapu lantai
+Gergaji|alat bergigi tajam untuk memotong kayu
+Bor|alat berputar untuk melubangi kayu atau tembok
+Kunci Inggris|alat logam serbaguna untuk memutar baut dan mur
+Baut|batang logam berulir yang menjadi pasangan mur
+Mur|cincin logam berulir yang menjadi pasangan baut
+Engsel|logam penyambung pintu agar bisa berputar membuka
+Tali|serat panjang yang dipakai untuk mengikat barang
+Benang|serat halus yang dipakai untuk menjahit kain
+Peniti|jarum berkait pengaman untuk menyemat kain
+Kancing|bulatan kecil yang menjadi pengait pada baju
+Resleting|deretan gigi kain untuk menutup baju dan tas
+Ranjang|tempat tidur berkaki dari kayu atau besi
+Tikar|alas anyaman pandan untuk duduk lesehan di lantai
+Bangku|tempat duduk panjang sederhana yang terbuat dari kayu
+Nakas|lemari kecil yang diletakkan di samping tempat tidur
+Etalase|lemari berkaca untuk memajang barang dagangan
+Akuarium|kotak kaca berisi air untuk memelihara ikan hias
+Sangkar|kurungan dari kawat atau bambu untuk burung peliharaan
+Pot Bunga|wadah berisi tanah untuk menanam bunga hias
+Sprei|kain penutup kasur yang diganti dan dicuci berkala
+Kelambu|kain jaring penutup tempat tidur agar nyamuk tidak masuk
+Pemantik|alat kecil penghasil api untuk menyalakan kompor
+Powerbank|baterai cadangan untuk mengisi daya ponsel di perjalanan
+Pengisi Daya|alat untuk mengisi ulang baterai gawai
+Antena|batang logam penangkap siaran televisi di atap rumah
+Parabola|piringan penangkap siaran satelit yang dipasang di atap
+Boneka|mainan berbentuk orang atau hewan yang lembut
+Balok Mainan|kubus kayu warna-warni untuk disusun oleh anak
+Puzzle|mainan potongan gambar yang disusun menjadi utuh
+Bola|benda bulat untuk bermain dan berolahraga
+Kelereng|bola kaca kecil warna-warni untuk bermain bersama teman
+Yoyo|mainan dua cakram yang berputar naik turun dengan tali
+Gasing|mainan dari kayu yang berputar lama di lantai
+Catur|permainan papan dengan raja menteri dan prajurit
+Album Foto|buku tempat menyimpan foto kenangan keluarga
+Pigura|bingkai dari kayu untuk memajang foto di dinding
+Poster|gambar besar yang ditempel di dinding kamar
+Stiker|gambar berperekat yang bisa ditempel di mana saja
+Jam Pasir|alat pengukur waktu dengan pasir yang jatuh perlahan
+Sisir|alat bergigi rapat untuk merapikan rambut
+Pengering Rambut|alat peniup udara panas untuk mengeringkan rambut
+Alat Cukur|alat untuk mencukur kumis dan jenggot
+Pemotong Kuku|alat kecil khusus untuk memotong kuku jari
+Pinset|penjepit kecil untuk mengambil benda yang sangat kecil
+Cotton Bud|batang kecil berujung kapas untuk membersihkan telinga

@@ -18,7 +18,7 @@ class TicTacToeEngine {
         level = levelBaru
         val awal = TicTacToeLevel.papanAwal(level)
         for (i in 0..8) papan[i] = awal[i]
-        rng = Random(level * 97_409L + 7L)
+        rng = Random(com.pla.game.common.seed.InstallSeed.mix(5L, level))
         selesai = false
     }
 

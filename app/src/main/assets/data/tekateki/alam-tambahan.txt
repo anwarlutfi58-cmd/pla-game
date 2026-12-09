@@ -1,0 +1,120 @@
+Lereng|sisi miring dari gunung atau bukit
+Puncak|bagian paling tinggi dari sebuah gunung
+Ngarai|lembah dalam yang dindingnya curam dan terjal
+Stalaktit|batuan runcing yang menggantung di langit-langit gua
+Stalagmit|batuan runcing yang tumbuh dari lantai gua
+Anak Sungai|sungai kecil yang mengalir menuju sungai besar
+Hulu|bagian awal sungai yang berada di pegunungan
+Hilir|bagian akhir sungai yang dekat dengan muara
+Bantaran|tanah yang berada tepat di tepi sungai
+Bendungan|bangunan penahan air sungai untuk irigasi dan listrik
+Waduk|danau buatan penampung air di belakang bendungan
+Air Payau|air campuran tawar dan asin di muara sungai
+Geiser|semburan air panas yang menyembur dari dalam bumi
+Oasis|sumber air berpohon rindang di tengah gurun pasir
+Fatamorgana|bayangan khayal yang terlihat di gurun atau jalan panas
+Topan|badai besar berputar yang terjadi di lautan tropis
+Muson|angin musim yang membawa musim hujan atau kemarau
+Angin Darat|angin malam yang bertiup dari darat ke laut
+Angin Laut|angin siang yang bertiup dari laut ke darat
+Gerimis|hujan rintik-rintik yang sangat halus dan ringan
+Banjir|luapan air yang menggenangi daratan dan pemukiman
+Banjir Bandang|banjir besar tiba-tiba yang membawa lumpur dan kayu
+Longsor|tanah yang runtuh menuruni lereng yang curam
+Erosi|pengikisan tanah oleh aliran air dan angin
+Abrasi|pengikisan daratan pantai oleh hantaman ombak laut
+Telaga|danau kecil yang berada di pegunungan atau desa
+Kolam|genangan air kecil buatan untuk memelihara ikan
+Tambak|kolam di tepi laut untuk budidaya ikan dan udang
+Ladang|tanah pertanian kering untuk menanam palawija
+Hutan Hujan|hutan lebat yang basah dan berhujan sepanjang tahun
+Semak|tumbuhan pendek bercabang banyak yang tumbuh lebat
+Belukar|semak dan pohon kecil yang tumbuh liar tak terawat
+Ilalang|rumput tinggi berdaun tajam di tanah lapang
+Lumut|tumbuhan hijau kecil yang tumbuh di tempat lembap
+Bambu|tumbuhan berbatang beruas yang tumbuh sangat cepat
+Rotan|tumbuhan merambat berduri yang dipakai bahan anyaman
+Pohon Beringin|pohon besar berakar gantung yang sangat rindang
+Pohon Pinus|pohon berdaun jarum yang menghasilkan getah damar
+Pohon Cemara|pohon hijau berbentuk kerucut seperti pohon natal
+Pohon Jati|pohon berkayu kuat dan mahal untuk bahan mebel
+Pohon Mahoni|pohon peneduh jalan yang berkayu merah kecokelatan
+Pohon Trembesi|pohon peneduh raksasa yang tajuknya sangat lebar
+Pohon Flamboyan|pohon berbunga merah menyala saat musim kemarau
+Pohon Sakura|pohon berbunga merah muda yang terkenal dari Jepang
+Bunga Matahari|bunga besar kuning yang selalu menghadap matahari
+Bunga Mawar|bunga bertangkai berduri yang harum dan indah
+Bunga Melati|bunga putih kecil harum yang menjadi bunga nasional
+Bunga Anggrek|bunga indah yang hidup menempel di batang pohon
+Bunga Kamboja|bunga wangi yang banyak tumbuh di Bali
+Bunga Teratai|bunga yang mekar indah di atas air kolam
+Bunga Tulip|bunga berbentuk cangkir yang khas dari Belanda
+Bunga Lavender|bunga ungu wangi yang menenangkan dari Eropa
+Bunga Bangkai|bunga raksasa berbau busuk yang berasal dari Sumatra
+Raflesia|bunga terbesar di dunia yang berbau seperti bangkai
+Bunga Edelweis|bunga abadi yang tumbuh di puncak gunung tinggi
+Kembang Sepatu|bunga merah besar yang sering ditanam sebagai pagar
+Bugenvil|tanaman berbunga seperti kertas warna-warni untuk pagar
+Sedap Malam|bunga putih yang harumnya semerbak di malam hari
+Bunga Kenanga|bunga kuning kehijauan wangi untuk tabur dan minyak
+Bunga Cempaka|bunga putih kekuningan yang baunya sangat harum
+Batu Granit|batuan keras berbintik untuk lantai dan monumen
+Batu Marmer|batuan mengkilap indah untuk lantai rumah mewah
+Batu Kapur|batuan putih yang menjadi bahan membuat semen
+Batu Bara|bahan bakar hitam dari fosil tumbuhan zaman purba
+Kerikil|batu-batu kecil untuk campuran beton dan jalan
+Batu Permata|batu indah berharga yang dipakai untuk perhiasan
+Berlian|batu permata paling keras dan mahal di dunia
+Emas|logam mulia kuning berkilau yang sangat berharga
+Perak|logam mulia putih berkilau untuk membuat perhiasan
+Tembaga|logam kemerahan yang baik menghantarkan listrik
+Besi|logam kuat berwarna abu-abu untuk bangunan dan alat
+Timah|logam lunak putih yang banyak dari Bangka Belitung
+Nikel|logam tahan karat dari Sulawesi untuk bahan baterai
+Minyak Bumi|cairan fosil hitam yang menjadi bahan bakar kendaraan
+Gas Alam|gas dari perut bumi untuk bahan bakar kompor
+Kristal|batuan bening berkilau yang bentuknya teratur indah
+Mutiara|permata bulat berkilau yang berasal dari dalam kerang
+Gerhana Matahari|peristiwa bulan menutupi cahaya matahari di siang hari
+Gerhana Bulan|peristiwa bayangan bumi menutupi bulan di malam hari
+Bulan Purnama|bulan yang tampak bulat penuh dan bersinar terang
+Bulan Sabit|bulan yang tampak melengkung tipis seperti sabit
+Komet|benda langit berekor cahaya yang melintasi langit
+Meteor|benda langit yang terbakar jatuh seperti bintang jatuh
+Asteroid|batuan luar angkasa yang mengorbit mengelilingi matahari
+Galaksi|kumpulan bintang yang jumlahnya sangat besar di angkasa
+Bima Sakti|galaksi tempat bumi dan tata surya kita berada
+Planet|benda langit besar yang mengelilingi matahari
+Orbit|lintasan benda langit saat mengelilingi benda langit lain
+Atmosfer|lapisan udara tebal yang menyelimuti planet bumi
+Ozon|lapisan pelindung bumi dari sinar ultraviolet matahari
+Gravitasi|gaya tarik bumi yang membuat benda jatuh ke bawah
+Udara|campuran gas tak terlihat yang selalu kita hirup
+Oksigen|gas dalam udara yang dibutuhkan tubuh untuk bernapas
+Uap Air|air berbentuk gas yang naik dari permukaan air
+Samudra|lautan sangat luas yang mengelilingi benua-benua
+Benua|daratan sangat luas seperti Asia dan Afrika
+Khatulistiwa|garis khayal yang membelah bumi utara dan selatan
+Kutub Utara|ujung utara bumi yang selalu dingin dan bersalju
+Kutub Selatan|ujung selatan bumi tempat benua Antartika berada
+Aurora|cahaya warna-warni yang menari di langit kutub
+Pesisir|daerah daratan yang berada di sepanjang tepi laut
+Jeram|aliran sungai deras berbatu yang mengalir berjeram
+Danau Kawah|danau yang terbentuk di bekas kawah gunung berapi
+Musim Semi|musim bunga bermekaran di negeri empat musim
+Musim Gugur|musim daun berguguran di negeri beriklim subtropis
+Musim Dingin|musim terdingin dengan turunnya salju di negeri subtropis
+Musim Panas|musim terpanas dalam setahun di negeri empat musim
+Pancaroba|masa peralihan antara musim hujan dan musim kemarau
+Fajar|cahaya kemerahan di langit sebelum matahari terbit
+Senja|waktu sore hari menjelang matahari terbenam
+Tsunami|gelombang raksasa akibat gempa di dasar laut
+Magma|batuan cair sangat panas di dalam perut bumi
+Abu Vulkanik|abu halus yang dimuntahkan gunung saat meletus
+Lahar|aliran lumpur abu vulkanik yang menuruni gunung
+Kebakaran Hutan|api besar yang membakar hutan di musim kering
+Kekeringan|keadaan lama tanpa hujan hingga air menjadi sulit
+Batang|bagian tumbuhan penopang daun cabang dan bunga
+Ranting|cabang kecil pohon tempat daun-daun tumbuh
+Daun|bagian hijau tumbuhan untuk membuat makanan dari cahaya
+Akar|bagian tumbuhan di dalam tanah penyerap air

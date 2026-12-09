@@ -53,6 +53,10 @@ class LabirinActivity : AppCompatActivity() {
         findViewById<Button>(R.id.labirinKanan).setOnClickListener { gerak(LabirinEngine.Arah.KANAN) }
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.labirinMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
+        findViewById<Button>(R.id.labirinPosisiSaya).setOnClickListener {
+            suara.klik()
+            setStatus(LabirinAnnouncer.keadaan(engine, level))
+        }
         LabirinNavigation.setup(this, findViewById(R.id.labirinKembali), findViewById(R.id.labirinBantuan))
         SoundToggleHelper.setup(this, suara, findViewById(R.id.labirinSuara), "Labirin")
         mulaiLevel(level)
@@ -124,7 +128,7 @@ class LabirinActivity : AppCompatActivity() {
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
         segarkan()
-        setStatus("Level $level. Labirin ${engine.ukuran()} kali ${engine.ukuran()}. Kamu di baris ${engine.baris + 1} kolom ${engine.kolom + 1}. Pintu keluar di baris ${engine.tujuanBaris() + 1} kolom ${engine.tujuanKolom() + 1}. Sekitarmu: ${engine.deskripsiSekitar()}.")
+        setStatus(LabirinAnnouncer.pembuka(engine, level))
     }
 
     private fun bukaLevel(nomor: Int) {
@@ -135,15 +139,9 @@ class LabirinActivity : AppCompatActivity() {
 
     private fun gerak(arah: LabirinEngine.Arah) {
         if (levelSelesai) return
-        val nama = when (arah) {
-            LabirinEngine.Arah.ATAS -> "utara"
-            LabirinEngine.Arah.BAWAH -> "selatan"
-            LabirinEngine.Arah.KIRI -> "barat"
-            LabirinEngine.Arah.KANAN -> "timur"
-        }
         if (!engine.gerak(arah)) {
             suara.salah()
-            setStatus("Ada dinding di sebelah $nama, tidak bisa lewat. Kamu tetap di baris ${engine.baris + 1} kolom ${engine.kolom + 1}. Sekitarmu: ${engine.deskripsiSekitar()}.")
+            setStatus(LabirinAnnouncer.menabrak(engine, arah))
             return
         }
         suara.geser()
@@ -157,13 +155,13 @@ class LabirinActivity : AppCompatActivity() {
             btnBerikutnya.visibility = View.VISIBLE
             setStatus("Kamu sampai di pintu keluar dalam ${engine.langkah} langkah! Level $level selesai! Level ${level + 1} sudah terbuka.")
         } else {
-            setStatus("Bergerak ke $nama. Sekarang di baris ${engine.baris + 1} kolom ${engine.kolom + 1}. Sekitarmu: ${engine.deskripsiSekitar()}. Sudah ${engine.langkah} langkah.")
+            setStatus(LabirinAnnouncer.sesudahGerak(engine, arah))
         }
     }
 
     private fun segarkan() {
         txtPeta.text = engine.petaTeks()
-        papan.contentDescription = "Peta labirin. Kamu di baris ${engine.baris + 1} kolom ${engine.kolom + 1} dari ${engine.ukuran()}. Pintu keluar di baris ${engine.tujuanBaris() + 1} kolom ${engine.tujuanKolom() + 1}. Sekitarmu: ${engine.deskripsiSekitar()}. Usap peta untuk bergerak."
+        papan.contentDescription = "Peta labirin. Kamu di baris ${engine.baris + 1} kolom ${engine.kolom + 1} dari ${engine.ukuran()}. Pintu keluar di baris ${engine.tujuanBaris() + 1} kolom ${engine.tujuanKolom() + 1}. Jarak terdekat ke pintu keluar ${engine.jarakKeKeluar()} langkah. Sekitarmu: ${engine.deskripsiSekitar()}. Usap peta untuk bergerak."
     }
 
     override fun onDestroy() {

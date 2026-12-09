@@ -45,6 +45,9 @@ class CandyActivity : AppCompatActivity() {
             contentDescription = "Ulangi level ini dari awal"
             setOnClickListener { mulaiLevel(level) }
         }
+        findViewById<Button>(R.id.candyKeadaan).setOnClickListener {
+            setStatus(CandyNavigation.sebutkanKeadaan(engine))
+        }
         CandyNavigation.setup(this, findViewById(R.id.candyKembali), findViewById(R.id.candyBantuan))
         SoundToggleHelper.setup(this, suara, findViewById(R.id.candySuara), "Candy")
         mulaiLevel(level)
@@ -96,7 +99,7 @@ class CandyActivity : AppCompatActivity() {
             dipilih = posisi
             suara.klik()
             segarkan()
-            val nama = engine.namaJenis(engine.papan[engine.barisDari(posisi)][engine.kolomDari(posisi)])
+            val nama = engine.namaPermen(engine.barisDari(posisi), engine.kolomDari(posisi))
             setStatus("Permen $nama baris ${engine.barisDari(posisi) + 1} kolom ${engine.kolomDari(posisi) + 1} dipilih. Ketuk permen bersebelahan untuk menukarnya.")
             return
         }
@@ -110,7 +113,7 @@ class CandyActivity : AppCompatActivity() {
             dipilih = posisi
             suara.klik()
             segarkan()
-            val nama = engine.namaJenis(engine.papan[engine.barisDari(posisi)][engine.kolomDari(posisi)])
+            val nama = engine.namaPermen(engine.barisDari(posisi), engine.kolomDari(posisi))
             setStatus("Permen $nama baris ${engine.barisDari(posisi) + 1} kolom ${engine.kolomDari(posisi) + 1} dipilih. Ketuk permen bersebelahan untuk menukarnya.")
             return
         }
@@ -134,13 +137,44 @@ class CandyActivity : AppCompatActivity() {
             btnBerikutnya.text = if (level >= LevelProgress.MAX_LEVEL) "Level Selesai, Kembali" else "Level Berikutnya"
             btnBerikutnya.contentDescription = if (level >= LevelProgress.MAX_LEVEL) "Semua level selesai, kembali" else "Lanjut ke level ${level + 1}"
             btnBerikutnya.visibility = View.VISIBLE
-            setStatus("Level $level selesai! $hilang permen hilang. Skor ${engine.skor} dari target ${engine.target}, dapat $bintang bintang dari 3. Level ${level + 1} sudah terbuka.")
+            setStatus("Level $level selesai! ${teksHasilTukar(hilang)} Dapat $bintang bintang dari 3. Level ${level + 1} sudah terbuka.")
         } else if (engine.selesai) {
             suara.kalah()
-            setStatus("Langkah habis. Skor ${engine.skor} dari target ${engine.target}. Level $level belum selesai. Tekan Ulangi Level Ini untuk mencoba lagi.")
+            setStatus("${teksHasilTukar(hilang)} Langkah habis. Level $level belum selesai. Tekan Ulangi Level Ini untuk mencoba lagi.")
         } else {
-            setStatus("$hilang permen hilang. Skor ${engine.skor} dari target ${engine.target}. Langkah tersisa ${engine.langkahTersisa}.")
+            setStatus(teksHasilTukar(hilang))
         }
+    }
+
+    /**
+     * Pengumuman kaya hasil satu tukar sah: jumlah hilang, gelombang
+     * rantai, permen khusus yang tercipta (nama + posisi), ledakan bonus
+     * Sugar Crush bila ada, lalu skor dan sisa langkah.
+     */
+    private fun teksHasilTukar(hilang: Int): String {
+        val info = engine.infoTerakhir
+        val sb = StringBuilder()
+        sb.append("$hilang permen hilang")
+        if (info != null && info.gelombang > 1) {
+            sb.append(" dalam ${info.gelombang} gelombang berantai")
+        }
+        sb.append(". ")
+        if (info != null && info.khususTercipta.isNotEmpty()) {
+            val daftar = info.khususTercipta.joinToString("; ") { k ->
+                val nama = if (k.khusus == CandyEngine.BOM_WARNA) {
+                    "bom warna"
+                } else {
+                    "${engine.namaJenis(k.jenis)} ${engine.namaKhusus(k.khusus)}"
+                }
+                "permen $nama di baris ${k.baris + 1} kolom ${k.kolom + 1}"
+            }
+            sb.append("Permen khusus tercipta: $daftar. ")
+        }
+        if (info != null && info.bonusLangkah > 0) {
+            sb.append("Target tercapai! Sisa ${info.bonusLangkah} langkah menjadi ledakan bonus Sugar Crush. ")
+        }
+        sb.append("Skor ${engine.skor} dari target ${engine.target}. Langkah tersisa ${engine.langkahTersisa}.")
+        return sb.toString()
     }
 
     private fun segarkan() {
@@ -148,12 +182,22 @@ class CandyActivity : AppCompatActivity() {
             val baris = engine.barisDari(i)
             val kolom = engine.kolomDari(i)
             val jenis = engine.papan[baris][kolom]
+            val khusus = engine.papanKhusus[baris][kolom]
             val b = selBtn[i]
-            b.setImageResource(drawableJenis(jenis))
+            b.setImageResource(
+                if (khusus == CandyEngine.BOM_WARNA) R.drawable.candy_bom else drawableJenis(jenis)
+            )
+            // Penanda visual permen khusus digambar sebagai lapisan depan.
+            b.foreground = when (khusus) {
+                CandyEngine.BERGARIS_H -> getDrawable(R.drawable.candy_tanda_garis_h)
+                CandyEngine.BERGARIS_V -> getDrawable(R.drawable.candy_tanda_garis_v)
+                CandyEngine.TERBUNGKUS -> getDrawable(R.drawable.candy_tanda_bungkus)
+                else -> null
+            }
             b.setBackgroundResource(
                 if (i == dipilih) R.drawable.candy_bg_tile_selected else R.drawable.candy_bg_tile
             )
-            val nama = engine.namaJenis(jenis)
+            val nama = engine.namaPermen(baris, kolom)
             b.contentDescription = "Permen $nama baris ${baris + 1} kolom ${kolom + 1}" +
                 if (i == dipilih) ", dipilih" else ""
         }

@@ -50,7 +50,7 @@ class RanjauActivity : AppCompatActivity() {
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
         bangunKisi()
-        setStatus("Level $level. Papan ${engine.ukuran} kali ${engine.ukuran} dengan ${engine.jumlahRanjau()} ranjau tersembunyi. Buka sel aman satu per satu.")
+        setStatus("Level $level. Papan ${engine.ukuran} kali ${engine.ukuran} dengan ${engine.jumlahRanjau()} ranjau tersembunyi. Buka sel aman satu per satu. Kamu menang bila semua sel aman terbuka tanpa satu pun sel ranjau yang terbuka.")
     }
 
     private fun bukaLevel(nomor: Int) {

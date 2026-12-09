@@ -126,7 +126,7 @@ class Geser2048Activity : AppCompatActivity() {
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
         segarkan()
-        setStatus("Level $level. Target skor ${Geser2048Level.targetSkor(level)}. Usap papan untuk menggeser dan menggabungkan ubin yang sama.")
+        setStatus("Level $level. Target skor ${Geser2048Level.targetSkor(level)}. Usap papan untuk menggeser dan menggabungkan ubin yang sama. Kamu menang bila skor mencapai target sebelum papan penuh dan tidak ada gabungan yang bisa dibuat lagi.")
     }
 
     private fun bukaLevel(nomor: Int) {

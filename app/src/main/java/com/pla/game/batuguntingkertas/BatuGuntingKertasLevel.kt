@@ -1,5 +1,6 @@
 package com.pla.game.batuguntingkertas
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -15,7 +16,7 @@ object BatuGuntingKertasLevel {
     fun targetMenang(level: Int): Int = 3 + (level - 1) / 100
 
     fun urutanKomputer(level: Int): List<String> {
-        val rng = Random(level * 61_549L + 17L)
+        val rng = Random(InstallSeed.mix(9L, level))
         return (0 until PANJANG_URUTAN).map { PILIHAN[rng.nextInt(PILIHAN.size)] }
     }
 

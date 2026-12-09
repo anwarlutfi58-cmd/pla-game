@@ -1,5 +1,6 @@
 package com.pla.game.candy
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -30,7 +31,7 @@ object CandyLevel {
 
     /** Papan awal 8x8 tanpa tiga berurutan dan selalu ada satu langkah sah. */
     fun papanAwal(level: Int): Array<IntArray> {
-        var benih = level * 7919L + 13L
+        var benih = InstallSeed.mix(CandyEngine.GAME_ID, level)
         while (true) {
             val rng = Random(benih)
             val papan = Array(UKURAN) { IntArray(UKURAN) }

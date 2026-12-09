@@ -57,7 +57,7 @@ class PolaSuaraActivity : AppCompatActivity() {
         engine.mulai(level)
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
-        setStatus("Level $level. Urutan nada kali ini ${engine.urutan.size} nada. Tekan Putar Urutan, dengarkan baik-baik, lalu ulangi.")
+        setStatus("Level $level. Urutan nada kali ini ${engine.urutan.size} nada. Tekan Putar Urutan, dengarkan baik-baik, lalu ulangi. Kamu menang bila mengulangi seluruh urutan nada tanpa satu pun kesalahan.")
     }
 
     private fun bukaLevel(nomor: Int) {

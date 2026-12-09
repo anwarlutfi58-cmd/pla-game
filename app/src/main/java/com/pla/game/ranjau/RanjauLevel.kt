@@ -1,5 +1,6 @@
 package com.pla.game.ranjau
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -20,7 +21,7 @@ object RanjauLevel {
         val u = ukuran(level)
         val total = u * u
         val tengah = total / 2
-        val acak = Random(level * 97_531L + 3L)
+        val acak = Random(InstallSeed.mix(16L, level))
         val hasil = mutableSetOf<Int>()
         while (hasil.size < jumlahRanjau(level)) {
             val pos = acak.nextInt(total)

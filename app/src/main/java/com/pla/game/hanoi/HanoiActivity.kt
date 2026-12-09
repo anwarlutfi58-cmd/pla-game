@@ -42,6 +42,10 @@ class HanoiActivity : AppCompatActivity() {
         }
         btnBerikutnya.setOnClickListener { bukaLevel(level + 1) }
         findViewById<Button>(R.id.hanoiMainLagi).setOnClickListener { suara.klik(); mulaiLevel(level) }
+        findViewById<Button>(R.id.hanoiKeadaan).setOnClickListener {
+            suara.klik()
+            setStatus(HanoiAnnouncer.keadaan(engine, level))
+        }
         HanoiNavigation.setup(this, findViewById(R.id.hanoiKembali), findViewById(R.id.hanoiBantuan))
         SoundToggleHelper.setup(this, suara, findViewById(R.id.hanoiSuara), "Menara Hanoi")
         mulaiLevel(level)
@@ -55,8 +59,7 @@ class HanoiActivity : AppCompatActivity() {
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
         segarkan()
-        val k = engine.konfigurasi
-        setStatus("Level $level. Ada ${k.cakram} cakram. Pindahkan semua cakram ke Tiang ${k.tiangTujuan + 1} dalam paling banyak ${k.targetLangkah} langkah. Ketuk tiang asal, lalu tiang tujuan.")
+        setStatus(HanoiAnnouncer.pembuka(engine, level))
     }
 
     private fun bukaLevel(nomor: Int) {
@@ -76,7 +79,7 @@ class HanoiActivity : AppCompatActivity() {
             tiangPilihan = t
             suara.klik()
             segarkan()
-            setStatus("Tiang ${t + 1} dipilih. Cakram teratasnya ${engine.namaCakram(engine.atasTiang(t)!!)}. Sekarang ketuk tiang tujuan.")
+            setStatus(HanoiAnnouncer.mengangkat(engine, t))
             return
         }
         val dari = tiangPilihan
@@ -90,7 +93,7 @@ class HanoiActivity : AppCompatActivity() {
         if (!engine.pindah(dari, t)) {
             suara.salah()
             segarkan()
-            setStatus("${engine.namaCakram(cakram)} tidak boleh ditaruh di atas cakram yang lebih kecil. ${engine.deskripsiTiang(t)}. Pilih tiang lain.")
+            setStatus(HanoiAnnouncer.tidakSah(engine, cakram, t))
             return
         }
         suara.geser()
@@ -113,7 +116,7 @@ class HanoiActivity : AppCompatActivity() {
                 suara.kalah()
                 setStatus("Langkahmu sudah ${engine.langkah}, melebihi target ${engine.konfigurasi.targetLangkah}, dan menara belum selesai. Level $level gagal. Tekan Ulangi Level Ini.")
             }
-            else -> setStatus("${engine.namaCakram(cakram)} dipindah ke Tiang ${t + 1}. Sudah ${engine.langkah} langkah dari target ${engine.konfigurasi.targetLangkah}.")
+            else -> setStatus(HanoiAnnouncer.sesudahPindah(engine, cakram, dari, t))
         }
     }
 

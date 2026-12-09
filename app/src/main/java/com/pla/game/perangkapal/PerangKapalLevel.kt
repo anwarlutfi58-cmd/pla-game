@@ -1,5 +1,6 @@
 package com.pla.game.perangkapal
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -20,7 +21,7 @@ object PerangKapalLevel {
     /** Daftar kapal: tiap kapal adalah daftar indeks selnya. */
     fun kapalUntuk(level: Int): List<List<Int>> {
         val u = ukuran(level)
-        val acak = Random(level * 77_777L + 13L)
+        val acak = Random(InstallSeed.mix(21L, level))
         val terpakai = mutableSetOf<Int>()
         val hasil = mutableListOf<List<Int>>()
         var kapalKe = 0

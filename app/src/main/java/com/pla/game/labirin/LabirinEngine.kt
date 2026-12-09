@@ -53,6 +53,39 @@ class LabirinEngine {
 
     fun sampaiKeluar(): Boolean = baris == tujuanBaris() && kolom == tujuanKolom()
 
+    /**
+     * Jarak jalur terpendek (jumlah langkah) dari posisi sekarang ke
+     * pintu keluar, dihitung BFS mengikuti dinding peta. -1 bila tidak
+     * ada jalan (tidak terjadi pada peta yang dibangkitkan LabirinLevel).
+     */
+    fun jarakKeKeluar(): Int {
+        val n = peta.ukuran
+        val awalIdx = baris * n + kolom
+        if (awalIdx == peta.tujuan) return 0
+        val jarak = IntArray(n * n) { -1 }
+        val antre = ArrayDeque<Int>()
+        jarak[awalIdx] = 0
+        antre.add(awalIdx)
+        while (antre.isNotEmpty()) {
+            val idx = antre.removeFirst()
+            val b = idx / n
+            val k = idx % n
+            val tetangga = mutableListOf<Int>()
+            if (!(b == 0 || peta.dindingBawah[idx - n])) tetangga.add(idx - n) // utara
+            if (!(b == n - 1 || peta.dindingBawah[idx])) tetangga.add(idx + n) // selatan
+            if (!(k == 0 || peta.dindingKanan[idx - 1])) tetangga.add(idx - 1) // barat
+            if (!(k == n - 1 || peta.dindingKanan[idx])) tetangga.add(idx + 1) // timur
+            for (t in tetangga) {
+                if (jarak[t] < 0) {
+                    jarak[t] = jarak[idx] + 1
+                    if (t == peta.tujuan) return jarak[t]
+                    antre.add(t)
+                }
+            }
+        }
+        return jarak[peta.tujuan]
+    }
+
     /** Deskripsi sekeliling untuk pengumuman TalkBack. */
     fun deskripsiSekitar(): String {
         val bagian = mutableListOf<String>()

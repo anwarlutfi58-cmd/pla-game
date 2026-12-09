@@ -25,6 +25,7 @@ class KuisActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        KuisDataLoader.muat(this)
         setContentView(R.layout.kuis_activity)
         progress = KuisProgress.create(this)
         level = intent.getIntExtra(LevelProgress.EXTRA_LEVEL, -1)

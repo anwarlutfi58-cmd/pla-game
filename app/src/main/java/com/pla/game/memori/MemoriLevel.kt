@@ -1,5 +1,6 @@
 package com.pla.game.memori
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -18,7 +19,7 @@ object MemoriLevel {
 
     /** Susunan kartu (nama, sudah digandakan dan diacak) untuk satu level. */
     fun susunanUntuk(level: Int): List<String> {
-        val rng = Random(level * 104_729L + 31L)
+        val rng = Random(InstallSeed.mix(7L, level))
         val dipilih = MemoriData.pasangan.shuffled(rng).take(jumlahPasangan(level))
         return (dipilih + dipilih).shuffled(rng)
     }

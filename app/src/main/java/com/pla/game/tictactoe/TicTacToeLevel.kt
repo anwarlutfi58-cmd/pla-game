@@ -1,5 +1,6 @@
 package com.pla.game.tictactoe
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -22,7 +23,7 @@ object TicTacToeLevel {
 
     /** Papan awal untuk satu level: 'X' dan 'O' bergantian, belum ada pemenang, giliran pemain (X). */
     fun papanAwal(level: Int): CharArray {
-        val rng = Random(level * 31_557L + 101L)
+        val rng = Random(InstallSeed.mix(5L, level))
         val target = jumlahIsiAwal(level)
         while (true) {
             val papan = CharArray(9) { ' ' }
@@ -55,7 +56,7 @@ object TicTacToeLevel {
      * itu, jadi termasuk konten level.
      */
     fun polaKomputer(level: Int): String {
-        val rng = Random(level * 97_409L + 7L)
+        val rng = Random(InstallSeed.mix(5L, level))
         return (0 until 8).joinToString(",") { rng.nextInt(1000).toString() }
     }
 

@@ -149,7 +149,7 @@ class PuzzleGeserActivity : AppCompatActivity() {
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
         segarkan()
-        setStatus("Level $level. Puzzle sudah diacak. Susun angka urut 1 sampai 8 dengan mengusap papan. Usap ke satu arah menggeser ubin di sisi berlawanan tempat kosong ke arah itu.")
+        setStatus("Level $level. Puzzle sudah diacak. Susun angka urut 1 sampai 8 dengan mengusap papan. Usap ke satu arah menggeser ubin di sisi berlawanan tempat kosong ke arah itu. Kamu menang bila semua angka sudah urut 1 sampai 8 dan tempat kosong di pojok kanan bawah.")
     }
 
     private fun bukaLevel(nomor: Int) {

@@ -1,5 +1,6 @@
 package com.pla.game.labirin
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -43,7 +44,7 @@ object LabirinLevel {
         val n = ukuran(level)
         val kanan = BooleanArray(n * n) { true }
         val bawah = BooleanArray(n * n) { true }
-        val acak = Random(level * 61_607L + 11L)
+        val acak = Random(InstallSeed.mix(17L, level))
         val (awal, tujuan) = pasanganAwalTujuan(level)
         val dikunjungi = BooleanArray(n * n)
         val tumpukan = mutableListOf(awal)

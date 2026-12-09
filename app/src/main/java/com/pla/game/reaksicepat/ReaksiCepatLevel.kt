@@ -1,5 +1,6 @@
 package com.pla.game.reaksicepat
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /** Konfigurasi satu level Reaksi Cepat. */
@@ -13,7 +14,7 @@ data class ReaksiCepatKonfig(val jumlahRonde: Int, val targetMs: Long, val jedaM
  */
 object ReaksiCepatLevel {
     fun konfigurasi(level: Int): ReaksiCepatKonfig {
-        val rng = Random(level * 28_247L + 23L)
+        val rng = Random(InstallSeed.mix(12L, level))
         val ronde = 3 + (level - 1) / 200
         val target = maxOf(200L, 520L - (level - 1) / 3)
         val jeda = (0 until ronde).map { rng.nextLong(1500L, 5501L) }

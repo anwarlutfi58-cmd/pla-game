@@ -1,0 +1,120 @@
+Kesemek|buah oranye yang manis setelah matang dan terasa lembut
+Juwet|buah ungu kehitaman kecil yang rasanya sepat manis
+Kersen|buah merah kecil manis dari pohon peneduh di jalan
+Rukem|buah kecil asam yang sering dibuat rujak dan manisan
+Kemang|buah sekerabat mangga beraroma tajam dari Sumatra
+Binjai|buah sekerabat mangga berdaging putih dengan rasa asam segar
+Cempedak|buah sekerabat nangka beraroma kuat dan berdaging kuning
+Marang|buah sekerabat nangka dari Kalimantan berdaging putih manis
+Sukun|buah besar yang digoreng atau dikukus sebagai pengganti nasi
+Kluwih|buah sekerabat sukun yang bijinya enak untuk disayur
+Pala|buah rempah dari Maluku yang bijinya untuk bumbu masakan
+Kakao|buah berkulit kuning yang bijinya diolah menjadi cokelat
+Jeruk Nipis|jeruk kecil hijau sangat asam untuk sambal dan minuman
+Jeruk Bali|jeruk raksasa berkulit tebal dengan daging merah muda
+Lemon|buah kuning asam dari luar negeri untuk minuman segar
+Aprikot|buah oranye kecil sekerabat persik dari daerah beriklim dingin
+Ceri|buah merah kecil bertangkai panjang yang rasanya manis
+Bluberi|buah beri biru keunguan kecil yang kaya antioksidan
+Rasberi|buah beri merah berongga yang rasanya asam manis
+Beri Hitam|buah beri hitam bergerombol yang rasanya manis asam
+Murbei|pohon yang daunnya makanan ulat sutra dan buahnya manis
+Bidara|buah kecil dari pohon bidara yang manis saat matang
+Lobi-Lobi|buah merah asam kecil untuk rujak dan manisan
+Mahkota Dewa|buah merah besar dari Papua yang berkhasiat obat
+Mengkudu|buah berbintil berbau menyengat yang berkhasiat obat
+Buah Merah|buah merah panjang dari Papua yang kaya gizi
+Kolang-kaling|buah aren muda bening kenyal untuk campuran es
+Siwalan|buah lontar berdaging bening manis dari pantai utara Jawa
+Pinang|buah palem yang sejak dulu dikunyah bersama sirih
+Kepel|buah cokelat wangi kesukaan para putri keraton Jawa
+Maja|buah bulat keras yang pahit asal nama Majapahit
+Kawista|buah berkulit keras dari Rembang yang dibuat sirup
+Mundu|buah kuning asam sekerabat manggis dari Jawa
+Rambai|buah putih asam bergerombol yang sekerabat dengan duku
+Ciplukan|buah kecil manis asam yang terbungkus kulit tipis berjaring
+Bisbul|buah berdaging seperti mentega dengan kulit berbulu halus
+Namnam|buah berbentuk ginjal yang asam dari pohon berduri
+Bacang|buah sekerabat mangga yang beraroma sangat tajam
+Kweni|buah sekerabat mangga yang harum dan rasanya manis
+Blewah|buah sekerabat melon berkulit bergaris untuk campuran es
+Kundur|buah lonjong besar berlapis bedak putih untuk sayur
+Labu Siam|sayur hijau berbentuk seperti buah pir untuk sayur lodeh
+Buah Bit|umbi merah keunguan yang sering dibuat jus sehat
+Vanili|buah polong panjang penghasil aroma vanila untuk kue
+Asam Kandis|buah asam yang dikeringkan untuk bumbu masakan Sumatra
+Nektarin|buah mirip persik berkulit halus tanpa bulu
+Goji|buah beri merah kecil dari Cina untuk obat herbal
+Kranberi|buah beri merah asam yang berasal dari Amerika Utara
+Sawi|sayur daun hijau untuk campuran bakso dan mi ayam
+Pakcoy|sayur daun hijau bertangkai tebal berwarna putih kehijauan
+Kailan|sayur hijau bertangkai tebal yang sekerabat dengan brokoli
+Selada|daun hijau renyah untuk salad dan lalapan segar
+Kubis|sayur daun membulat berlapis-lapis seperti bola
+Lobak|sayur akar putih panjang yang renyah dan sedikit pedas
+Bengkuang|umbi putih renyah manis untuk rujak dan isi lumpia
+Talas|umbi besar yang daun dan batangnya juga bisa disayur
+Suweg|umbi besar sekerabat bunga bangkai yang bisa dimakan
+Porang|umbi yang banyak diekspor untuk bahan makanan Jepang
+Bawang Bombay|bawang besar berlapis dari luar negeri untuk aneka tumisan
+Paprika|cabai besar manis berwarna merah kuning dan hijau
+Kacang Tanah|kacang berpolong di dalam tanah untuk sambal dan camilan
+Kacang Hijau|kacang kecil hijau untuk bubur dan bahan tauge
+Kacang Kapri|kacang polong manis yang dimakan bersama polong mudanya
+Kacang Koro|kacang pipih besar yang enak untuk sayur lodeh
+Kacang Tunggak|kacang sekerabat kacang panjang untuk sayur dan pecel
+Edamame|kedelai muda hijau yang direbus menjadi camilan sehat
+Okra|sayur hijau berlendir yang berbentuk bintang saat dipotong
+Asparagus|sayur tunas hijau panjang yang mahal dan bergizi
+Zukini|sayur hijau mirip timun yang berasal dari luar negeri
+Kabocha|labu Jepang berkulit hijau dengan daging oranye manis
+Daun Katuk|daun hijau yang dipercaya membantu melancarkan ASI
+Daun Kelor|daun kecil kaya gizi yang disebut pohon ajaib
+Daun Salam|daun penyedap aroma untuk nasi dan aneka masakan
+Daun Pandan|daun panjang wangi untuk pewangi kue dan nasi
+Daun Mint|daun kecil beraroma segar dingin untuk campuran minuman
+Daun Jeruk|daun jeruk purut yang wanginya khas untuk masakan
+Melinjo|pohon yang daun dan buahnya untuk sayur dan emping
+Lamtoro|pohon yang biji mudanya dimakan untuk lalap dan botok
+Leunca|buah kecil hitam dari keluarga terung untuk lalap Sunda
+Takokak|buah kecil hijau bergerombol untuk sayur dan lalapan
+Genjer|sayur daun rawa berwarna hijau untuk tumisan sederhana
+Pakis|daun paku muda melingkar untuk sayur khas Sumatra
+Pegagan|daun bulat bergerigi yang tumbuh merayap dan berkhasiat
+Kumis Kucing|tanaman obat berbenang sari panjang mirip kumis kucing
+Kecipir|sayur bersayap empat yang semua bagiannya bisa dimakan
+Serai|batang rumput wangi untuk bumbu soto dan minuman hangat
+Kayu Manis|kulit batang wangi manis untuk bumbu kue dan minuman
+Cengkeh|kuncup bunga kering wangi dari Maluku untuk rempah
+Lada|biji kecil pedas yang dijuluki raja rempah dunia
+Ketumbar|biji kecil wangi untuk bumbu ungkep ayam dan daging
+Jintan|biji rempah kecil untuk bumbu kari dan gulai
+Kapulaga|buah rempah wangi untuk bumbu sop dan jamu
+Adas|biji rempah berasa manis untuk obat dan masakan
+Bunga Lawang|rempah berbentuk bintang untuk masakan khas Cina
+Kluwak|biji hitam yang dipakai untuk bumbu rawon
+Kemiri|biji putih berminyak untuk mengentalkan bumbu masakan
+Andaliman|rempah pedas kebas khas Batak untuk bumbu sambal
+Kecombrang|bunga merah muda wangi untuk sambal dan urap
+Jamur Tiram|jamur putih berbentuk kipas yang banyak dibudidayakan
+Jamur Kuping|jamur cokelat kenyal yang berbentuk seperti telinga
+Jamur Merang|jamur bulat yang tumbuh dari jerami untuk sup
+Jamur Enoki|jamur putih kecil panjang seperti jarum dari Jepang
+Jamur Kancing|jamur putih bulat kecil untuk pizza dan sup
+Kucai|daun bawang kecil pipih untuk campuran martabak telur
+Peterseli|daun keriting hijau untuk penyedap dan hiasan masakan
+Rosela|bunga merah asam yang diseduh menjadi teh herbal
+Bunga Turi|bunga putih atau merah untuk pecel dan urap
+Bunga Telang|bunga biru pewarna alami untuk nasi dan minuman
+Bunga Pepaya|bunga pepaya pahit yang ditumis khas Manado
+Wijen|biji kecil putih untuk taburan kue dan bahan minyak
+Selasih|biji hitam kecil yang mengembang untuk campuran es
+Kuaci|biji bunga matahari asin yang gurih untuk camilan
+Kacang Mete|kacang berbentuk ginjal yang gurih dan harganya mahal
+Almond|kacang pipih dari luar negeri untuk kue dan susu
+Pistachio|kacang hijau bercangkang terbuka yang rasanya gurih
+Kastanye|kacang besar cokelat yang dipanggang saat musim dingin
+Daun Sirih|daun merambat untuk obat dan tradisi menyirih
+Basil|daun wangi khas Italia untuk pasta dan pizza
+Gowok|buah ungu kecil asam yang tumbuh di pohon hutan Jawa
+Lokio|bawang kecil berumbi putih untuk acar dan tumisan

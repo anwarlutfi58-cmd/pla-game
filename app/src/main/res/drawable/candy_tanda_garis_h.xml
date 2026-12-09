@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Penanda permen bergaris mendatar: dua garis putih mendatar di atas gambar permen -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.8" android:pathData="M6,25 h52 v6 h-52 z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.8" android:pathData="M6,37 h52 v6 h-52 z" />
+</vector>

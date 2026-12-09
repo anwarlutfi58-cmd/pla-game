@@ -1,0 +1,120 @@
+Orangutan|primata berbulu cokelat kemerahan dari hutan Kalimantan dan Sumatra
+Bekantan|monyet berhidung panjang besar yang hidup di Kalimantan
+Anoa|kerbau kerdil liar yang hidup di hutan Sulawesi
+Babirusa|babi hutan Sulawesi yang taringnya melengkung ke atas
+Maleo|burung Sulawesi yang telurnya menetas di tanah panas
+Jalak Bali|burung putih berjambul dari Bali yang sangat dilindungi
+Kasuari|burung besar Papua berkaki kuat yang tidak bisa terbang
+Kakatua|burung berparuh bengkok berjambul yang pandai meniru suara
+Rangkong|burung berparuh besar dengan cula di atas paruhnya
+Merak|burung yang jantannya membuka ekor indah seperti kipas
+Kiwi|burung Selandia Baru yang tidak bisa terbang dan aktif malam
+Unta|hewan gurun berpunuk yang tahan lama tidak minum
+Citah|kucing besar berbintik hitam tercepat saat berlari di darat
+Jaguar|kucing besar Amerika berbintik yang pandai berenang
+Puma|kucing besar Amerika berbulu cokelat polos tanpa belang
+Serigala|anjing liar yang hidup berkelompok dan suka melolong
+Rubah|hewan bermoncong runcing berekor lebat yang terkenal cerdik
+Rakun|hewan bermuka seperti topeng yang suka mencuci makanannya
+Sigung|hewan hitam bergaris putih yang menyemprotkan cairan berbau menyengat
+Platipus|mamalia Australia berparuh seperti bebek yang bertelur
+Ekidna|mamalia berduri pemakan semut yang bertelur
+Wombat|hewan Australia penggali tanah yang bertubuh gemuk pendek
+Kuskus|hewan berkantung dari Papua yang hidup di pepohonan
+Oposum|hewan berkantung Amerika yang pura-pura mati saat terancam
+Armadillo|hewan Amerika bercangkang keras yang bisa menggulung tubuhnya
+Kungkang|hewan Amerika yang bergerak sangat lambat di atas pohon
+Hiena|hewan Afrika yang suaranya mirip orang tertawa
+Surikata|hewan kecil Afrika yang berdiri tegak menjaga kelompoknya
+Bison|sapi liar besar Amerika yang berpunuk di punggung
+Yak|sapi berbulu panjang dari pegunungan Himalaya
+Domba|hewan ternak berbulu tebal keriting penghasil wol
+Babi|hewan ternak bermoncong datar yang suka berkubang lumpur
+Celeng|babi liar hutan bertaring yang aktif di malam hari
+Entok|unggas berwajah berbenjol merah yang berjalan lambat
+Burung Unta|burung terbesar di dunia yang berlari cepat tapi tak terbang
+Pelikan|burung air berparuh panjang berkantong untuk menyimpan ikan
+Bangau|burung berkaki dan berleher panjang yang hidup di sawah
+Kuntul|burung putih berkaki panjang pemakan ikan di sawah
+Camar|burung laut bersayap panjang yang terbang di sekitar pantai
+Albatros|burung laut bersayap sangat lebar penjelajah samudra luas
+Murai|burung penyanyi berekor panjang yang kicauannya merdu
+Kutilang|burung kecil berjambul yang ramai berkicau di pagi hari
+Perkutut|burung anggungan bersuara merdu yang dipercaya membawa berkah
+Puyuh|burung kecil penelur yang hanya terbang jarak pendek
+Walet|burung yang sarang air liurnya berharga untuk dimakan
+Nasar|burung besar pemakan bangkai yang lehernya botak
+Kolibri|burung terkecil yang bisa terbang mundur dan diam di udara
+Tukan|burung Amerika berparuh sangat besar dan berwarna cerah
+Burung Gereja|burung kecil cokelat yang banyak hidup di sekitar rumah
+Burung Pipit|burung kecil pemakan biji yang berkelompok di sawah
+Parkit|burung paruh bengkok kecil warna-warni yang lincah
+Nuri|burung paruh bengkok berwarna cerah dari Indonesia timur
+Gagak|burung hitam cerdas yang suaranya keras dan parau
+Alap-Alap|burung pemangsa kecil yang terbang dan menyambar sangat cepat
+Kancil|hewan kecil cerdik sebesar kucing yang terkenal dalam dongeng
+Tarsius|primata kecil bermata sangat besar dari Sulawesi
+Kukang|primata kecil malam hari yang bergerak sangat lambat
+Lutung|monyet berbulu hitam yang anaknya berbulu oranye terang
+Owa|kera kecil tanpa ekor yang berayun lincah di pohon
+Siamang|kera hitam besar yang bernyanyi bersahutan di hutan Sumatra
+Gorila|kera terbesar di dunia yang hidup berkelompok di Afrika
+Simpanse|kera cerdas yang bisa memakai alat sederhana untuk makan
+Babun|monyet besar Afrika bermoncong panjang seperti anjing
+Lemur|primata Madagaskar bermata besar dengan ekor belang panjang
+Luwak|hewan malam yang biji kopi kotorannya menjadi kopi mahal
+Dugong|mamalia laut pemakan rumput laut yang disebut duyung
+Pesut|lumba-lumba air tawar langka dari Sungai Mahakam
+Orca|paus pembunuh hitam putih yang berburu berkelompok
+Walrus|mamalia laut kutub bergading panjang dan berkumis tebal
+Ikan Mas|ikan air tawar keemasan yang sering dipelihara dan dimakan
+Ikan Nila|ikan air tawar yang cepat besar dan banyak dibudidayakan
+Ikan Patin|ikan sungai berkumis yang berdaging lembut dan gurih
+Ikan Bawal|ikan berbadan pipih lebar yang berdaging tebal untuk dibakar
+Ikan Bandeng|ikan tambak berduri banyak yang terkenal sebagai oleh-oleh
+Ikan Kembung|ikan laut kecil memanjang yang murah dan kaya gizi
+Ikan Teri|ikan laut sangat kecil yang sering diasinkan dan digoreng
+Ikan Sarden|ikan laut kecil berminyak yang sering dikemas dalam kaleng
+Ikan Makarel|ikan laut berminyak yang kaya akan omega tiga
+Ikan Kakap|ikan laut berdaging putih tebal yang enak dibakar
+Ikan Kerapu|ikan karang berbintik yang harganya mahal di restoran
+Ikan Tuna|ikan laut besar perenang cepat yang berdaging merah
+Ikan Cakalang|ikan laut sekerabat tuna dari perairan Indonesia timur
+Ikan Salmon|ikan berdaging oranye yang bermigrasi jauh ke sungai
+Ikan Arwana|ikan hias besar bersisik mengkilap yang dipercaya membawa keberuntungan
+Ikan Cupang|ikan hias kecil yang jantannya suka berkelahi sesamanya
+Ikan Gupi|ikan hias kecil warna-warni yang cepat berkembang biak
+Ikan Pari|ikan berbadan pipih lebar dengan ekor panjang seperti cambuk
+Ikan Pedang|ikan laut bermoncong panjang pipih menyerupai pedang
+Ikan Layaran|ikan laut dengan sirip punggung lebar seperti layar perahu
+Ikan Buntal|ikan yang menggembungkan badannya saat merasa terancam
+Ikan Badut|ikan oranye bergaris putih yang tinggal di antara anemon
+Ikan Terbang|ikan yang meluncur di atas air dengan siripnya yang lebar
+Ikan Sumpit|ikan yang menyemprotkan air untuk menjatuhkan serangga mangsanya
+Ikan Sapu-Sapu|ikan pembersih yang menempel di kaca akuarium dengan mulutnya
+Ikan Sidat|ikan panjang mirip belut yang bermigrasi jauh ke laut
+Ikan Gabus|ikan rawa berkepala mirip ular yang kuat bertahan hidup
+Lobster|udang laut besar bercapit kuat yang berdaging tebal
+Rajungan|kepiting perenang bercapit pipih yang dagingnya manis
+Kelomang|kepiting pertapa yang tinggal di dalam cangkang siput kosong
+Teripang|hewan laut lunak berbentuk seperti mentimun di dasar laut
+Bulu Babi|hewan laut bulat yang tubuhnya dipenuhi duri panjang hitam
+Ubur-Ubur|hewan laut lunak berbentuk payung yang tentakelnya menyengat
+Anemon Laut|hewan laut bertentakel warna-warni tempat tinggal ikan badut
+Sanca|ular besar tidak berbisa yang melilit kuat mangsanya
+Kobra|ular berbisa yang menegakkan tubuh dan mengembangkan lehernya
+Anakonda|ular raksasa Amerika yang hidup di sungai dan rawa Amazon
+Kadal|reptil kecil berkaki empat yang suka berjemur di pagi hari
+Cicak|reptil kecil yang merayap di dinding dan bisa memutuskan ekornya
+Salamander|amfibi berekor panjang yang kulitnya selalu lembap
+Kodok|katak berkulit kasar berbintil yang lebih banyak hidup di darat
+Labi-Labi|kura air tawar bercangkang lunak yang hidup di sungai
+Aligator|reptil Amerika bermoncong lebar yang mirip buaya
+Kecoa|serangga cokelat berkaki cepat yang suka tempat lembap gelap
+Kutu|serangga sangat kecil pengisap darah di rambut atau bulu
+Kaki Seribu|hewan berbadan panjang dengan kaki yang jumlahnya sangat banyak
+Kelabang|hewan berbadan panjang berkaki banyak yang gigitannya berbisa
+Kalajengking|hewan berkaki delapan dengan ekor bersengat berbisa
+Ulat|larva serangga berbadan lunak yang suka memakan daun
+Kepompong|ulat yang membungkus diri sebelum berubah menjadi kupu-kupu
+Tikus|hewan pengerat berekor panjang yang suka tinggal di gudang

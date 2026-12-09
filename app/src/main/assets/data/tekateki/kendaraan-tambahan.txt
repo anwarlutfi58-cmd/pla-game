@@ -1,0 +1,120 @@
+Sepeda Balap|sepeda ringan yang dipakai untuk balapan di jalan raya
+Sepeda BMX|sepeda kecil kuat untuk atraksi dan lompatan
+Sepeda Tandem|sepeda panjang yang dikayuh oleh dua orang
+Sepeda Roda Satu|sepeda sirkus yang hanya memiliki satu roda
+Motor Matik|sepeda motor otomatis yang tanpa oper gigi
+ATV|kendaraan segala medan yang beroda empat
+Mobil Sedan|mobil penumpang berbagasi terpisah yang bentuknya elegan
+Mobil Hatchback|mobil kecil yang pintu belakangnya menyatu dengan bagasi
+Mobil Keluarga|mobil berkapasitas besar untuk membawa seluruh keluarga
+Mobil SUV|mobil tinggi dan tangguh untuk berbagai medan jalan
+Kabriolet|mobil yang atapnya terbuka dan bisa dilipat
+Mobil Limusin|mobil mewah sangat panjang untuk tamu istimewa
+Mobil Balap|mobil khusus untuk balapan di sirkuit
+Mobil Formula|mobil balap beroda terbuka dengan satu kursi
+Mobil Antik|mobil tua klasik yang dikoleksi para penggemar
+Mobil Hybrid|mobil yang bermesin bensin dan motor listrik
+Mobil Otonom|mobil canggih yang bisa berjalan tanpa pengemudi
+Mobil Golf|mobil kecil untuk berkeliling di lapangan golf
+Mobil Jenazah|mobil khusus yang dipakai mengangkut jenazah
+Truk Sampah|kendaraan besar pengangkut sampah rumah tangga
+Truk Molen|truk pengaduk beton yang drumnya terus berputar
+Truk Kren|truk berlengan panjang untuk mengangkat beban berat
+Truk Kontainer|truk besar pengangkut peti kemas antar kota
+Truk Gandeng|truk yang menarik gerbong tambahan di belakangnya
+Truk Tronton|truk besar beroda banyak untuk angkutan berat
+Truk Jungkit|truk yang baknya bisa terangkat untuk menuang muatan
+Bus Pariwisata|bus sewaan untuk membawa rombongan wisata
+Bus Kota|bus angkutan umum yang melayani rute dalam kota
+Bus Malam|bus antarkota yang berjalan pada malam hari
+Mikrobus|bus kecil untuk angkutan penumpang antarkota
+Minibus|kendaraan penumpang ukuran sedang seperti mobil elf
+Oplet|angkutan kota tua yang khas Jakarta zaman dulu
+Bemo|angkutan roda tiga tua yang khas di kota lama
+MRT|kereta cepat yang berjalan di bawah tanah dan layang
+Kereta Uap|kereta tua bermesin uap yang berpeluit nyaring
+Kereta Diesel|kereta yang mesinnya berbahan bakar diesel
+Lokomotif|mesin penarik yang menarik rangkaian gerbong kereta
+Gerbong|rangkaian kereta untuk mengangkut penumpang atau barang
+Pesawat Jet|pesawat bermesin jet yang terbang sangat cepat
+Pesawat Tempur|pesawat militer bersenjata untuk berperang di udara
+Pesawat Pembom|pesawat militer yang bertugas menjatuhkan bom
+Pesawat Ulang-Alik|pesawat luar angkasa yang bisa dipakai berulang kali
+Satelit|benda buatan manusia yang mengorbit bumi untuk komunikasi
+Kapal Perang|kapal militer bersenjata untuk menjaga wilayah laut
+Kapal Induk|kapal perang raksasa landasan pesawat tempur
+Kapal Patroli|kapal penjaga keamanan di wilayah perairan
+Kapal Tunda|kapal kecil yang menarik kapal besar di pelabuhan
+Kapal Keruk|kapal yang mengeruk lumpur di pelabuhan dan sungai
+Kapal Nelayan|kapal kecil yang dipakai menangkap ikan di laut
+Kapal Cepat|kapal penumpang cepat untuk menyeberang antarpulau
+Kapal Roro|kapal feri pengangkut kendaraan beserta penumpangnya
+Tongkang|kapal datar tanpa mesin yang ditarik kapal tunda
+Jukung|perahu kecil nelayan dengan cadik di sisinya
+Perahu Cadik|perahu dengan penyeimbang bambu di kedua sisinya
+Perahu Naga|perahu panjang berhias kepala naga untuk lomba dayung
+Perahu Motor|perahu bermesin tempel untuk menyeberangi sungai
+Perahu Dayung|perahu yang digerakkan dengan tenaga dayung
+Yacht|perahu layar mewah yang dimiliki secara pribadi
+Katamaran|perahu berlambung ganda yang berlayar dengan stabil
+Kayak|perahu kecil tertutup yang didayung dari dua sisi
+Banana Boat|perahu karet berbentuk pisang yang ditarik perahu motor
+Speedboat|perahu motor kecil yang melaju sangat cepat
+Hovercraft|kendaraan yang melayang di atas bantalan udara
+Tank|kendaraan lapis baja militer yang beroda rantai
+Panser|kendaraan lapis baja untuk mengangkut prajurit
+Buggy|mobil pasir terbuka untuk gurun dan pantai
+Go-Kart|mobil balap kecil rendah untuk sirkuit mini
+Kereta Dorong Bayi|kereta kecil untuk membawa bayi berjalan-jalan
+Tandu|usungan untuk membawa orang sakit atau cedera
+Papan Luncur|papan beroda yang dinaiki untuk meluncur dan beratraksi
+Sepatu Roda|sepatu beroda untuk meluncur di lantai yang rata
+Otopet|kendaraan mainan beroda dengan setang untuk anak
+Gerobak|kendaraan dorong beroda untuk mengangkut barang
+Lori|kereta kecil pengangkut hasil tambang atau perkebunan
+Paralayang|parasut lebar untuk terbang melayang dari ketinggian
+Gantole|sayap segitiga untuk terbang layang tanpa mesin
+Kren|alat berat pengangkat beban di proyek bangunan
+Mesin Gilas|kendaraan berat untuk menggilas dan meratakan aspal
+Mesin Perata|alat berat untuk meratakan permukaan tanah jalan
+Loader|alat berat berember besar untuk mengangkut material
+Sepeda Air|perahu kayuh berbentuk sepeda untuk wisata danau
+Perahu Bebek|perahu kayuh wisata yang berbentuk bebek besar
+Mobil Terbang|kendaraan masa depan yang bisa terbang dan berjalan
+Motor Listrik|sepeda motor bertenaga listrik dari baterai
+Bus Listrik|bus bertenaga listrik yang ramah lingkungan
+Skuter Listrik|skuter bertenaga baterai untuk perjalanan jarak dekat
+Hoverboard|papan beroda dua listrik yang menyeimbangkan diri sendiri
+Bendi|kereta kuda kecil yang khas dari Minangkabau
+Cidomo|kereta kuda yang khas dari Lombok untuk angkutan warga
+Cikar|gerobak yang ditarik sapi untuk mengangkut hasil panen
+Pedati|gerobak besar yang ditarik sapi atau kerbau
+Perahu Sandeq|perahu layar cepat yang khas dari Mandar Sulawesi
+Klotok|perahu motor kayu yang khas di sungai Kalimantan
+Jung|kapal layar besar kuno penjelajah samudra
+Taksi Air|perahu angkutan penumpang yang melayani rute sungai
+Kereta Mini|kereta kecil wisata untuk anak-anak di taman
+Kereta Luncur|kereta cepat yang meluncur di rel berliku taman hiburan
+Mobil Bentur|mobil listrik permainan yang saling bertabrakan di arena
+Odong-Odong|kendaraan hiburan anak yang berjalan berkeliling kampung
+Busway|bus cepat yang berjalan di jalur khusus tersendiri
+Pete-Pete|angkutan kota yang khas dari Makassar
+Pesawat Pertanian|pesawat kecil penyemprot hama di lahan pertanian luas
+Pesawat Pemadam|pesawat pengangkut air untuk memadamkan kebakaran hutan
+Motor Patroli|motor besar untuk pengawalan dan patroli polisi
+Bianglala|roda raksasa yang berputar di taman hiburan
+Kereta Salju|kereta luncur yang ditarik anjing di atas salju
+Perahu Tambang|perahu penyeberangan sungai yang ditarik dengan tali
+Troli|kereta dorong beroda untuk membawa belanjaan di swalayan
+Wahana Antariksa|kendaraan yang dipakai untuk menjelajah luar angkasa
+Rover Penjelajah|kendaraan robot penjelajah permukaan planet lain
+Van|kendaraan boks serbaguna untuk penumpang dan barang
+Mobil Kemah|van yang dilengkapi tempat tidur untuk berkemah
+Karavan|rumah tarik yang ditarik kendaraan untuk berkemah
+Sespan|kereta samping yang dipasang pada sepeda motor
+Lift Barang|lift khusus untuk mengangkut barang yang berat
+Kursi Gantung|kursi berjalan di kabel untuk wisata pegunungan
+Kereta Lereng|kereta kabel yang menaiki lereng bukit curam
+Kapal Dagang|kapal yang mengangkut barang dagangan antarpulau
+Perahu Jet|perahu cepat yang bertenaga semburan air
+Perahu Kipas|perahu rawa yang didorong baling-baling besar

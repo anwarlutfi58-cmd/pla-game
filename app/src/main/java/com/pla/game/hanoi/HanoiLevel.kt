@@ -1,5 +1,6 @@
 package com.pla.game.hanoi
 
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
@@ -88,7 +89,7 @@ object HanoiLevel {
         // konfigurasi yang sama.
         var total = 30
         repeat(n) { total *= 3 }
-        val titikAwal = Random(n * 999_331L + 7L).nextInt(total)
+        val titikAwal = Random(InstallSeed.mix(18L, n)).nextInt(total)
         var terhitung = -1
         var combo = titikAwal
         var posisi = IntArray(n)

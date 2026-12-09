@@ -1,0 +1,120 @@
+Wajah|bagian depan kepala tempat mata hidung dan mulut
+Lengan|bagian tangan dari bahu sampai ke pergelangan
+Jari Telunjuk|jari kedua yang dipakai untuk menunjuk sesuatu
+Jari Tengah|jari paling panjang yang berada di tengah tangan
+Jari Manis|jari tempat memakai cincin di tangan
+Jari Kelingking|jari paling kecil yang ada di tangan
+Ibu Jari|jari terbesar yang dipakai menggenggam dan menekan
+Jari Kaki|jari-jari kecil yang ada di ujung kaki
+Pergelangan Kaki|sendi yang menghubungkan betis dengan kaki
+Betis|bagian belakang kaki bawah yang berotot
+Paha|bagian kaki atas yang besar dan kuat
+Mata Kaki|tonjolan tulang di sisi pergelangan kaki
+Pinggang|bagian tubuh antara perut dan pinggul
+Pinggul|bagian tubuh tempat tulang paha bersendi
+Bokong|bagian belakang tubuh yang empuk untuk duduk
+Pusar|bekas tali pusat yang ada di tengah perut
+Dada|bagian depan tubuh tempat jantung dan paru-paru
+Kelopak Mata|lipatan kulit penutup mata saat kita berkedip
+Bola Mata|bola di dalam mata yang dipakai untuk melihat
+Pupil|lubang hitam di tengah mata tempat cahaya masuk
+Kornea|lapisan bening pelindung di bagian depan mata
+Retina|lapisan belakang mata yang menangkap cahaya
+Lensa Mata|bagian bening mata yang memfokuskan cahaya masuk
+Lubang Hidung|dua lubang tempat udara masuk saat bernapas
+Daun Telinga|bagian luar telinga yang menangkap bunyi suara
+Gendang Telinga|selaput dalam telinga yang bergetar oleh suara
+Bibir|bagian merah lembut yang ada di tepi mulut
+Gigi Taring|gigi runcing yang dipakai merobek makanan
+Gigi Seri|gigi depan yang dipakai memotong makanan
+Gigi Bungsu|gigi geraham terakhir yang tumbuh saat dewasa
+Langit-Langit|bagian atas rongga mulut di atas lidah
+Tenggorokan|saluran di leher tempat udara dan makanan lewat
+Jakun|tonjolan di leher pria yang bergerak saat menelan
+Usus Besar|usus lebar tempat sisa makanan dipadatkan
+Usus Halus|usus panjang tempat sari makanan diserap tubuh
+Usus Buntu|usus kecil tertutup yang bisa mengalami radang
+Lambung|kantong pencerna makanan yang ada di dalam perut
+Pankreas|kelenjar penghasil insulin dan enzim untuk pencernaan
+Limpa|organ penyaring darah di perut sebelah kiri atas
+Kantong Empedu|kantong kecil tempat menyimpan cairan empedu
+Pembuluh Darah|saluran tempat darah mengalir ke seluruh tubuh
+Pembuluh Nadi|pembuluh yang membawa darah keluar dari jantung
+Pembuluh Balik|pembuluh yang membawa darah kembali ke jantung
+Sel Darah Merah|sel darah yang membawa oksigen ke seluruh tubuh
+Sel Darah Putih|sel darah yang melawan kuman penyebab penyakit
+Tulang Paha|tulang terpanjang dan terkuat di dalam tubuh
+Tulang Kering|tulang besar yang ada di bagian depan betis
+Tempurung Lutut|tulang bulat kecil yang melindungi sendi lutut
+Tulang Belikat|tulang pipih berbentuk segitiga di punggung atas
+Tulang Selangka|tulang panjang melintang yang ada di bawah leher
+Tengkorak|rangka tulang kepala yang melindungi otak
+Tulang Rahang|tulang tempat gigi bagian bawah menempel
+Tulang Ekor|tulang kecil di ujung bawah tulang belakang
+Sumsum Tulang|jaringan lunak dalam tulang pembuat sel darah
+Sendi|tempat pertemuan dua tulang agar bisa bergerak
+Urat|serat kuat yang menghubungkan otot dengan tulang
+Saraf|serat halus pembawa pesan dari otak ke tubuh
+Jenggot|rambut yang tumbuh di dagu seorang pria
+Kumis|rambut yang tumbuh di atas bibir pria
+Bulu|rambut halus yang menutupi permukaan kulit tubuh
+Flu|penyakit pilek dan demam yang disebabkan virus influenza
+Diare|buang air besar cair yang terjadi berkali-kali
+Sembelit|keadaan sulit buang air besar karena tinja keras
+Mual|rasa tidak enak di perut seperti ingin muntah
+Muntah|keluarnya isi perut melalui mulut
+Pusing|kepala terasa berputar dan badan tidak seimbang
+Sakit Kepala|rasa nyeri yang terasa di bagian kepala
+Sakit Gigi|rasa nyeri berdenyut pada gigi yang berlubang
+Sariawan|luka kecil yang perih di dalam mulut
+Bisul|benjolan bernanah yang terasa nyeri di kulit
+Kudis|penyakit kulit gatal yang disebabkan tungau kecil
+Kurap|penyakit kulit melingkar yang gatal karena jamur
+Panu|bercak putih di kulit yang disebabkan jamur
+Eksim|kulit yang meradang gatal dan kemerahan
+Komedo|bintik hitam atau putih penyumbat pori di wajah
+Ketombe|serpihan putih kulit kepala yang membuat gatal
+Kutu Rambut|kutu kecil di kepala yang membuat kulit gatal
+Cacar Air|penyakit bintik berair yang menular pada anak
+Campak|penyakit bercak merah disertai demam yang tinggi
+Gondongan|bengkak di leher karena kelenjar ludah meradang
+Radang Tenggorokan|tenggorokan yang merah dan perih saat menelan
+Tipes|demam tinggi karena bakteri dari makanan kotor
+Malaria|demam karena parasit yang dibawa nyamuk anopheles
+Demam Berdarah|demam berbahaya karena virus dari nyamuk aedes
+Hepatitis|penyakit radang pada hati karena infeksi virus
+Diabetes|penyakit gula darah tinggi karena kekurangan insulin
+Darah Tinggi|penyakit tekanan darah yang melebihi batas normal
+Anemia|keadaan tubuh kekurangan sel darah merah
+Maag|nyeri pada perut karena asam lambung naik
+Vertigo|pusing berputar hebat hingga sulit berdiri tegak
+Migrain|sakit kepala sebelah yang berdenyut sangat hebat
+Insomnia|keadaan sulit tidur pada malam hari
+Mendengkur|bunyi napas keras yang keluar saat tidur
+Cegukan|bunyi hik yang berulang dari gerakan diafragma
+Sendawa|keluarnya gas dari mulut setelah selesai makan
+Menguap|membuka mulut lebar-lebar saat merasa mengantuk
+Berkedip|menutup dan membuka mata dengan sangat cepat
+Perban|kain kasa yang dipakai untuk membalut luka
+Kapas|serat putih lembut untuk membersihkan luka
+Obat Merah|cairan antiseptik untuk mengobati luka kecil
+Suntikan|pemberian obat ke tubuh dengan memakai jarum
+Infus|cairan obat yang dialirkan lewat selang ke pembuluh
+Transfusi Darah|pemberian darah donor kepada pasien yang membutuhkan
+Donor Darah|kegiatan menyumbangkan darah untuk menolong pasien
+Rontgen|foto bagian dalam tubuh dengan sinar X
+USG|pemeriksaan janin dan organ dengan gelombang suara
+Tensimeter|alat yang dipakai untuk mengukur tekanan darah
+Oksimeter|alat penjepit jari untuk mengukur oksigen darah
+Alat Uap|alat penghasil uap obat untuk melegakan pernapasan
+Kruk|tongkat penyangga untuk berjalan saat kaki cedera
+Kacamata|lensa berbingkai untuk membantu penglihatan mata
+Lensa Kontak|lensa tipis yang ditempel langsung pada mata
+Alat Bantu Dengar|alat kecil di telinga untuk memperjelas suara
+Gigi Palsu|gigi buatan pengganti gigi asli yang tanggal
+Kawat Gigi|kawat yang dipakai untuk merapikan susunan gigi
+Karbohidrat|zat gizi sumber energi dari nasi dan roti
+Serat|zat dari tumbuhan yang melancarkan proses pencernaan
+Zat Besi|mineral penting pembentuk sel darah merah
+Yodium|mineral penting untuk kesehatan kelenjar gondok
+Mineral|zat gizi dari alam yang dibutuhkan oleh tubuh

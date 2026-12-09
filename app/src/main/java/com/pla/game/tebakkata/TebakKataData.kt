@@ -1,6 +1,6 @@
 package com.pla.game.tebakkata
 
-import kotlin.random.Random
+import com.pla.game.common.level.JourneyDeck
 
 /** Satu kata tebakan: katanya dan petunjuk yang dibacakan untuk pemain. */
 data class KataTebakan(val kata: String, val petunjuk: String)
@@ -12,7 +12,9 @@ data class KataTebakan(val kata: String, val petunjuk: String)
  * TebakKataDataAlam, TebakKataDataKendaraan, TebakKataDataTubuh,
  * TebakKataDataSekolah, TebakKataDataFrasa) — semuanya unik, tanpa
  * pengulangan. Level 1..1000 memetakan satu-satu ke 1000 kata ini lewat
- * urutan acak tetap (benih tetap, jadi urutannya sama di semua perangkat).
+ * permutasi dek perjalanan berbenih pemasangan: urutannya khas perangkat
+ * ini (antar pemain berbeda), tetapi dalam satu pemain tetap satu-satu
+ * tanpa pengulangan.
  */
 object TebakKataData {
     val bank: List<KataTebakan> = run {
@@ -34,8 +36,11 @@ object TebakKataData {
         hasil
     }
 
-    /** Permutasi tetap indeks bank: level L memakai bank[urutan[L-1]]. */
-    private val urutan: List<Int> = bank.indices.toList().shuffled(Random(987_654_321L))
+    /** Permutasi dek perjalanan indeks bank: level L memakai bank[urutan[L-1]]. */
+    private val urutan: List<Int>
+        get() = JourneyDeck.permutasi(bank.size, GAME_ID)
+
+    private const val GAME_ID = 10L
 
     /** Kata untuk satu level (1..1000), dijamin berbeda untuk tiap level. */
     fun untukLevel(level: Int): KataTebakan {

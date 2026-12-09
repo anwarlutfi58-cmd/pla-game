@@ -1,0 +1,68 @@
+Malaysia|Kuala Lumpur
+Singapura|Singapura
+Thailand|Bangkok
+Vietnam|Hanoi
+Filipina|Manila
+Jepang|Tokyo
+Korea Selatan|Seoul
+Korea Utara|Pyongyang
+Tiongkok|Beijing
+India|New Delhi
+Pakistan|Islamabad
+Bangladesh|Dhaka
+Nepal|Kathmandu
+Myanmar|Naypyidaw
+Kamboja|Phnom Penh
+Laos|Vientiane
+Brunei Darussalam|Bandar Seri Begawan
+Timor Leste|Dili
+Australia|Canberra
+Selandia Baru|Wellington
+Inggris|Londres
+Prancis|Paris
+Jerman|Berlin
+Italia|Roma
+Spanyol|Madrid
+Portugal|Lisbon
+Belanda|Amsterdam
+Belgia|Brussel
+Swiss|Bern
+Austria|Wina
+Polandia|Warsawa
+Ceko|Praha
+Hongaria|Budapest
+Yunani|Athena
+Turki|Ankara
+Rusia|Moskow
+Ukraina|Kyiv
+Swedia|Stockholm
+Norwegia|Oslo
+Denmark|Kopenhagen
+Finlandia|Helsinki
+Irlandia|Dublin
+Amerika Serikat|Washington
+Kanada|Ottawa
+Meksiko|Kota Meksiko
+Brasil|Brasilia
+Argentina|Buenos Aires
+Chili|Santiago
+Peru|Lima
+Kolombia|Bogota
+Mesir|Kairo
+Arab Saudi|Riyadh
+Iran|Teheran
+Irak|Baghdad
+Uni Emirat Arab|Abu Dhabi
+Qatar|Doha
+Kuwait|Kota Kuwait
+Yordania|Amman
+Lebanon|Beirut
+Oman|Muskat
+Kazakhstan|Astana
+Uzbekistan|Tashkent
+Mongolia|Ulaanbaatar
+Afrika Selatan|Pretoria
+Nigeria|Abuja
+Kenya|Nairobi
+Etiopia|Addis Ababa
+Maroko|Rabat

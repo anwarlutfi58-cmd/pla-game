@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Penanda permen terbungkus: kotak putih menyilang seperti bungkus permen -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.16"
+        android:strokeColor="#FFFFFF" android:strokeWidth="4"
+        android:pathData="M15,15 h34 v34 h-34 z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeAlpha="0.8"
+        android:pathData="M15,15 L49,49 M49,15 L15,49" />
+</vector>

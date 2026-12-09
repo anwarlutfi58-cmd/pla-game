@@ -71,8 +71,11 @@ class TebakWarnaActivity : AppCompatActivity() {
             setStroke(3, Color.DKGRAY)
         }
         grid.removeAllViews()
-        grid.columnCount = 2
-        val lebar = (resources.displayMetrics.widthPixels - 96) / 2
+        // Pilihan warna disusun sebagai DAFTAR VERTIKAL: satu ubin per
+        // baris selebar layar (perintah Lutfi 9 Des 2026), bukan grid
+        // bersebelahan, supaya tiap pilihan satu pengumuman TalkBack utuh.
+        grid.columnCount = 1
+        val lebar = resources.displayMetrics.widthPixels - 96
         for (warna in soal.pilihan) {
             val b = Button(this).apply {
                 layoutParams = GridLayout.LayoutParams().apply {
@@ -85,7 +88,9 @@ class TebakWarnaActivity : AppCompatActivity() {
                     cornerRadius = 20f
                     setStroke(3, Color.DKGRAY)
                 }
-                text = ""
+                text = warna.nama
+                setTextColor(TebakWarnaData.teksDiAtas(warna.argb))
+                textSize = 18f
                 contentDescription = "Ubin warna ${warna.nama}"
                 setOnClickListener { pilih(warna) }
             }

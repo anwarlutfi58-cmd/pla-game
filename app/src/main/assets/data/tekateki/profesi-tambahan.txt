@@ -1,0 +1,120 @@
+Presiden|pemimpin tertinggi sebuah negara yang berbentuk republik
+Menteri|pembantu presiden yang memimpin sebuah kementerian
+Gubernur|pemimpin pemerintahan di tingkat provinsi
+Bupati|pemimpin pemerintahan di tingkat kabupaten
+Wali Kota|pemimpin pemerintahan di tingkat kota
+Camat|pemimpin pemerintahan di wilayah kecamatan
+Lurah|pemimpin pemerintahan di wilayah kelurahan
+Kepala Desa|pemimpin pemerintahan di sebuah desa
+Duta Besar|wakil resmi negara yang bertugas di negara lain
+Diplomat|orang yang menjalankan hubungan resmi antarnegara
+Jaksa|penuntut umum dalam sebuah perkara di pengadilan
+Notaris|pejabat yang membuat akta resmi dan sah
+Dokter Hewan|dokter yang mengobati hewan yang sedang sakit
+Dokter Mata|dokter spesialis yang menangani kesehatan mata
+Dokter Kulit|dokter spesialis yang menangani penyakit kulit
+Dokter Saraf|dokter spesialis yang menangani sistem saraf
+Dokter Jantung|dokter spesialis yang menangani penyakit jantung
+Dokter Kandungan|dokter yang menangani kehamilan dan proses persalinan
+Radiografer|petugas yang mengoperasikan alat rontgen di rumah sakit
+Petugas Laboratorium|orang yang memeriksa darah dan sampel milik pasien
+Kepala Sekolah|pemimpin dan penanggung jawab sebuah sekolah
+Rektor|pemimpin tertinggi di sebuah universitas
+Dekan|pemimpin sebuah fakultas di universitas
+Tutor|pengajar tambahan di tempat bimbingan belajar
+Detektif|penyelidik yang mengungkap kasus kejahatan secara diam-diam
+Sipir Penjara|penjaga keamanan di lembaga pemasyarakatan
+Petugas Bea Cukai|petugas pemeriksa barang di pelabuhan dan bandara
+Petugas SAR|petugas penyelamat korban bencana dan kecelakaan
+Kondektur|petugas pemeriksa tiket penumpang di kereta atau bus
+Porter|petugas yang membantu membawa barang milik penumpang
+Tukang Ojek|pengendara motor yang mengantar penumpang dan barang
+Tukang Becak|pengayuh becak yang mengantar penumpang berkeliling
+Juru Parkir|petugas yang mengatur dan menjaga kendaraan yang parkir
+Teknisi Pesawat|petugas yang merawat dan memeriksa pesawat terbang
+Pengatur Lalu Lintas Udara|petugas menara yang memandu pesawat dari bandara
+Pembuat Roti|orang yang membuat roti dan kue di toko roti
+Pedagang Kaki Lima|pedagang yang berjualan di tepi jalan raya
+Pedagang Keliling|pedagang yang berkeliling menawarkan dagangannya ke rumah
+Penjual Jamu|penjual jamu gendong yang berkeliling dari kampung
+Tukang Pijat|orang yang memijat badan untuk menghilangkan rasa capek
+Tukang Sol Sepatu|orang yang memperbaiki sepatu yang rusak
+Tukang Kunci|ahli yang membuat dan menduplikat kunci
+Tukang Jam|orang yang memperbaiki jam yang rusak
+Tukang Emas|perajin yang membuat perhiasan dari emas
+Tukang Gigi|orang yang membuat dan memasang gigi palsu
+Tukang Tambal Ban|orang yang menambal ban bocor di pinggir jalan
+Tukang Kebun|orang yang merawat taman dan tanaman hias
+Pengangkut Sampah|petugas yang mengangkut sampah ke tempat pembuangan
+Petugas Pos|pegawai kantor pos yang mengantar surat dan paket
+Tukang Batu|tukang yang memasang batu dan tembok bangunan
+Tukang Cat|tukang yang mengecat dinding rumah dan kayu
+Tukang Kaca|orang yang memasang dan memotong kaca jendela
+Pemborong|orang yang mengerjakan proyek bangunan secara borongan
+Mandor|pengawas para pekerja bangunan di lapangan
+Insinyur|ahli teknik perancang bangunan jalan dan mesin
+Surveyor|petugas yang mengukur tanah untuk pemetaan wilayah
+Petani Garam|petani yang membuat garam di tambak pantai
+Pembudidaya Udang|orang yang membudidayakan udang di tambak air payau
+Peternak Ayam|orang yang beternak ayam petelur atau pedaging
+Penggembala|orang yang menggembalakan ternak di padang rumput
+Pengrajin Anyaman|perajin yang menganyam bambu rotan dan pandan
+Pengrajin Perak|perajin yang membuat perhiasan dari perak
+Pengukir|seniman yang mengukir kayu atau batu menjadi hiasan
+Pembuat Wayang|perajin yang membuat wayang dari kulit kerbau
+Tukang Sablon|orang yang mencetak gambar pada kaos
+Perias Pengantin|perias yang mendandani pengantin di hari pernikahan
+Penata Rambut|orang yang menata rambut pelanggan di salon
+Pembawa Acara|orang yang memandu jalannya sebuah acara
+Penyiar|orang yang membawakan siaran di radio atau televisi
+Reporter|wartawan yang melaporkan berita langsung dari lokasi kejadian
+Kamerawan|petugas yang mengoperasikan kamera untuk siaran televisi
+Sutradara|orang yang mengarahkan pembuatan film dan drama
+Aktor|pemeran pria dalam film atau drama
+Aktris|pemeran wanita dalam film atau drama
+Produser|orang yang membiayai dan mengelola produksi film
+Penulis Skenario|penulis naskah untuk film atau sinetron
+Komedian|seniman yang menghibur penonton dengan lawakan lucu
+Pesulap|seniman yang menampilkan trik sulap yang menghibur
+Badut|penghibur berias lucu di pesta ulang tahun anak
+Musisi|orang yang bermain alat musik secara profesional
+Komponis|orang yang menciptakan lagu dan karya musik
+Dirigen|pemimpin sebuah paduan suara atau orkestra
+Pianis|pemain piano yang tampil secara profesional
+Gitaris|pemain gitar dalam sebuah grup musik
+Drumer|pemain drum dalam sebuah grup musik
+Penyair|orang yang menulis puisi yang indah
+Novelis|orang yang menulis novel cerita panjang
+Kartunis|seniman yang membuat gambar kartun dan komik
+Ilustrator|seniman pembuat gambar untuk isi buku
+Kaligrafer|seniman yang menulis huruf dengan indah
+Desainer Interior|perancang tata ruang di dalam sebuah bangunan
+Perancang Busana|orang yang merancang model pakaian dan busana
+Model|orang yang memperagakan busana atau produk iklan
+Kreator Konten|orang yang membuat konten video di internet
+Analis Data|ahli yang mengolah dan membaca data perusahaan
+Ahli Keamanan Siber|ahli pelindung sistem komputer dari serangan peretas
+Teknisi Komputer|orang yang memperbaiki komputer yang rusak
+Pengusaha|orang yang menjalankan sebuah usaha atau bisnis
+Investor|orang yang menanamkan modal untuk mendapat keuntungan
+Akuntan|ahli yang mengurus pembukuan keuangan perusahaan
+Auditor|pemeriksa laporan keuangan sebuah perusahaan atau instansi
+Konsultan|ahli yang memberikan nasihat profesional kepada klien
+Manajer|orang yang memimpin tim atau bagian perusahaan
+Direktur|pemimpin tertinggi di sebuah perusahaan
+Sekretaris|pegawai yang membantu urusan surat dan jadwal pimpinan
+Resepsionis|petugas penerima tamu di kantor atau hotel
+Kasir|petugas yang menerima pembayaran dari pembeli di toko
+Pramuniaga|pegawai yang melayani pembeli di sebuah toko
+Wiraniaga|orang yang menjual barang dengan cara berkeliling
+Agen Asuransi|orang yang menawarkan produk asuransi kepada masyarakat
+Makelar|perantara dalam jual beli rumah atau tanah
+Teller Bank|petugas bank yang melayani setoran dan penarikan uang
+Ustaz|guru agama Islam yang menyampaikan ceramah keagamaan
+Kiai|ulama yang memimpin sebuah pondok pesantren
+Imam|orang yang memimpin salat berjamaah di masjid
+Muazin|orang yang mengumandangkan azan dari masjid
+Pendeta|pemimpin ibadah bagi umat Kristen di gereja
+Pastor|pemimpin umat di gereja Katolik
+Biksu|pemuka agama Buddha yang tinggal di vihara
+Pemain Basket|atlet yang bermain olahraga bola basket

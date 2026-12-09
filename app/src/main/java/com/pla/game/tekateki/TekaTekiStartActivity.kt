@@ -30,6 +30,7 @@ class TekaTekiStartActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        TekaTekiDataLoader.muat(this)
         setContentView(R.layout.tekateki_start_activity)
         txtInfo = findViewById(R.id.tekatekiStartInfo)
 

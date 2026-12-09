@@ -53,7 +53,7 @@ class MemoriActivity : AppCompatActivity() {
         progress.setCurrent(level)
         btnBerikutnya.visibility = View.GONE
         segarkan()
-        setStatus("Level $level. Ada ${engine.jumlahPasangan()} pasang kartu. Ketuk kartu untuk membukanya.")
+        setStatus("Level $level. Ada ${engine.jumlahPasangan()} pasang kartu. Ketuk kartu untuk membukanya. Kamu menang bila semua pasangan kartu ditemukan.")
     }
 
     private fun bukaLevel(nomor: Int) {

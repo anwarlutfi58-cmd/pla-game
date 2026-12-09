@@ -68,7 +68,7 @@ class Geser2048Engine {
     private fun munculkanUbin() {
         val kosong = (0..15).filter { papan[it] == 0 }
         if (kosong.isEmpty()) return
-        val acak = Random(level * 1_000_003L + langkah * 131L + 7L)
+        val acak = Random(com.pla.game.common.seed.InstallSeed.mix(14L, level, langkah.toLong()))
         val pos = kosong[acak.nextInt(kosong.size)]
         papan[pos] = if (acak.nextInt(10) == 0) 4 else 2
     }

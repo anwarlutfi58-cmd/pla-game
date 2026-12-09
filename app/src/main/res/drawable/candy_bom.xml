@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bom warna: bola hitam mengkilap dengan percikan kuning di atasnya -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#212121" android:pathData="M32,16 a19,19 0 1,0 0,38 a19,19 0 1,0 0,-38 z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.35" android:pathData="M25,25 a6,6 0 1,0 0,12 a6,6 0 1,0 0,-12 z" />
+    <path android:fillColor="#FFC107" android:pathData="M40,2 L42.5,8 L49,6 L45.5,11 L51,14 L44,14.5 L45,21 L40.5,16.5 L35,19 L37.5,13 L31,12 L37,9.5 L36,3 L39,8 Z" />
+    <path android:fillColor="#FF7043" android:pathData="M32,30 a3.5,3.5 0 1,0 0,7 a3.5,3.5 0 1,0 0,-7 z" />
+    <path android:fillColor="#AB47BC" android:pathData="M43,38 a3.5,3.5 0 1,0 0,7 a3.5,3.5 0 1,0 0,-7 z" />
+    <path android:fillColor="#42A5F5" android:pathData="M21,38 a3.5,3.5 0 1,0 0,7 a3.5,3.5 0 1,0 0,-7 z" />
+</vector>

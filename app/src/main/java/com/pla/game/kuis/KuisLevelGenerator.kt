@@ -1,49 +1,44 @@
 package com.pla.game.kuis
 
+import com.pla.game.common.level.JourneyDeck
+import com.pla.game.common.seed.InstallSeed
 import kotlin.random.Random
 
 /**
- * Pembangkit soal Kuis per level: satu level berisi [SOAL_PER_LEVEL] soal —
- * sebagian dari bank tertulis (KuisData, tanpa pengulangan dalam satu
- * level) dan sebagian soal hitungan yang angkanya dihasilkan dari benih
- * level. Deterministik dari nomor level, dan deskriptor level 1..1000
- * semuanya berbeda (dibuktikan LevelUniquenessTest).
+ * Pembangkit soal Kuis per level memakai DEK PERJALANAN: perjalanan
+ * satu pemain dari level 1 sampai 1000 menyajikan
+ * [SOAL_PER_LEVEL] x 1000 = 5000 soal yang diambil berurutan dari satu
+ * permutasi atas seluruh ruang soal [KuisBank] (permutasi dibangkitkan
+ * dari benih pemasangan, jadi urutannya khas perangkat ini).
+ *
+ * Akibatnya: (1) dalam satu pemain tidak ada soal yang berulang sebelum
+ * ruang soal habis — kapasitas ruang terverifikasi >= 5000; (2) antar
+ * pemain, soal level 1 pun sudah berbeda karena benihnya berbeda.
  */
 object KuisLevelGenerator {
     const val SOAL_PER_LEVEL = 5
-    private const val SOAL_HITUNGAN = 2
+    private const val GAME_ID = 8L
 
     fun soalUntukLevel(level: Int): List<KuisSoal> {
-        val rng = Random(level * 31_337L + 7L)
-        val bank = KuisData.soal
-        val dariBank = bank.indices.shuffled(rng).take(SOAL_PER_LEVEL - SOAL_HITUNGAN).map { bank[it] }
-        val hitungan = (0 until SOAL_HITUNGAN).map { soalHitungan(level, rng) }
-        return (dariBank + hitungan).shuffled(rng)
-    }
-
-    private fun soalHitungan(level: Int, rng: Random): KuisSoal {
-        return if (rng.nextBoolean()) {
-            val batas = 20 + level
-            val a = rng.nextInt(2, batas)
-            val b = rng.nextInt(2, batas)
-            val benar = a + b
-            buatSoalAngka("Hasil dari $a ditambah $b adalah?", benar, rng)
-        } else {
-            val a = rng.nextInt(2, 13)
-            val b = rng.nextInt(2, 4 + level / 40)
-            val benar = a * b
-            buatSoalAngka("Hasil dari $a dikali $b adalah?", benar, rng)
+        val ruang = KuisBank.ruang()
+        val permutasi = JourneyDeck.permutasi(ruang.size, GAME_ID)
+        val awal = (level - 1) * SOAL_PER_LEVEL
+        return (0 until SOAL_PER_LEVEL).map { i ->
+            val urutan = awal + i
+            val indeks = if (urutan < ruang.size) {
+                permutasi[urutan]
+            } else {
+                // Hanya tercapai bila ruang < 5000 (gudang TXT belum
+                // dimuat): putaran kedua memakai sub-ruang berbeda.
+                JourneyDeck.indeksKe(ruang.size, GAME_ID, urutan % ruang.size, subRuang = 1L + urutan / ruang.size)
+            }
+            val asal = ruang[indeks]
+            // Urutan pilihan diacak per sajian agar posisi jawaban benar
+            // tidak berpola; identitas soal (pertanyaannya) tidak berubah.
+            val rng = Random(InstallSeed.mix(GAME_ID, level, i.toLong()))
+            val pilihan = asal.pilihan.shuffled(rng)
+            KuisSoal(asal.pertanyaan, pilihan, pilihan.indexOf(asal.pilihan[asal.jawabanBenar]))
         }
-    }
-
-    private fun buatSoalAngka(pertanyaan: String, benar: Int, rng: Random): KuisSoal {
-        val pengecoh = mutableSetOf<Int>()
-        while (pengecoh.size < 3) {
-            val calon = benar + rng.nextInt(-12, 13)
-            if (calon != benar && calon > 0) pengecoh.add(calon)
-        }
-        val pilihan = (listOf(benar) + pengecoh.toList()).shuffled(rng).map { it.toString() }
-        return KuisSoal(pertanyaan, pilihan, pilihan.indexOf(benar.toString()))
     }
 
     /** Deskriptor unik konten satu level. */
