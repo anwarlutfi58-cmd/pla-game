@@ -13,6 +13,7 @@ import com.pla.game.tekateki.TekaTekiBankTxt
 import com.pla.game.tekateki.TekaTekiDataLoader
 import com.pla.game.tekateki.TekaTekiLevelGenerator
 import com.pla.game.tekateki.TekaTekiTema
+import org.junit.AfterClass
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.BeforeClass
@@ -48,6 +49,14 @@ class NoRepeatAuditTest {
             val dir = berkasAset("data/tekateki")
             dir.listFiles()?.forEach { f -> perBerkas[f.name] = f.readLines() }
             TekaTekiBankTxt.isi(TekaTekiDataLoader.bangun(perBerkas))
+        }
+
+        @JvmStatic
+        @AfterClass
+        fun resetBenih() {
+            // Kembalikan benih ke bawaan agar kelas uji lain di JVM yang
+            // sama tidak mewarisi benih uji audit ini.
+            InstallSeed.overrideForTest(null)
         }
     }
 

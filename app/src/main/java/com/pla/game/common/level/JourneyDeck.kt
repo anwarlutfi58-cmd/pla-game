@@ -35,4 +35,39 @@ object JourneyDeck {
         }
         return permutasi(ukuran, gameId, subRuang)[urutan]
     }
+
+    /**
+     * Pemetaan satu-satu (bijektif) urutan -> indeks unit TANPA
+     * membangun daftar permutasi: jaringan Feistel berbenih pemasangan
+     * atas bit-bit indeks, dengan cycle-walking untuk ukuran yang
+     * bukan pangkat dua. Cocok untuk ruang besar (ratusan ribu sampai
+     * jutaan) yang terlalu berat diacak sebagai daftar. Sifatnya sama
+     * seperti [permutasi]: urutan berbeda selalu memberi indeks
+     * berbeda, dan urutannya khas benih pemasangan.
+     */
+    fun petaBijektif(ukuran: Long, gameId: Long, subRuang: Long = 0L, urutan: Long): Long {
+        require(ukuran in 1 until (1L shl 62)) { "Ukuran ruang tidak didukung: $ukuran" }
+        require(urutan in 0 until ukuran) { "Urutan $urutan di luar ruang $ukuran" }
+        if (ukuran == 1L) return 0L
+        var bits = 1
+        while ((1L shl bits) < ukuran) bits++
+        if (bits % 2 == 1) bits++
+        val half = bits / 2
+        val masker = (1L shl half) - 1
+        fun sekali(x: Long): Long {
+            var l = (x shr half) and masker
+            var r = x and masker
+            for (ronde in 0 until 8) {
+                val kunci = InstallSeed.mix(gameId, 5_000 + ronde, subRuang)
+                val f = InstallSeed.mix(kunci, r.toInt(), ronde.toLong()) and masker
+                val baru = l xor f
+                l = r
+                r = baru
+            }
+            return (l shl half) or r
+        }
+        var y = sekali(urutan)
+        while (y >= ukuran) y = sekali(y)
+        return y
+    }
 }

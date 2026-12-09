@@ -69,10 +69,9 @@ object TebakWarnaLevel {
         val u = jumlahUbin(level)
         val daftar = TebakWarnaData.daftar
         val ruang = ruangPasangan(u)
-        val permutasi = JourneyDeck.permutasi(ruang, GAME_ID, subRuang = u.toLong())
         return (0 until jumlahSoal(level)).map { s ->
             val g = indeksSajian(level, s)
-            val pasangan = permutasi[g % ruang]
+            val pasangan = JourneyDeck.petaBijektif(ruang.toLong(), GAME_ID, subRuang = u.toLong(), urutan = (g % ruang).toLong()).toInt()
             val perTarget = binom(daftar.size - 1, u - 1).toInt()
             val targetIdx = pasangan / perTarget
             val comboIdx = (pasangan % perTarget).toLong()
