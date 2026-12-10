@@ -5,6 +5,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -32,7 +35,11 @@ jobs:
           printf '%s' "$PLA_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/pla-game-release.p12"
 
       - name: Test and build signed release APK
-        run: gradle testDebugUnitTest assembleRelease --stacktrace --no-daemon
+        run: |
+          export PLA_VERSION_CODE=$((10000 + GITHUB_RUN_NUMBER))
+          export PLA_VERSION_NAME="1.0.$GITHUB_RUN_NUMBER"
+          echo "Versi PLA Game: $PLA_VERSION_NAME (versionCode $PLA_VERSION_CODE)"
+          gradle testDebugUnitTest assembleRelease --stacktrace --no-daemon
         env:
           ANDROID_HOME: /usr/local/lib/android/sdk
           ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
@@ -41,8 +48,37 @@ jobs:
           PLA_KEY_ALIAS: ${{ secrets.PLA_KEY_ALIAS }}
           PLA_KEY_PASSWORD: ${{ secrets.PLA_KEY_PASSWORD }}
 
+      - name: Verify signing certificate fingerprint
+        run: |
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          SIDIK=$("$APKSIGNER" verify --print-certs app/build/outputs/apk/release/app-release.apk \
+            | grep -i "SHA-256 digest" | head -1 | awk '{print $NF}' | tr '[:lower:]' '[:upper:]')
+          WAJIB="3CF4FFF173AF5E17D9F318F3B871E056227BA1CABA543FEF25E7A351E113C28F"
+          echo "Sidik jari APK: $SIDIK"
+          if [ "$SIDIK" != "$WAJIB" ]; then
+            echo "Sidik jari tidak cocok dengan kunci PLA resmi" >&2
+            exit 1
+          fi
+        env:
+          ANDROID_HOME: /usr/local/lib/android/sdk
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: PLA-Game
           path: app/build/outputs/apk/release/app-release.apk
+
+      - name: Publish GitHub Release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v1.0.${{ github.run_number }}"
+          cp app/build/outputs/apk/release/app-release.apk "PLA-Game-$TAG.apk"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "PLA-Game-$TAG.apk" --clobber
+          else
+            gh release create "$TAG" "PLA-Game-$TAG.apk" \
+              --title "PLA Game $TAG" \
+              --notes-file CATATAN-RILIS.md
+          fi

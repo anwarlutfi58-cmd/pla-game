@@ -3,6 +3,12 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
+// Nomor versi naik otomatis: workflow GitHub Actions mengisi
+// PLA_VERSION_CODE = 10000 + nomor run dan PLA_VERSION_NAME = 1.0.<nomor run>.
+// Tanpa env dipakai nilai dasar 1 / "1.0".
+val plaVersionCode = System.getenv("PLA_VERSION_CODE")?.toIntOrNull() ?: 1
+val plaVersionName = System.getenv("PLA_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "1.0"
+
 android {
     namespace = "com.pla.game"
     compileSdk = 34
@@ -11,8 +17,8 @@ android {
         applicationId = "com.pla.game"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = plaVersionCode
+        versionName = plaVersionName
     }
 
     signingConfigs {
