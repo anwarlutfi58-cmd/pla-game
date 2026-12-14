@@ -48,9 +48,25 @@ Lutfi Anwar). Pemeriksaan otomatis sebagian dijalankan oleh
    (`testDebugUnitTest`, termasuk `ManifestSecurityTest`) hijau di CI,
    dan entri PLA Game di katalog PLA Store hanya diperbarui sesudah
    rilis GitHub terbit dengan versi, ukuran, dan catatan yang sesuai.
+9. **Workflow CI dikeraskan.** Mengikuti dokumentasi resmi GitHub
+   "Secure use" untuk Actions: semua action disematkan ke SHA commit
+   penuh 40 karakter (bukan tag yang bisa dipindahkan) dengan
+   komentar versi di sampingnya; izin bawaan workflow hanya
+   `contents: read` dan hanya job publish yang naik ke
+   `contents: write` untuk membuat GitHub Release — job build yang
+   memegang rahasia kunci tanda tangan tidak punya izin menulis;
+   tidak ada trigger `pull_request_target`/`workflow_run` dan tidak
+   ada checkout kode fork/PR; konteks workflow tidak disisipkan
+   langsung ke `run:` melainkan dilewatkan lewat `env:`; rahasia
+   hanya berasal dari Actions Secrets, tidak pernah teks biasa di
+   berkas workflow.
 
 ## Catatan pemeriksaan terakhir
 
 - 14 Des 2026 — ronde upgrade keamanan: butir 1–8 diperiksa dan lulus
   (rincian bukti di laporan ronde). Backup dimatikan, cleartext
   dimatikan secara eksplisit, daftar periksa ini dibuat.
+- 15 Des 2026 — ronde pengerasan workflow GitHub Actions: butir 9
+  ditambahkan dan diterapkan (action disematkan SHA penuh, izin
+  minimal per job, tanpa checkout tak tepercaya, konteks lewat
+  `env:`). Butir 1–8 tetap lulus; fitur aplikasi tidak berubah.
